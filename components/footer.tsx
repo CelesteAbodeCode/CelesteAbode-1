@@ -4,6 +4,12 @@ import Link from "next/link";
 import Image from "next/image";
 import { Mail, Phone, MapPin, Instagram } from "lucide-react";
 import { ObfuscatedEmail } from "@/components/obfuscated-email";
+import {
+  COMPANY_ADDRESS_LINE_1,
+  COMPANY_ADDRESS_LINE_2,
+  COMPANY_LEGAL_NAME,
+  COMPANY_PHONE_DISPLAY,
+} from "@/lib/company";
 
 export function Footer() {
   return (
@@ -37,7 +43,7 @@ export function Footer() {
               <div className="flex items-center gap-3 group cursor-pointer">
                 <Phone className="w-5 h-5 text-white group-hover:text-[#CBB27A] transition-colors" />
                 <span className="text-sm text-white group-hover:text-[#CBB27A] transition-colors">
-                  +91 9910906306
+                  {COMPANY_PHONE_DISPLAY}
                 </span>
               </div>
               <ObfuscatedEmail
@@ -49,9 +55,9 @@ export function Footer() {
               <div className="flex items-start gap-3 group cursor-pointer">
                 <MapPin className="w-6 h-6 text-white group-hover:text-[#CBB27A] transition-colors mt-0.5 flex-shrink-0" />
                 <address className="text-sm text-white group-hover:text-[#CBB27A] transition-colors not-italic">
-                  615, 6th Floor, Galaxy Blue Sapphire Plaza<br />
-                  Sector 4, Greater Noida (West), U.P - 201309<br />
-                  India
+                  {COMPANY_LEGAL_NAME}<br />
+                  {COMPANY_ADDRESS_LINE_1}<br />
+                  {COMPANY_ADDRESS_LINE_2}
                 </address>
               </div>
             </div>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { COMPANY_GEO_POSITION, COMPANY_ICBM } from "@/lib/company";
 
 // Export title and description as constants for reuse in components
 export const homepageTitle = "Best Property Consultant in Noida | Real Estate Consultants Delhi NCR";
@@ -64,8 +65,8 @@ export const homepageMetadata: Metadata = {
   other: {
     "geo.region": "IN-UP",
     "geo.placename": "Noida",
-    "geo.position": "28.6076655;77.4354885",
-    "ICBM": "28.6076655, 77.4354885",
+    "geo.position": COMPANY_GEO_POSITION,
+    "ICBM": COMPANY_ICBM,
   },
 };
 

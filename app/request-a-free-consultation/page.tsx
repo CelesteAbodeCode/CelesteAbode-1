@@ -6,6 +6,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { ObfuscatedEmail } from "@/components/obfuscated-email";
 import { BreadcrumbSchema } from "@/lib/structured-data";
+import { COMPANY_ADDRESS_LINE_1, COMPANY_ADDRESS_LINE_2, COMPANY_LEGAL_NAME } from "@/lib/company";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -221,7 +222,7 @@ export default function RequestAFreeConsultationPage() {
                             Office
                           </p>
                           <p className="text-muted-foreground mt-0.5 leading-snug text-xs sm:text-sm">
-                            615, 6th Floor, Galaxy Blue Sapphire Plaza, Sector 4, Greater Noida (West), U.P. 201309
+                            {COMPANY_LEGAL_NAME}, {COMPANY_ADDRESS_LINE_1}, {COMPANY_ADDRESS_LINE_2}
                           </p>
                         </div>
                       </li>

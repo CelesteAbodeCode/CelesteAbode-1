@@ -18,6 +18,7 @@ import {
   Loader2,
 } from "lucide-react";
 import { BreadcrumbSchema, LocalBusinessSchema } from "@/lib/structured-data";
+import { COMPANY_ADDRESS_ONE_LINE } from "@/lib/company";
 import { ObfuscatedEmail } from "@/components/obfuscated-email";
 
 export default function ContactPage() {
@@ -601,8 +602,7 @@ export default function ContactPage() {
                               Office Locations
                             </h3>
                             <p className="text-primary font-semibold mb-1 text-sm">
-                              Celeste Abode, 615, 6th Floor, Galaxy Blue Sapphire Plaza,
-                              Sector 4, Greater Noida (West), U.P - 201309.
+                              {COMPANY_ADDRESS_ONE_LINE}
                             </p>
                             <p className="text-xs text-muted-foreground">
                               Serving the entire NCR region

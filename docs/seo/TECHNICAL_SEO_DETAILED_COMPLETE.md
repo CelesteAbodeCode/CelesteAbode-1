@@ -377,15 +377,15 @@ keywords: [
 other: {
   "geo.region": "IN-UP",
   "geo.placename": "Noida",
-  "geo.position": "28.6076655;77.4354885",
-  "ICBM": "28.6076655, 77.4354885",
+  "geo.position": "28.6283983;77.3598723",
+  "ICBM": "28.6283983, 77.3598723",
 }
 
 // In layout.tsx (duplicate for redundancy)
 <meta name="geo.region" content="IN-UP" />
 <meta name="geo.placename" content="Noida" />
-<meta name="geo.position" content="28.6076655;77.4354885" />
-<meta name="ICBM" content="28.6076655, 77.4354885" />
+<meta name="geo.position" content="28.6283983;77.3598723" />
+<meta name="ICBM" content="28.6283983, 77.3598723" />
 ```
 
 **Detailed Breakdown:**
@@ -402,24 +402,24 @@ other: {
 - **SEO Value:** Helps with city-specific local searches
 - **Consistency:** Matches address in schema markup
 
-**geo.position: "28.6076655;77.4354885"**
+**geo.position: "28.6283983;77.3598723"**
 - **Format:** Latitude;Longitude (semicolon separator)
-- **Latitude:** 28.6076655°N (North of equator)
-- **Longitude:** 77.4354885°E (East of Prime Meridian)
+- **Latitude:** 28.6283983°N (North of equator)
+- **Longitude:** 77.3598723°E (East of Prime Meridian)
 - **Precision:** 4 decimal places (accuracy: ~11 meters)
 - **Purpose:** Exact geographic coordinates for mapping and local search
 - **SEO Value:** Enables Google Maps integration and local search results
 
-**ICBM: "28.6076655, 77.4354885"**
+**ICBM: "28.6283983, 77.3598723"**
 - **Format:** Latitude,Longitude (comma separator)
 - **ICBM:** "I Can't Believe It's Not a Map" (legacy format)
 - **Purpose:** Alternative format for older systems
 - **SEO Value:** Ensures compatibility with all mapping systems
 
 **Coordinate Verification:**
-- **Address:** 615, 6th Floor, Galaxy Blue Sapphire Plaza, Sector 4, Greater Noida (West), U.P - 201309
-- **Coordinates:** 28.6076655°N, 77.4354885°E
-- **Verification:** ✅ Coordinates match Sector 4, Greater Noida (West) location
+- **Address:** Celeste Abode Pvt. Ltd., 1st Floor, Magestic Signia Tower, Plot No. A-27, Sector 62, Noida, U. P - 201309
+- **Coordinates:** 28.6283983°N, 77.3598723°E
+- **Verification:** ✅ Coordinates match Sector 62, Noida location
 
 **Why Both Formats:**
 - **geo.position:** Modern standard (semicolon separator)
@@ -806,7 +806,7 @@ robots: {
   ],
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "615, 6th Floor, Galaxy Blue Sapphire Plaza",
+    "streetAddress": "1st Floor, Magestic Signia Tower, Plot No. A-27",
     "addressLocality": "Sector 62",
     "addressRegion": "Noida",
     "postalCode": "201309",
@@ -923,7 +923,7 @@ robots: {
 - **SEO Impact:** Establishes expertise areas in knowledge graph
 
 **address: PostalAddress Object**
-- **streetAddress:** "615, 6th Floor, Galaxy Blue Sapphire Plaza"
+- **streetAddress:** "1st Floor, Magestic Signia Tower, Plot No. A-27"
 - **addressLocality:** "Sector 62"
 - **addressRegion:** "Noida"
 - **postalCode:** "201309"

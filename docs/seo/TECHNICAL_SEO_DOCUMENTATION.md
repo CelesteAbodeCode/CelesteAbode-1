@@ -109,7 +109,7 @@ robots: {
 
 **Implementation:**
 - ✅ Organization name, URL, logo
-- ✅ Complete address (615, 6th Floor, Galaxy Blue Sapphire Plaza, Sector 4, Greater Noida (West), U.P - 201309)
+- ✅ Complete address (Celeste Abode Pvt. Ltd., 1st Floor, Magestic Signia Tower, Plot No. A-27, Sector 62, Noida, U. P - 201309)
 - ✅ Contact point with phone (+91-9910906306)
 - ✅ Social media profiles (Facebook, LinkedIn, Twitter, Instagram)
 - ✅ Area served (Noida, Greater Noida, Gurugram, Delhi, Ghaziabad, Yamuna Expressway, Noida Expressway)
@@ -342,16 +342,16 @@ Crawl-delay: 1
 ```html
 <meta name="geo.region" content="IN-UP" />
 <meta name="geo.placename" content="Noida" />
-<meta name="geo.position" content="28.6076655;77.4354885" />
-<meta name="ICBM" content="28.6076655, 77.4354885" />
+<meta name="geo.position" content="28.6283983;77.3598723" />
+<meta name="ICBM" content="28.6283983, 77.3598723" />
 ```
 
-**Coordinates:** 28.6076655°N, 77.4354885°E (Sector 4, Greater Noida West)
+**Coordinates:** 28.6283983°N, 77.3598723°E (Sector 62, Noida)
 
 ### 5.2 Local Business Information
 
 **Address:**
-- Street: 615, 6th Floor, Galaxy Blue Sapphire Plaza
+- Street: 1st Floor, Magestic Signia Tower, Plot No. A-27
 - Locality: Sector 62
 - City: Noida
 - State: Uttar Pradesh

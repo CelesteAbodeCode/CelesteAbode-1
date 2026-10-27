@@ -1,6 +1,7 @@
 import * as nodemailer from 'nodemailer';
 import type { Transporter } from 'nodemailer';
 import type { FormSubmissionData } from './email-client';
+import { COMPANY_ADDRESS_ONE_LINE, COMPANY_PHONE_DISPLAY } from './company';
 
 // Server-side email service (DO NOT import in client components)
 // Use email-client.ts for client-side functions
@@ -724,7 +725,7 @@ function createConfirmationEmailTemplate(
   };
 
   const title = titles[type] || titles.contact;
-  const phoneNumber = process.env.PHONE_NUMBER || '+91 9910906306';
+  const phoneNumber = process.env.PHONE_NUMBER || COMPANY_PHONE_DISPLAY;
 
   return `
     <!DOCTYPE html>
@@ -761,6 +762,7 @@ function createConfirmationEmailTemplate(
         <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee;">
           <p style="color: #666; margin: 0; font-size: 14px;">
             For immediate assistance, please call us at <strong>${phoneNumber}</strong><br>
+            Office: <strong>${COMPANY_ADDRESS_ONE_LINE}</strong><br>
             or visit our website at <strong>www.celesteabode.com</strong>
           </p>
       </div>

@@ -99,7 +99,7 @@
 52. **Logo:** Site logo switched to R2 URL `https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/logocelesteabode.webp`; all references updated (header, footer, blog layout, structured data). Local `public/logoceleste.avif` removed; obsolete Cache-Control header for `/logoceleste.avif` removed from `next.config.mjs`.
 
 ### Structured data (LocalBusiness / RealEstateAgent)
-53. **LocalBusinessSchema:** Updated to RealEstateAgent with direct logo URL, address (Galaxy Blue Sapphire Plaza, Sector 4, Greater Noida West), geo (28.607256, 77.4354391), opening hours Mon–Sat 09:00–18:00, sameAs (Instagram, LinkedIn), priceRange "₹". Description and areaServed (Noida, Greater Noida, Gurugram, Delhi, Ghaziabad, Yamuna Expressway) retained.
+53. **LocalBusinessSchema:** Updated to RealEstateAgent with direct logo URL, address (Magestic Signia Tower, Plot No. A-27, Sector 62, Noida), geo (28.6283983, 77.3598723), opening hours Mon–Sat 09:00–18:00, sameAs (Instagram, LinkedIn), priceRange "₹". Description and areaServed (Noida, Greater Noida, Gurugram, Delhi, Ghaziabad, Yamuna Expressway) retained.
 
 ### Hero images — location landing pages (R2 webp)
 54. **Flats for Sale in Greater Noida:** Hero image (and WebPageSchema image) set to R2 webp: `flat-for-sale-in-greater-noida/flat-for-sale-in-greater-noida.webp`. Replaces local `/GREATER NOIDA.avif`.
@@ -118,7 +118,7 @@
 
 ### Structured data — alignment & cleanup
 63. **OrganizationSchema:** Phone format updated to `+91 9910906306`; sameAs restricted to Instagram and LinkedIn only (removed Facebook, Twitter); Lucknow added to areaServed.
-64. **LocalBusinessSchema:** Added `addressRegion: "Uttar Pradesh"`; geo coordinates aligned to `28.6076655, 77.4354885` (same as metadata.ts); added `Noida Expressway` and `Lucknow` to areaServed.
+64. **LocalBusinessSchema:** Added `addressRegion: "Uttar Pradesh"`; geo coordinates aligned to `28.6283983, 77.3598723` (same as metadata.ts); added `Noida Expressway` and `Lucknow` to areaServed.
 65. **BrandSchema:** sameAs restricted to Instagram and LinkedIn; aggregateRating removed (no verified reviews to display).
 66. **Slogan & description alignment:** All schemas (Organization, WebSite, LocalBusiness, Brand) and `public/llms.txt` updated to use canonical slogan and description matching `app/metadata.ts` and homepage hero copy.
 67. **Shared structured-data helpers:** Centralised all JSON-LD helpers in `lib/structured-data.tsx` (Organization, LocalBusiness, WebSite, Brand, Property, FAQPage, ItemList, CollectionPage, Service, Article, WebPage, LocationPage, Blog) so all pages reuse a single, consistent schema implementation.

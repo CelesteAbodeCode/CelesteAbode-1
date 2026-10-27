@@ -128,8 +128,8 @@ The audit tool may have been looking for:
 - Used semantic `<address>` HTML tag (better for SEO)
 - Added proper line breaks for readability:
   ```
-  615, 6th Floor, Galaxy Blue Sapphire Plaza
-  Sector 4, Greater Noida (West), U.P - 201309
+  1st Floor, Magestic Signia Tower, Plot No. A-27
+  Sector 62, Noida, U.P - 201309
   Uttar Pradesh 201309
   India
   ```

@@ -3,6 +3,7 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { ObfuscatedEmailText } from "@/components/obfuscated-email-text"
 import type { Metadata } from "next"
+import { COMPANY_ADDRESS_ONE_LINE } from "@/lib/company"
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -243,7 +244,7 @@ export default function PrivacyPolicyPage() {
                 <div className="bg-muted/30 p-6 rounded-lg">
                   <p><strong>Email:</strong> <ObfuscatedEmailText /></p>
                   <p><strong>Phone:</strong> +91 9910906306</p>
-                  <p><strong>Address:</strong> Celeste Abode, 615, 6th Floor, Galaxy Blue Sapphire Plaza, Sector 4, Greater Noida (West), U.P - 201309.</p>
+                  <p><strong>Address:</strong> {COMPANY_ADDRESS_ONE_LINE}</p>
                 </div>
               </div>
             </section>

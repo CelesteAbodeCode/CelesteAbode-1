@@ -271,8 +271,8 @@ Guiding confident property decisions across Noida, Greater Noida, and Yamuna Exp
 ### Geographic Meta Tags
 - **Geo Region:** IN-UP (Uttar Pradesh, India)
 - **Geo Placename:** Noida
-- **Geo Position:** 28.6076655;77.4354885
-- **ICBM:** 28.6076655, 77.4354885
+- **Geo Position:** 28.6283983;77.3598723
+- **ICBM:** 28.6283983, 77.3598723
 
 ---
 
@@ -783,7 +783,7 @@ Best Real Estate Consultant for Properties in Delhi NCR
 - Type: Organization
 - Name: Celeste Abode
 - Legal Name: Celeste Abode Private Limited
-- Address: 615, 6th Floor, Galaxy Blue Sapphire Plaza, Sector 4, Greater Noida (West), U.P - 201309, India
+- Address: Celeste Abode Pvt. Ltd., 1st Floor, Magestic Signia Tower, Plot No. A-27, Sector 62, Noida, U. P - 201309, India
 - Phone: +91-9910906306
 - Area Served: Noida, Greater Noida, Gurugram, Delhi, Ghaziabad, Yamuna Expressway, Noida Expressway
 

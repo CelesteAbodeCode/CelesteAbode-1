@@ -91,14 +91,14 @@ description: "Guiding confident property decisions across Noida, Greater Noida, 
 ```typescript
 "geo.region": "IN-UP",
 "geo.placename": "Noida",
-"geo.position": "28.6076655;77.4354885",
-"ICBM": "28.6076655, 77.4354885"
+"geo.position": "28.6283983;77.3598723",
+"ICBM": "28.6283983, 77.3598723"
 ```
 
 **Details:**
 - **Region:** Uttar Pradesh, India
 - **City:** Noida
-- **Coordinates:** 28.6076655°N, 77.4354885°E
+- **Coordinates:** 28.6283983°N, 77.3598723°E
 - **Purpose:** Local SEO signals for NCR region
 
 **File Reference:** `app/metadata.ts` lines 266-271
@@ -238,7 +238,7 @@ robots: {
   "description": "Trusted real estate advisory in Delhi NCR...",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "615, 6th Floor, Galaxy Blue Sapphire Plaza",
+    "streetAddress": "1st Floor, Magestic Signia Tower, Plot No. A-27",
     "addressLocality": "Sector 62",
     "addressRegion": "Noida",
     "postalCode": "201309",

@@ -1,4 +1,14 @@
 import Script from "next/script";
+import {
+  COMPANY_ADDRESS_LOCALITY,
+  COMPANY_ADDRESS_REGION,
+  COMPANY_LATITUDE,
+  COMPANY_LEGAL_NAME,
+  COMPANY_LONGITUDE,
+  COMPANY_PHONE_DISPLAY,
+  COMPANY_POSTAL_CODE,
+  COMPANY_STREET_ADDRESS,
+} from "@/lib/company";
 
 // Organization Schema
 export function OrganizationSchema() {
@@ -7,8 +17,8 @@ export function OrganizationSchema() {
     "@type": ["Organization", "RealEstateAgent"],
     "@id": "https://www.celesteabode.com/#organization",
     name: "Celeste Abode",
-    legalName: "Celeste Abode Private Limited",
-    alternateName: ["Celeste Abode", "Celeste Abode Real Estate", "Celeste Abode Private Limited"],
+    legalName: COMPANY_LEGAL_NAME,
+    alternateName: ["Celeste Abode", "Celeste Abode Real Estate", COMPANY_LEGAL_NAME, "Celeste Abode Private Limited"],
     url: "https://www.celesteabode.com",
     logo: {
       "@type": "ImageObject",
@@ -42,15 +52,15 @@ export function OrganizationSchema() {
     ],
     address: {
       "@type": "PostalAddress",
-      streetAddress: "615, 6th Floor, Galaxy Blue Sapphire Plaza",
-      addressLocality: "Sector 4, Greater Noida (West)",
-      addressRegion: "Uttar Pradesh",
-      postalCode: "201309",
+      streetAddress: COMPANY_STREET_ADDRESS,
+      addressLocality: COMPANY_ADDRESS_LOCALITY,
+      addressRegion: COMPANY_ADDRESS_REGION,
+      postalCode: COMPANY_POSTAL_CODE,
       addressCountry: "IN",
     },
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+91 9910906306",
+      telephone: COMPANY_PHONE_DISPLAY,
       contactType: "Customer Service",
       areaServed: ["IN"],
       availableLanguage: ["English", "Hindi"],
@@ -253,22 +263,22 @@ export function LocalBusinessSchema() {
     image: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/logocelesteabode.webp",
     "@id": "https://www.celesteabode.com/#localbusiness",
     url: "https://www.celesteabode.com/",
-    telephone: "+91 9910906306",
+    telephone: COMPANY_PHONE_DISPLAY,
     priceRange: "₹",
     description:
       "Independent real estate consulting in Delhi NCR for buyers and investors seeking RERA-safe, data-led property decisions across Noida and Yamuna Expressway.",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "615, 6th Floor, Galaxy Blue Sapphire Plaza, Sector 4",
-      addressLocality: "Greater Noida (West)",
-      addressRegion: "Uttar Pradesh",
-      postalCode: "201309",
+      streetAddress: COMPANY_STREET_ADDRESS,
+      addressLocality: COMPANY_ADDRESS_LOCALITY,
+      addressRegion: COMPANY_ADDRESS_REGION,
+      postalCode: COMPANY_POSTAL_CODE,
       addressCountry: "IN",
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 28.6076655,
-      longitude: 77.4354885,
+      latitude: COMPANY_LATITUDE,
+      longitude: COMPANY_LONGITUDE,
     },
     openingHoursSpecification: [
       {
@@ -358,7 +368,7 @@ export function BrandSchema() {
     "@context": "https://schema.org",
     "@type": "Brand",
     name: "Celeste Abode",
-    alternateName: ["Celeste Abode Real Estate", "Celeste Abode Private Limited"],
+    alternateName: ["Celeste Abode Real Estate", COMPANY_LEGAL_NAME, "Celeste Abode Private Limited"],
     slogan: "Independent real estate advisory services focused on clarity, compliance, and long-term value.",
     description: "Independent real estate consulting in Delhi NCR for buyers and investors seeking RERA-safe, data-led property decisions across Noida and Yamuna Expressway.",
     logo: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/logocelesteabode.webp",

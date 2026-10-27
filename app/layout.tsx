@@ -8,6 +8,7 @@ import "./globals.css";
 import { Chatbot } from "@/components/chatbot";
 import { ConsultationModalGlobal } from "@/components/consultation-modal-global";
 import { validateEnv } from "@/lib/env-validation";
+import { COMPANY_GEO_POSITION, COMPANY_ICBM } from "@/lib/company";
 
 // Validate environment variables in production
 if (process.env.NODE_ENV === 'production') {
@@ -107,8 +108,8 @@ export const metadata: Metadata = {
   other: {
     "geo.region": "IN-UP",
     "geo.placename": "Noida",
-    "geo.position": "28.6076655;77.4354885",
-    "ICBM": "28.6076655, 77.4354885",
+    "geo.position": COMPANY_GEO_POSITION,
+    "ICBM": COMPANY_ICBM,
   },
   icons: {
     // Use the favicon pack from /public/favicon (2).
