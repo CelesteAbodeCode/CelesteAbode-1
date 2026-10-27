@@ -145,6 +145,11 @@ import {
   WhatMakesSiddharthViharDifferentGhaziabadCtaPair,
   whatMakesSiddharthViharDifferentGhaziabadFaqSchemaItems,
 } from "./what-makes-siddharth-vihar-different-ghaziabad-content";
+import {
+  BestAreasBuyFlatNearSiddharthViharContent,
+  BestAreasBuyFlatNearSiddharthViharCtaPair,
+  bestAreasBuyFlatNearSiddharthViharFaqSchemaItems,
+} from "./best-areas-buy-flat-near-siddharth-vihar-ghaziabad-content";
 import { Calendar, Clock, ArrowLeft, ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -194,6 +199,8 @@ const ARTICLE_CONTENT: Record<string, ComponentType> = {
     PrestigeCitySiddharthViharHomebuyers2026Content,
   "what-makes-siddharth-vihar-different-ghaziabad":
     WhatMakesSiddharthViharDifferentGhaziabadContent,
+  "best-areas-buy-flat-near-siddharth-vihar-ghaziabad":
+    BestAreasBuyFlatNearSiddharthViharContent,
 };
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.celesteabode.com";
@@ -245,7 +252,8 @@ export async function generateMetadata({
     post.slug === "ready-to-move-vs-under-construction-siddharth-vihar" ||
     post.slug === "is-godrej-global-business-city-good-investment-2026" ||
     post.slug === "the-prestige-city-siddharth-vihar-homebuyers-2026" ||
-    post.slug === "what-makes-siddharth-vihar-different-ghaziabad"
+    post.slug === "what-makes-siddharth-vihar-different-ghaziabad" ||
+    post.slug === "best-areas-buy-flat-near-siddharth-vihar-ghaziabad"
       ? post.title
       : `${post.title} - Blog`;
   const description = post.excerpt;
@@ -635,6 +643,25 @@ export async function generateMetadata({
       "real estate consultant Ghaziabad",
       "Celeste Abode",
     ],
+    "best-areas-buy-flat-near-siddharth-vihar-ghaziabad": [
+      "Best Areas to Buy a Flat Near Siddharth Vihar Ghaziabad",
+      "property near Siddharth Vihar",
+      "flats near Siddharth Vihar Ghaziabad",
+      "best areas near Siddharth Vihar",
+      "Siddharth Vihar Ghaziabad",
+      "Indirapuram Extension",
+      "flats in Indirapuram",
+      "Vasundhara Ghaziabad",
+      "Vaishali Ghaziabad",
+      "Wave City Ghaziabad",
+      "NH-24 Ghaziabad",
+      "SG Nakshatra Siddharth Vihar",
+      "The Prestige City",
+      "properties in Ghaziabad",
+      "flats in Ghaziabad",
+      "real estate consultant Ghaziabad",
+      "Celeste Abode",
+    ],
     "ready-to-move-vs-under-construction-siddharth-vihar": [
       "ready to move vs under construction Siddharth Vihar",
       "ready to move flats in Siddharth Vihar",
@@ -850,6 +877,7 @@ export default async function BlogPostPage({
   const isGodrejGbcInvest = slug === "is-godrej-global-business-city-good-investment-2026";
   const isPrestigeCitySiddharth = slug === "the-prestige-city-siddharth-vihar-homebuyers-2026";
   const isSiddharthDifferentGhaziabad = slug === "what-makes-siddharth-vihar-different-ghaziabad";
+  const isBestAreasNearSiddharth = slug === "best-areas-buy-flat-near-siddharth-vihar-ghaziabad";
   const isSiddharthGuideLayout =
     isSiddharthVsIndirapuram ||
     isSiddharthConnectivity ||
@@ -859,7 +887,8 @@ export default async function BlogPostPage({
     isReadyVsUcSiddharth ||
     isGodrejGbcInvest ||
     isPrestigeCitySiddharth ||
-    isSiddharthDifferentGhaziabad;
+    isSiddharthDifferentGhaziabad ||
+    isBestAreasNearSiddharth;
   const heroTitle = isSobhaRivana ? "Sobha Rivana, Greater Noida West" : post.title;
   const heroEyebrow = isSobhaRivana
     ? "Project Spotlight | Sector 1, Greater Noida West"
@@ -913,6 +942,8 @@ export default async function BlogPostPage({
       ? "Buyer Guide | The Prestige City Siddharth Vihar 2026"
     : isSiddharthDifferentGhaziabad
       ? "Location Guide | Siddharth Vihar Ghaziabad 2026"
+    : isBestAreasNearSiddharth
+      ? "Location Guide | Best Areas Near Siddharth Vihar 2026"
     : isThreeBhkGreaterNoida
       ? "Greater Noida West & Noida Extension | 2026"
     : isNoidaVsGreaterNoida
@@ -948,6 +979,8 @@ export default async function BlogPostPage({
       ? "A Prestige township on the Siddharth Vihar NH-24 corridor. Built for homebuyers who want return over a longer run."
     : isSiddharthDifferentGhaziabad
       ? "Siddharth Vihar Ghaziabad is the new expressway address. Here is how Siddharth Vihar real estate differs from Indirapuram, Vaishali, and Vasundhara."
+    : isBestAreasNearSiddharth
+      ? "Property near Siddharth Vihar across Indirapuram, Vasundhara, Vaishali, and Wave City. Pick the area that matches your move-in date and your budget."
     : post.excerpt;
 
   const breadcrumbItems = [
@@ -1051,6 +1084,9 @@ export default async function BlogPostPage({
       ) : null}
       {slug === "what-makes-siddharth-vihar-different-ghaziabad" ? (
         <FAQPageSchema faqs={whatMakesSiddharthViharDifferentGhaziabadFaqSchemaItems} />
+      ) : null}
+      {slug === "best-areas-buy-flat-near-siddharth-vihar-ghaziabad" ? (
+        <FAQPageSchema faqs={bestAreasBuyFlatNearSiddharthViharFaqSchemaItems} />
       ) : null}
         <main className="pt-0">
           {/* Hero – image starts from top (behind fixed header) */}
@@ -1258,6 +1294,10 @@ export default async function BlogPostPage({
                     ) : isSiddharthDifferentGhaziabad ? (
                       <div className="mb-6 flex w-full justify-end px-1 sm:px-2">
                         <WhatMakesSiddharthViharDifferentGhaziabadCtaPair direction="row" hero />
+                      </div>
+                    ) : isBestAreasNearSiddharth ? (
+                      <div className="mb-6 flex w-full justify-end px-1 sm:px-2">
+                        <BestAreasBuyFlatNearSiddharthViharCtaPair direction="row" hero />
                       </div>
                     ) : isThreeBhkGreaterNoida || isBestLocationsGreaterNoida ? (
                       <div className="mb-6 flex w-full justify-end px-1 sm:px-2">

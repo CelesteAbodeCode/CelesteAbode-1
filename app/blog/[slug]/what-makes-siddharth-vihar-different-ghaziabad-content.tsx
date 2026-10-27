@@ -27,37 +27,37 @@ const COMPARE_ROWS: { point: string; siddharth: string; other: string }[] = [
   {
     point: "What you buy",
     siddharth:
-      "Mostly new 3 and 4 BHK towers on the Delhi-Meerut Expressway and NH-24. Club, parking, and lifts are current product.",
+      "Mostly new 3 and 4 BHK towers on the Delhi-Meerut Expressway and NH-24. Club, parking, and lifts are new.",
     other:
-      "Indirapuram, Vaishali, and Vasundhara still lead on ready 2 and 3 BHK in live societies. Wave City is a township hold further out.",
+      "Indirapuram, Vaishali, and Vasundhara still lead on ready 2 and 3 BHK in societies people already live in. Wave City is a large township further on the highway.",
   },
   {
     point: "The road",
     siddharth:
-      "This is the expressway address in Ghaziabad. Delhi, Meerut, and many Noida trips sit on the 14-lane stretch and NH-24.",
+      "This is the expressway address in Ghaziabad. Drives to Delhi, Meerut, and many parts of Noida use the 14-lane stretch and NH-24.",
     other:
-      "Vaishali and Indirapuram sit closer to metro and inner Noida last-mile. Vasundhara and Raj Nagar Extension lean on RRTS and daily retail.",
+      "Vaishali and Indirapuram sit closer to metro and to inner Noida. Vasundhara and Raj Nagar Extension sit closer to Namo Bharat and to shops in the lanes.",
   },
   {
     point: "Asking in 2026",
     siddharth:
-      "Portal asking for high-rise is near ₹9,800 per sq ft, with listings from the mid-₹7,000s to about ₹12,000. SG Nakshatra quotes from about ₹8,899 per sq ft before PLC and GST.",
+      "Asking prices for high-rise sit near ₹9,800 per sq ft on property websites, with listings from the mid-₹7,000s to about ₹12,000. SG Nakshatra quotes from about ₹8,899 per sq ft before PLC and GST.",
     other:
-      "Indirapuram high-rise asks near ₹10,500 per sq ft. Settled pockets often cost more per sq ft because shops and schools are already in the lanes.",
+      "Indirapuram high-rise asks near ₹10,500 per sq ft. Older areas often cost more per sq ft because shops and schools are already in the lanes.",
   },
   {
     point: "Daily life",
     siddharth:
-      "Quieter internals, wider roads, newer club living. Shops are growing around the new towers. That is how a new grid starts.",
+      "Quieter inside the project, wider roads, and a newer club. Shops are still growing around the new towers. That is how a new area starts.",
     other:
       "Indirapuram and Vaishali already have kirana, tuition, and chemist next door. That is why families who need keys this year still buy there.",
   },
   {
     point: "Who it fits",
     siddharth:
-      "Buyers who want a new family-size flat, an expressway commute, and a hold of a few years. Siddharth Vihar real estate is built for that clock.",
+      "Buyers who want a new family-size flat, an expressway drive to office, and a few years for the area to grow.",
     other:
-      "Buyers who want to move in now pick a live society. Buyers who want a villa look at Forest Walk. Both jobs exist. This pocket does a different one.",
+      "Buyers who want to move in now pick a ready society. Buyers who want a villa look at Forest Walk. Those are different needs, not worse areas.",
   },
 ];
 
@@ -68,42 +68,42 @@ export const whatMakesSiddharthViharDifferentGhaziabadFaqSchemaItems: {
   {
     question: "What makes Siddharth Vihar different from other Ghaziabad residential areas?",
     answer:
-      "Siddharth Vihar Ghaziabad is the new expressway address. You buy current 3 and 4 BHK towers on NH-24 and the Delhi-Meerut Expressway. Indirapuram, Vaishali, and Vasundhara already work as live-in grids. Siddharth Vihar real estate is the newer product on the highway.",
+      "Siddharth Vihar Ghaziabad is the new expressway address. You buy new 3 and 4 BHK towers on NH-24 and the Delhi-Meerut Expressway. Indirapuram, Vaishali, and Vasundhara already work as places to live now. Siddharth Vihar real estate is the newer housing on the highway.",
   },
   {
     question: "Is property in Siddharth Vihar Ghaziabad a good buy in 2026?",
     answer:
-      "Yes if you want a new home on the expressway and you can match the handover date. Asking sits near ₹9,800 per sq ft on portals, often below Indirapuram high-rise. That entry, plus a national-scale township next door, is why patient buyers look here.",
+      "Yes if you want a new home on the expressway and you can wait for possession. Asking prices sit near ₹9,800 per sq ft on property websites, often below Indirapuram high-rise. That price, plus a large Prestige township next door, is why buyers who can wait a few years look here.",
   },
   {
     question: "How is Siddharth Vihar different from Indirapuram?",
     answer:
-      "Indirapuram is the ready city: shops, schools, and resale 2 and 3 BHK. Siddharth Vihar is newer towers, quieter internals, and a stronger expressway commute. Both are east Ghaziabad. Your move-in date and office decide which one you live in.",
+      "Indirapuram is the ready city: shops, schools, and resale 2 and 3 BHK. Siddharth Vihar has newer towers, a quieter project, and a stronger expressway drive. Both are east Ghaziabad. Your move-in date and office decide which one you live in.",
   },
   {
     question: "How does Siddharth Vihar compare with Vaishali or Vasundhara?",
     answer:
-      "Vaishali is an established commute grid toward Delhi and core Noida. Vasundhara and Raj Nagar Extension sell room-per-rupee near RRTS. Siddharth Vihar sells a new 3 or 4 BHK on NH-24. Different jobs. Same city.",
+      "Vaishali is an older area with a proven drive toward Delhi and core Noida. Vasundhara and Raj Nagar Extension often give more space for the money near Namo Bharat. Siddharth Vihar sells a new 3 or 4 BHK on NH-24. Same city. Different kind of home.",
   },
   {
     question: "What property is launching in Siddharth Vihar Ghaziabad?",
     answer:
-      "SG Nakshatra is the Siddharth Vihar 3 and 4 BHK we tour first, from about ₹8,899 per sq ft plus PLC and GST. AU Cosmos Corner is another Siddharth Vihar shortlist. The Prestige City is the large Prestige township on the same NH-24 corridor. Karyan lists smaller plans on the highway.",
+      "SG Nakshatra is the Siddharth Vihar 3 and 4 BHK we show first, from about ₹8,899 per sq ft plus PLC and GST. AU Cosmos Corner is another Siddharth Vihar project. The Prestige City is the large Prestige township on the same NH-24 highway. Karyan has smaller flats on the highway.",
   },
   {
     question: "Is Siddharth Vihar cheaper than other Ghaziabad areas?",
     answer:
-      "On asking rates, Siddharth Vihar high-rise is often below Indirapuram. That does not make every unit cheap. Add parking, GST on under-construction, and the possession date. We price the stack you will own.",
+      "On asking rates, Siddharth Vihar high-rise is often below Indirapuram. That does not make every flat cheap. Add parking, GST on under-construction, and check the possession date. We quote the flat you will own.",
   },
   {
-    question: "Is Siddharth Vihar good for a longer-run hold?",
+    question: "Is Siddharth Vihar good if I can wait a few years?",
     answer:
-      "Yes. New product, expressway access, Namo Bharat on the Delhi-Ghaziabad-Meerut line since February 2026, and a builder mix that includes SG Group and Prestige on the same road. Returns are not guaranteed. The setup is built for people who can wait a few years.",
+      "Yes. You get new towers, expressway access, Namo Bharat on the Delhi-Ghaziabad-Meerut line since February 2026, and builders that include SG Group and Prestige on the same road. Returns are not guaranteed. This area is built for people who can wait a few years.",
   },
   {
     question: "Can Celeste Abode shortlist property in Siddharth Vihar Ghaziabad?",
     answer:
-      "Yes. Tell us office, budget, and whether you need keys this year or a longer hold. We handle the RERA file. You do not chase a portal. We take you to sites that still fit.",
+      "Yes. Tell us where you work, your budget, and whether you need keys this year or can wait. We handle the RERA papers. You do not have to hunt listings yourself. We take you to projects that match what you asked for.",
   },
 ];
 
@@ -209,17 +209,17 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
           So why do buyers keep asking about Siddharth Vihar Ghaziabad?
         </p>
         <blockquote className="my-8 border-l-4 border-[#CBB27A] bg-gray-50 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
-          Siddharth Vihar is the new expressway address in Ghaziabad. The older pockets already have the lanes. This
-          one has the road, the new towers, and the longer hold.
+          Siddharth Vihar is the new expressway address in Ghaziabad. The older areas already have shops in the lanes.
+          This one has the highway, the new towers, and time for the area to grow.
         </blockquote>
         <p className="text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          That is the difference. Not that other areas failed. They did their job. Property in Siddharth Vihar
-          Ghaziabad is a different job: a current 3 or 4 BHK on NH-24, at an entry that still sits under many settled
-          high-rise asks. Start from{" "}
+          That is the difference. Other areas did not fail. They already work for daily life. Property in Siddharth
+          Vihar Ghaziabad is a different kind of home: a new 3 or 4 BHK on NH-24, at a price that still sits under
+          many older high-rise asking rates. Start from{" "}
           <Link href={PROPERTIES_GHZ} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
             Properties in Ghaziabad
           </Link>{" "}
-          and we will put this pocket next to the ones you already know.
+          and we will compare this area with the ones you already know.
         </p>
       </section>
 
@@ -229,17 +229,18 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Siddharth Vihar Ghaziabad sits on the Delhi-Meerut Expressway and NH-24. That is why Delhi, Meerut, and
-            many Noida commuters land here. Shaheed Sthal metro is a short hop. Namo Bharat has been running on the
-            Delhi-Ghaziabad-Meerut line since February 2026. Time the gate at 9 a.m. The road is the product.
+            Siddharth Vihar Ghaziabad sits on the Delhi-Meerut Expressway and NH-24. That is why people who work in
+            Delhi, Meerut, and many parts of Noida look here. Shaheed Sthal metro is a short drive. Namo Bharat has
+            been running on the Delhi-Ghaziabad-Meerut line since February 2026. Check the drive to your office in the
+            morning. The highway is why this area works.
           </p>
           <p>
-            Inside the projects, the story is new family-size flats. 3 and 4 BHK. Wider internals. A club that is not
-            15 years old. Shops grow around the towers as they finish. That is how every new Ghaziabad grid has
-            started. Vaishali and Indirapuram already finished that chapter. Siddharth Vihar is writing this one.
+            Inside the projects you get new family-size flats: 3 and 4 BHK, wider insides, and a club that is not 15
+            years old. Shops grow around the towers as they finish. That is how every new Ghaziabad area has started.
+            Vaishali and Indirapuram already finished that stage. Siddharth Vihar is in this stage now.
           </p>
           <p>
-            The home we tour first here is{" "}
+            The home we show first here is{" "}
             <Link href={SG_NAKSHATRA} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               SG Nakshatra
             </Link>
@@ -247,11 +248,11 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
             <Link href={AU_COSMOS} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               AU Cosmos Corner
             </Link>{" "}
-            is the other Siddharth Vihar shortlist.{" "}
+            is the other Siddharth Vihar project.{" "}
             <Link href={PRESTIGE_CITY} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               The Prestige City
             </Link>{" "}
-            is the large Prestige township on the same highway, built for a longer run.
+            is the large Prestige township on the same highway, built for buyers who want return over a longer run.
           </p>
         </div>
       </section>
@@ -268,7 +269,7 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          Siddharth Vihar Ghaziabad sits on the expressway. That road is why this pocket is on 2026 shortlists.
+          Siddharth Vihar Ghaziabad sits on the expressway. That road is why buyers look here in 2026.
         </figcaption>
       </figure>
 
@@ -278,13 +279,14 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Siddharth Vihar real estate in 2026 is new supply. Portal asking for high-rise sits near ₹9,800 per sq ft.
-            That is often below Indirapuram high-rise near ₹10,500. You still add parking and GST on under-construction.
-            The all-in number is what you hold. We price the unit, not the average.
+            Siddharth Vihar real estate in 2026 is new supply. Asking prices for high-rise sit near ₹9,800 per sq ft on
+            property websites. That is often below Indirapuram high-rise near ₹10,500. You still add parking and GST on
+            under-construction. The full amount you pay is what matters. We quote the actual flat, not an average.
           </p>
           <p>
-            Other Ghaziabad pockets sell a different kind of certainty. Indirapuram has resale depth and rental demand
-            today. Vaishali has a settled commute. Vasundhara and Raj Nagar Extension stretch the rupee further.{" "}
+            Other Ghaziabad areas offer a different kind of certainty. Indirapuram has more resale flats and rental
+            demand today. Vaishali has a proven daily drive. Vasundhara and Raj Nagar Extension often cost less for
+            the space you get.{" "}
             <Link href={FUSION_VASUNDHARA} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               Fusion Vasundhara
             </Link>{" "}
@@ -292,19 +294,20 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
             <Link href={PERIGON_VASUNDHARA} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               Perigon Vasundhara
             </Link>{" "}
-            are those compares if you want that grid. Wave City is a longer township hold.{" "}
+            are the projects we show if you want that area. Wave City is a larger township further on the highway.{" "}
             <Link href={FOREST_WALK} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               Forest Walk Villa
             </Link>{" "}
-            is a villa product, not a Siddharth Vihar flat.
+            is a villa, not a Siddharth Vihar flat.
           </p>
           <p>
-            What Siddharth Vihar real estate does better is the mix of a new tower, an expressway gate, and an entry
-            that still leaves room for a hold. That is why investors and end users who can wait both look here.{" "}
+            What Siddharth Vihar real estate does better is the mix of a new tower, an expressway drive, and a price
+            that still leaves room to grow. That is why people who will live here, and people who can wait a few years,
+            both look here.{" "}
             <Link href={KARYAN_NH24} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               Karyan on NH-24
             </Link>{" "}
-            is the smaller-plan compare on the same road if 3 BHK at Nakshatra is past your EMI.
+            has smaller flats on the same road if a 3 BHK at Nakshatra is above your EMI.
           </p>
         </div>
       </section>
@@ -321,7 +324,7 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          New 3 and 4 BHK on NH-24. That is the Siddharth Vihar real estate product in 2026.
+          New 3 and 4 BHK on NH-24. That is Siddharth Vihar real estate in 2026.
         </figcaption>
       </figure>
 
@@ -330,8 +333,8 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
           How It Compares
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          Other Ghaziabad areas are not the problem. They do a different job. Read the row that matches how you will
-          use the home.
+          Other Ghaziabad areas are not the problem. They suit a different buyer. Read the row that matches how you
+          will use the home.
         </p>
         <div className="overflow-x-auto rounded-2xl border border-gray-200">
           <table className="w-full min-w-[640px] text-left text-sm text-gray-700">
@@ -361,23 +364,23 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Property in Siddharth Vihar Ghaziabad is a 2026 shortlist if you want a new home on the expressway. SG
-            Nakshatra is the 3 and 4 BHK we walk first. The Prestige City is the township on the same NH-24 stretch if
-            you want Prestige and a longer hold. AU Cosmos Corner keeps you on the Siddharth Vihar gate.
+            Property in Siddharth Vihar Ghaziabad is worth a look in 2026 if you want a new home on the expressway. SG
+            Nakshatra is the 3 and 4 BHK we show first. The Prestige City is the township on the same NH-24 stretch if
+            you want Prestige and return over a longer run. AU Cosmos Corner is also in Siddharth Vihar.
           </p>
           <p>
-            That mix is what other residential areas in Ghaziabad do not offer in one place: current high-rise, a
-            national township next door, and a highway that already carries Delhi NCR traffic. You can still buy a
-            ready floor in Indirapuram if you need keys this year. You can still buy Vasundhara if the rupee has to
-            stretch. Siddharth Vihar is for the buyer who wants the new address.
+            That mix is what other residential areas in Ghaziabad do not offer in one place: new high-rise, a large
+            Prestige township next door, and a highway that already carries Delhi NCR traffic. You can still buy a
+            ready floor in Indirapuram if you need keys this year. You can still buy Vasundhara if you need to keep
+            the budget tighter. Siddharth Vihar is for the buyer who wants the new address.
           </p>
           <p>
-            We treat RERA as our job. We read the file for the tower you are actually buying. You do not get sent to a
-            government portal. Clean papers are how a hold on this highway should start. See{" "}
+            We treat RERA as our job. We read the papers for the tower you are actually buying. You do not get sent to
+            a government website. Clean papers are how a buy on this highway should start. See{" "}
             <Link href={FLATS_GHZ} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               flats in Ghaziabad
             </Link>{" "}
-            if you want the wider city next to this pocket.
+            if you want the rest of the city as well.
           </p>
         </div>
       </section>
@@ -394,7 +397,7 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          Property in Siddharth Vihar Ghaziabad is the new expressway home. Other pockets keep the live-in job.
+          Property in Siddharth Vihar Ghaziabad is the new expressway home. Other areas are for buyers who need to live in now.
         </figcaption>
       </figure>
 
@@ -404,9 +407,9 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            We work for the buyer in Ghaziabad. You tell us the commute, the budget, and whether Siddharth Vihar is
-            the home or the hold. We put SG Nakshatra and The Prestige City next to Indirapuram or Vasundhara if that
-            still helps, then we take you to the gate.
+            We work for the buyer in Ghaziabad. You tell us the drive to office, the budget, and whether you want to
+            live here or wait a few years for returns. We compare SG Nakshatra and The Prestige City with Indirapuram
+            or Vasundhara if that still helps. Then we take you to the projects that match.
           </p>
         </div>
 
@@ -421,8 +424,7 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#CBB27A]">Ready to shortlist?</p>
               <p className="mt-1 text-sm leading-snug text-white/70">
-                Tell us office, budget, and Siddharth Vihar or another Ghaziabad pocket. We will walk the gate with
-                you.
+                Tell us where you work, your budget, and whether you want Siddharth Vihar or another Ghaziabad area. We will visit these places with you.
               </p>
             </div>
           </div>

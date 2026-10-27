@@ -54,7 +54,7 @@ const COMPARE_ROWS: { point: string; helps: string; wait: string }[] = [
     helps:
       "The Prestige City sits on the NH-24 growth stretch buyers already search as Siddharth Vihar. SG Nakshatra, AU Cosmos Corner, and Karyan sit on the same road if you want a second compare.",
     wait:
-      "Drive the Prestige gate at office hour. The commute is a strength of this belt. Time it once so the hold feels real.",
+      "Drive from The Prestige City to office at peak hour. The commute is a strength of this belt. Do it once so you know it is real.",
   },
 ];
 
@@ -65,7 +65,7 @@ export const prestigeCitySiddharthViharHomebuyers2026FaqSchemaItems: {
   {
     question: "Is The Prestige City in Siddharth Vihar?",
     answer:
-      "Yes in the way buyers mean it. The Prestige City sits on the NH-24 corridor people already search as Siddharth Vihar, with the listing at Indirapuram Extension. Same growth stretch. A Prestige township on that highway is the product.",
+      "Yes in the way buyers mean it. The Prestige City sits on the NH-24 stretch people already search as Siddharth Vihar, with the listing at Indirapuram Extension. Same growth road. What you are buying is a Prestige township on that highway.",
   },
   {
     question: "Is The Prestige City the right choice for homebuyers in 2026?",
@@ -274,7 +274,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
             The Prestige City Ghaziabad is an east Ghaziabad buy on NH-24. That is a real commute into Delhi, Meerut,
-            and Noida. Drive the gate at 9 a.m. once. Most buyers who already use this road like what they see.
+            and Noida. Drive from the project to office at 9 a.m. once. Most buyers who already use this road like what they see.
           </p>
           <p>
             You are buying a new township, not a 15-year-old society. That is the upside. Fresh plans, club and open
@@ -317,7 +317,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          NH-24, Namo Bharat, and a Prestige township. Time the gate once. The commute is why this corridor holds value.
+          NH-24, Namo Bharat, and a Prestige township. Time the commute once. That drive is why this highway holds value.
         </figcaption>
       </figure>
 
@@ -326,7 +326,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
           Why It Works For A Longer Run
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          Read this as a 2026 homebuyer sheet. The hold is the product.
+          Read this as a 2026 homebuyer sheet. The wait is the point of this buy.
         </p>
         <div className="overflow-x-auto rounded-2xl border border-gray-200">
           <table className="w-full min-w-[640px] text-left text-sm text-gray-700">

@@ -43,7 +43,7 @@ const COMPARE_ROWS: { point: string; ready: string; under: string }[] = [
   {
     point: "Rent and hold",
     ready: "Rent can start once the unit is live. Yield is real only if a tenant will pay that EMI band.",
-    under: "You hold through construction. The investment case is a newer product on the expressway if possession lands.",
+    under: "You wait through construction. The investment case is a newer tower on the expressway if possession lands.",
   },
   {
     point: "Buy this if",
@@ -204,7 +204,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
         </p>
         <blockquote className="mt-8 rounded-r-xl border-l-4 border-[#CBB27A] bg-amber-50/60 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
           Ready if you need to live here this year and you want to walk the actual home. Under construction if you can
-          wait and the all-in after GST still fits. Same pin. Different clock.
+          wait and the full cost after GST still fits. Same locality. Different wait.
         </blockquote>
       </header>
 
@@ -261,8 +261,8 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Under construction flats in Siddharth Vihar are the main product on this pin. New 3 and 4 BHK towers, wider
-            internals, and an expressway address.{" "}
+            Under construction flats in Siddharth Vihar are what this locality mainly sells. New 3 and 4 BHK towers,
+            quieter inside the project, and an expressway address.{" "}
             <Link href={SG_NAKSHATRA} className="font-medium text-[#CBB27A] hover:underline">
               SG Nakshatra
             </Link>{" "}
@@ -280,14 +280,14 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
           <p>
             The cheaper headline is not the full number. GST on remaining construction, parking, and PLC change the
             EMI. Delay is the other cost. You hold through cranes. That can still be the right buy if you do not need
-            the bedroom this year and you want a current product below much of Indirapuram high-rise asking near
+            the bedroom this year and you want a new tower below much of Indirapuram high-rise asking near
             ₹10,500 per sq ft. Portal asking for Siddharth Vihar high-rise sits near ₹9,800. Price the stack, not the
             average.
           </p>
           <p>
             We handle the RERA file on the project you like. You do not need to chase a government portal for that.
-            What you do need is one Tuesday drive from the gate, because the expressway helps Delhi, Meerut side, and
-            many Noida trips only if that last mile works for you.
+            What you do need is one Tuesday drive from the project to office, because the expressway helps Delhi, Meerut
+            side, and many Noida trips only if that last stretch works for you.
           </p>
         </div>
       </section>
@@ -347,7 +347,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
             Property in Siddharth Vihar Ghaziabad sits east of the Hindon, on the 14-lane Delhi-Meerut Expressway and
-            NH-24. That is why people buy here to live and to hold. Internals are newer and quieter than a filled-in
+            NH-24. That is why people buy here to live and to wait a few years. The insides are newer and quieter than a filled-in
             khand. Daily retail is growing with the towers. You are next to Indirapuram for a mall or a specialist
             clinic. Stage of construction does not change that map. It changes when you get keys. For a Siddharth
             Vihar under-construction 3 BHK we start with{" "}
@@ -358,7 +358,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
             <Link href={PRESTIGE_CITY} className="font-medium text-[#CBB27A] hover:underline">
               The Prestige City
             </Link>
-            . Drive both gates.
+            . Drive both projects to office.
           </p>
           <p>
             Write three things before the visit: where you work, when you need the bedroom, and the all-in number

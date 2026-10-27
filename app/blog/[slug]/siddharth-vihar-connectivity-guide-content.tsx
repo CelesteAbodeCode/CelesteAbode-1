@@ -47,7 +47,7 @@ const ROUTE_ROWS: { dest: string; typical: string; how: string }[] = [
   },
   {
     dest: "Shaheed Sthal (Red Line)",
-    typical: "About 3.5 to 6 km from most gates. Often 10 to 15 minutes by car or auto.",
+    typical: "About 3.5 to 6 km from most towers. Often 10 to 15 minutes by car or auto.",
     how: "This is the main Siddharth Vihar metro connectivity story on the Delhi Metro Red Line.",
   },
   {
@@ -81,7 +81,7 @@ export const siddharthViharConnectivityFaqSchemaItems: { question: string; answe
   {
     question: "How long is Siddharth Vihar to Noida?",
     answer:
-      "Noida Sector 62-63 is about 8 km. Off-peak many people do it in 15 to 20 minutes. Blue Line at Noida Electronic City is a similar band, about 5 to 8 km depending on the tower gate. Siddharth Vihar to Noida is an expressway and NH-24 trip, not a metro-at-the-door trip.",
+      "Noida Sector 62-63 is about 8 km. Off-peak many people do it in 15 to 20 minutes. Blue Line at Noida Electronic City is a similar band, about 5 to 8 km depending on the tower. Siddharth Vihar to Noida is an expressway and NH-24 trip, not a metro-at-the-door trip.",
   },
   {
     question: "What is Siddharth Vihar metro connectivity?",
@@ -91,7 +91,7 @@ export const siddharthViharConnectivityFaqSchemaItems: { question: string; answe
   {
     question: "Is Namo Bharat useful from Siddharth Vihar?",
     answer:
-      "Yes. The Delhi-Ghaziabad-Meerut Namo Bharat line has been running since February 2026. Ghaziabad Namo Bharat station is close to Shaheed Sthal, with a short hop between the two. Useful if you go toward Sarai Kale Khan or Meerut. Still add the road time from your gate to the station.",
+      "Yes. The Delhi-Ghaziabad-Meerut Namo Bharat line has been running since February 2026. Ghaziabad Namo Bharat station is close to Shaheed Sthal, with a short hop between the two. Useful if you go toward Sarai Kale Khan or Meerut. Still add the road time from your tower to the station.",
   },
   {
     question: "Is Indirapuram closer than Delhi or Noida from Siddharth Vihar?",
@@ -101,7 +101,7 @@ export const siddharthViharConnectivityFaqSchemaItems: { question: string; answe
   {
     question: "Can Celeste Abode map my commute from a Siddharth Vihar project?",
     answer:
-      "Yes. Tell us where you work or where the kids go to school. We time the drive from the actual project gate, not from a locality pin, and we shortlist stacks on NH-24 that still fit. You keep the final call.",
+      "Yes. Tell us where you work or where the kids go to school. We time the drive from the actual project, not from a locality pin, and we shortlist stacks on NH-24 that still fit. You keep the final call.",
   },
 ];
 
@@ -219,7 +219,7 @@ export function SiddharthViharConnectivityGuideContent() {
           people who go to Noida, and people who buy to hold. This guide is the route map we walk on site visits.
         </p>
         <blockquote className="mt-8 rounded-r-xl border-l-4 border-[#CBB27A] bg-amber-50/60 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
-          Time the drive from the project gate at 9 a.m. Maps on Sunday is not your commute. The expressway is the
+          Time the drive from the project at 9 a.m. Maps on Sunday is not your commute. The expressway is the
           strength. The last kilometre still decides the day.
         </blockquote>
       </header>
@@ -240,7 +240,7 @@ export function SiddharthViharConnectivityGuideContent() {
             <Link href={AU_COSMOS} className="font-medium text-[#CBB27A] hover:underline">
               AU Cosmos Corner
             </Link>{" "}
-            are two projects we show when someone wants that highway pin. The slip road and the gate still matter. A
+            are two projects we show when someone wants that highway pin. The slip road and the project entrance still matter. A
             society 400 metres off the ramp does not live like a board that only says NH-24.
           </p>
           <p>
@@ -248,7 +248,7 @@ export function SiddharthViharConnectivityGuideContent() {
             <Link href={PROPERTIES_GHZ} className="font-medium text-[#CBB27A] hover:underline">
               properties in Ghaziabad
             </Link>{" "}
-            if you already know you want this belt. Then we time the actual gate, not a locality average.
+            if you already know you want this belt. Then we time the actual project, not a locality average.
           </p>
         </div>
       </section>
@@ -295,7 +295,7 @@ export function SiddharthViharConnectivityGuideContent() {
           <p>
             Siddharth Vihar to Noida is a short highway run, not a far township commute. Sector 62-63 is about 8 km.
             Off-peak, 15 to 20 minutes is common. Peak can stretch, especially at the Indirapuram-NH-24 junction. Blue
-            Line at Noida Electronic City is about 5 to 8 km from most gates, so some people drive to metro instead of
+            Line at Noida Electronic City is about 5 to 8 km from most towers, so some people drive to metro instead of
             driving the whole office trip.
           </p>
           <p>
@@ -337,7 +337,7 @@ export function SiddharthViharConnectivityGuideContent() {
           <p>
             Namo Bharat on the Delhi-Ghaziabad-Meerut line has been running since February 2026. Ghaziabad Namo Bharat
             station sits close to Shaheed Sthal, roughly a few hundred metres, with a short hop between rail and metro.
-            That helps if you go toward Sarai Kale Khan or Meerut. Add the road from your gate to the station. The
+            That helps if you go toward Sarai Kale Khan or Meerut. Add the road from your tower to the station. The
             train does not start in your living room.
           </p>
           <p>
@@ -360,7 +360,7 @@ export function SiddharthViharConnectivityGuideContent() {
             <Link href={FLATS_GHZ} className="font-medium text-[#CBB27A] hover:underline">
               flat in Ghaziabad
             </Link>{" "}
-            that is already in that lived-in grid, Indirapuram is the ready side. If you want the newer highway product,
+            that is already in a ready area, Indirapuram is the ready side. If you want the newer highway home,
             stay on the Siddharth Vihar pin.
           </p>
           <p>
@@ -368,7 +368,7 @@ export function SiddharthViharConnectivityGuideContent() {
             <Link href={PRESTIGE_CITY} className="font-medium text-[#CBB27A] hover:underline">
               The Prestige City
             </Link>{" "}
-            is the large township-style file we show when someone wants that mix. Drive that gate the same way you
+            is the large township we show when someone wants that mix. Drive that project the same way you
             would drive SG Nakshatra. The board says Indirapuram. The commute is still a highway commute.
           </p>
           <p>
@@ -402,7 +402,7 @@ export function SiddharthViharConnectivityGuideContent() {
           Typical NCR routes at a glance
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          Distances are locality ranges. Your tower gate can sit closer or farther. Off-peak times assume a clear
+          Distances are locality ranges. Your tower can sit closer or farther. Off-peak times assume a clear
           expressway. Peak hour is a different trip.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
@@ -452,8 +452,8 @@ export function SiddharthViharConnectivityGuideContent() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Tell us where you work, where the kids go, or whether you are buying to hold. We time the commute from the
-            actual gate, check project papers, and only take you to sites that still fit. Then{" "}
+            Tell us where you work, where the kids go, or whether you are buying to wait a few years. We time the commute
+            from the actual project, check project papers, and only take you to sites that still fit. Then{" "}
             <Link href={CONSULT} className="font-medium text-[#CBB27A] hover:underline">
               book a free consultation
             </Link>
@@ -472,7 +472,7 @@ export function SiddharthViharConnectivityGuideContent() {
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#CBB27A]">Ready to shortlist?</p>
               <p className="mt-1 text-sm leading-snug text-white/70">
-                Share your office or school pin. We will time Siddharth Vihar from the gate, not from a brochure map.
+                Share your office or school pin. We will time Siddharth Vihar from the project, not from a brochure map.
               </p>
             </div>
           </div>

@@ -34,7 +34,7 @@ const COMPARE_ROWS: { point: string; two: string; three: string }[] = [
   {
     point: "What is on the ground (2026)",
     two: "Thinner in new Siddharth Vihar launches. Some inventory and nearby NH-24 compact units exist. Ready 2 BHK is easier in older east Ghaziabad societies.",
-    three: "The main product. SG Nakshatra is the 3 and 4 BHK we tour first. Portal asking for Siddharth Vihar high-rise sits near ₹9,800 per sq ft.",
+    three: "The size this area mainly sells. SG Nakshatra is the 3 and 4 BHK we show first. Asking prices for Siddharth Vihar high-rise sit near ₹9,800 per sq ft.",
   },
   {
     point: "Rent",
@@ -42,7 +42,7 @@ const COMPARE_ROWS: { point: string; two: string; three: string }[] = [
     three: "Family tenants, longer stays. Vacancy can last if you overprice. Price the unit against real comps, not the brochure.",
   },
   {
-    point: "Resale in this pocket",
+    point: "Resale in this area",
     two: "Works if the tower has other 2 BHKs. Harder if every neighbour bought 3 and 4 BHK and you are the odd floor.",
     three: "Deeper buyer pool for families who want a new home on the expressway. Possession date and builder delivery still decide the next sale.",
   },
@@ -57,7 +57,7 @@ export const twoVsThreeBhkSiddharthViharFaqSchemaItems: { question: string; answ
   {
     question: "Which is better, 2 BHK or 3 BHK flats in Siddharth Vihar?",
     answer:
-      "3 BHK if you will live in the home or hold a family-size unit on the expressway. 2 BHK if EMI and a smaller ticket come first. Siddharth Vihar new stock is heavier on 3 and 4 BHK, so check live inventory before you decide the size in your head.",
+      "3 BHK if you will live in the home or want a family-size flat on the expressway. 2 BHK if EMI and a smaller budget come first. Siddharth Vihar new stock is heavier on 3 and 4 BHK, so check live inventory before you decide the size in your head.",
   },
   {
     question: "Are there 2 BHK flats in Siddharth Vihar?",
@@ -82,12 +82,12 @@ export const twoVsThreeBhkSiddharthViharFaqSchemaItems: { question: string; answ
   {
     question: "Should I buy a 2 BHK in Indirapuram instead of Siddharth Vihar?",
     answer:
-      "Only if you need a ready 2 BHK this year and you want shops already in the lanes. That is a different product, not a better version of Siddharth Vihar. If you want a new tower and the expressway, stay on this side and match the size to budget.",
+      "Only if you need a ready 2 BHK this year and you want shops already in the lanes. That is a different kind of home, not a better version of Siddharth Vihar. If you want a new tower and the expressway, stay on this side and match the size to budget.",
   },
   {
     question: "What size is a 3 BHK in Siddharth Vihar?",
     answer:
-      "It depends on the project. SG Nakshatra 3 BHK plans sit around 2,225 and 2,450 sq ft, with 4 BHK at about 3,200 sq ft. The Prestige City is a different mix on Indirapuram Extension. Compare carpet and the gate, not just BHK on the hoarding.",
+      "It depends on the project. SG Nakshatra 3 BHK plans sit around 2,225 and 2,450 sq ft, with 4 BHK at about 3,200 sq ft. The Prestige City is a different mix on Indirapuram Extension. Compare carpet area, not just BHK on the hoarding.",
   },
   {
     question: "Can you shortlist both 2 BHK and 3 BHK for my budget?",
@@ -200,8 +200,8 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
           to Delhi or Noida, or buy to hold. Pick the rooms you will use, not the floor plan that photographs well.
         </p>
         <blockquote className="mt-8 rounded-r-xl border-l-4 border-[#CBB27A] bg-amber-50/60 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
-          2 BHK if the ticket has to stay tight. 3 BHK if you will live here or you want the size this market actually
-          sells. Walk both plans from the same gate.
+          2 BHK if the EMI has to stay tight. 3 BHK if you will live here or you want the size this market actually
+          sells. Walk both plans in the same project.
         </blockquote>
       </header>
 
@@ -235,7 +235,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
             <Link href={PRESTIGE_CITY} className="font-medium text-[#CBB27A] hover:underline">
               The Prestige City
             </Link>{" "}
-            is the large township on Indirapuram Extension. Same NH-24, different pin. Drive that gate at office hour
+            is the large township on Indirapuram Extension. Same NH-24, different pin. Drive from there at office hour
             the same way you would Siddharth Vihar.
           </p>
         </div>
@@ -264,7 +264,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
             3 BHK flats in Siddharth Vihar are the size most new buyers actually tour. Families want a third room.
-            Investors want the product this pocket resells.{" "}
+            Investors want the size this area resells.{" "}
             <Link href={SG_NAKSHATRA} className="font-medium text-[#CBB27A] hover:underline">
               SG Nakshatra
             </Link>{" "}
@@ -362,7 +362,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
             <Link href={PRESTIGE_CITY} className="font-medium text-[#CBB27A] hover:underline">
               The Prestige City
             </Link>
-            . Two files. Two gates. One budget sheet.
+            . Two projects. One budget sheet.
           </p>
           <p>
             If you need keys this year, start from{" "}

@@ -51,7 +51,7 @@ const COMPARE_ROWS: {
   },
   {
     point: "Invest vs live-now",
-    siddharth: "Lower entry than Indirapuram, newer product, expressway location. Better if you can hold through handover.",
+    siddharth: "Lower entry than Indirapuram, newer towers, expressway location. Better if you can wait through handover.",
     indirapuram: "Deeper ready stock and rental demand today. Better if you need keys this year.",
   },
   {
@@ -65,12 +65,12 @@ export const siddharthViharVsIndirapuramFaqSchemaItems: { question: string; answ
   {
     question: "Which is better to live in, Siddharth Vihar or Indirapuram?",
     answer:
-      "Indirapuram if you want schools, a chemist, and a home this year. Siddharth Vihar if you want a newer tower, quieter internals, and an expressway address. Both work. Your office and your move-in date decide which one fits.",
+      "Indirapuram if you want schools, a chemist, and a home this year. Siddharth Vihar if you want a newer tower, a quieter project, and an expressway address. Both work. Your office and your move-in date decide which one fits.",
   },
   {
     question: "I work in Noida Sector 62. Should I buy in Siddharth Vihar or Indirapuram?",
     answer:
-      "Both can work. Indirapuram is often a shorter inner last mile to 62-63 and Blue Line. Siddharth Vihar is strong if you use the Delhi-Meerut Expressway, and many Noida trips still sit in a similar time band. Do one 9 a.m. drive from each gate before you book. Sunday Google Maps is not the same trip.",
+      "Both can work. Indirapuram is often a shorter inner last mile to 62-63 and Blue Line. Siddharth Vihar is strong if you use the Delhi-Meerut Expressway, and many Noida trips still sit in a similar time band. Do one 9 a.m. drive from each project to office before you book. Sunday Google Maps is not the same trip.",
   },
   {
     question: "Is Siddharth Vihar cheaper than Indirapuram in 2026?",
@@ -80,7 +80,7 @@ export const siddharthViharVsIndirapuramFaqSchemaItems: { question: string; answ
   {
     question: "Will I get a ready flat or will I wait for construction?",
     answer:
-      "Indirapuram has more ready and resale 2 and 3 BHK, especially in Shakti Khand and Niti Khand. Siddharth Vihar has more new 3 and 4 BHK, including projects that are building now. That new stock is the investment story: you buy a current product on the expressway, not a 15-year-old floor. Indirapuram Extension on NH-24 is also a new project buy, even if the name says Indirapuram.",
+      "Indirapuram has more ready and resale 2 and 3 BHK, especially in Shakti Khand and Niti Khand. Siddharth Vihar has more new 3 and 4 BHK, including projects that are building now. That new stock is the investment story: you buy a new tower on the expressway, not a 15-year-old floor. Indirapuram Extension on NH-24 is also a new project buy, even if the name says Indirapuram.",
   },
   {
     question: "Is there metro in Siddharth Vihar like Indirapuram?",
@@ -95,7 +95,7 @@ export const siddharthViharVsIndirapuramFaqSchemaItems: { question: string; answ
   {
     question: "Should I look at Vasundhara instead?",
     answer:
-      "Some buyers add Vasundhara when they want another east Ghaziabad option. Fusion Vasundhara and Perigon Vasundhara are the two we currently list there. Drive to office from that gate as well. It is another area, not a replacement for Siddharth Vihar or Indirapuram.",
+      "Some buyers add Vasundhara when they want another east Ghaziabad option. Fusion Vasundhara and Perigon Vasundhara are the two we currently list there. Drive to office from there as well. It is another area, not a replacement for Siddharth Vihar or Indirapuram.",
   },
   {
     question: "Is Siddharth Vihar good for investment?",
@@ -213,7 +213,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
       <header className="mb-12 scroll-mt-24" id="lead">
         <p className="text-lg leading-[1.75] text-gray-700 md:text-xl">
           A lot of buyers end up on the same call with us: Siddharth Vihar vs Indirapuram. Both are in east Ghaziabad.
-          Both sit off NH-24. They just do different jobs. Indirapuram is the ready city: societies, schools, chemist
+          Both sit off NH-24. They are not the same kind of area. Indirapuram is the ready city: societies, schools, chemist
           downstairs. Siddharth Vihar is the newer expressway side: fresh 3 and 4 BHK towers, a lower entry rate, and
           a stronger hold if you are buying to invest. This is written so you pick the right one, whether you live here,
           commute out, or buy to hold.
@@ -251,7 +251,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
             <Link href={PRESTIGE_CITY} className="font-medium text-[#CBB27A] hover:underline">
               The Prestige City
             </Link>{" "}
-            is the large one we show when someone wants that mix. Drive that gate at office time. Do not assume it
+            is the large one we show when someone wants that mix. Drive from there at office time. Do not assume it
             feels like Niti Khand because the board says Indirapuram.
           </p>
         </div>
@@ -302,7 +302,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
             <Link href={FLATS_GHZ} className="font-medium text-[#CBB27A] hover:underline">
               flats in Ghaziabad
             </Link>{" "}
-            and pick by society, not by average rate. A new launch on Indirapuram Extension is not the same product as
+            and pick by society, not by average rate. A new launch on Indirapuram Extension is not the same kind of home as
             a 15-year-old khand, even when both say Indirapuram. Some buyers also look at Vasundhara as a third east
             Ghaziabad option.{" "}
             <Link href={FUSION_VASUNDHARA} className="font-medium text-[#CBB27A] hover:underline">
@@ -329,7 +329,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          Both use NH-24. The 9 a.m. drive from the actual gate still decides it.
+          Both use NH-24. The 9 a.m. drive from each project to office still decides it.
         </figcaption>
       </figure>
 
@@ -342,7 +342,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
             If you work in Noida Sector 62 or 63, both areas can work. Indirapuram is often a shorter inner run to Blue
             Line. Siddharth Vihar is stronger on the expressway: Delhi, Meerut side, NH-9, and many Noida trips that
             already use NH-24. Shaheed Sthal metro is about 5 km, so metro days need an auto or car. That is normal for
-            this belt. A Tuesday 9 a.m. drive from the tower gate is still the honest test. Sunday Maps can look
+            this belt. A Tuesday 9 a.m. drive from the tower to office is still the honest test. Sunday Maps can look
             faster than a working day.
           </p>
           <p>
@@ -411,7 +411,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          A new project on NH-24 is not the same as a ready society in Indirapuram. Price the gate you will actually use.
+          A new project on NH-24 is not the same as a ready society in Indirapuram. Price the home you will actually live in.
         </figcaption>
       </figure>
 

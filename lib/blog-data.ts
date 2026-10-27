@@ -720,6 +720,28 @@ export const blogPosts: BlogPost[] = [
     ogImageAlt:
       "Siddharth Vihar Ghaziabad: high-rise district under construction beside the expressway",
   },
+  {
+    id: 34,
+    title: "Best Areas to Buy a Flat Near Siddharth Vihar, Ghaziabad",
+    slug: "best-areas-buy-flat-near-siddharth-vihar-ghaziabad",
+    excerpt:
+      "Best areas near Siddharth Vihar: property near Siddharth Vihar and flats near Siddharth Vihar Ghaziabad in Indirapuram, Vasundhara, Vaishali, and Wave City.",
+    category: "Location Intelligence",
+    readTime: "8 min read",
+    date: "October 28, 2026",
+    image:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Blog%3A%20Best%20areas%20near%20Siddharth%20Vihar/Best%20areas%20near%20Siddharth%20Vihar_1.webp",
+    featured: true,
+    views: "0",
+    heroFullscreen: true,
+    metaTitle: "Best Areas to Buy a Flat Near Siddharth Vihar, Ghaziabad",
+    metaDescription:
+      "Best areas to buy a flat near Siddharth Vihar, Ghaziabad: property near Siddharth Vihar and flats near Siddharth Vihar Ghaziabad across Indirapuram, Vasundhara, Vaishali, and Wave City.",
+    ogImage:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Blog%3A%20Best%20areas%20near%20Siddharth%20Vihar/Best%20areas%20near%20Siddharth%20Vihar_1.webp",
+    ogImageAlt:
+      "Best areas to buy a flat near Siddharth Vihar Ghaziabad: high-rise homes beside the expressway",
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
@@ -1037,6 +1059,7 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
   }
   if (currentSlug === "siddharth-vihar-vs-indirapuram") {
     const prioritySlugs = [
+      "best-areas-buy-flat-near-siddharth-vihar-ghaziabad",
       "what-makes-siddharth-vihar-different-ghaziabad",
       "the-prestige-city-siddharth-vihar-homebuyers-2026",
       "ready-to-move-vs-under-construction-siddharth-vihar",
@@ -1199,11 +1222,29 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
   }
   if (currentSlug === "what-makes-siddharth-vihar-different-ghaziabad") {
     const prioritySlugs = [
+      "best-areas-buy-flat-near-siddharth-vihar-ghaziabad",
       "siddharth-vihar-vs-indirapuram",
       "the-prestige-city-siddharth-vihar-homebuyers-2026",
       "2-bhk-vs-3-bhk-flats-siddharth-vihar",
       "siddharth-vihar-connectivity-guide",
       "ready-to-move-vs-under-construction-siddharth-vihar",
+      "best-neighborhoods-ghaziabad-value-growth-2026",
+    ];
+    const picked: BlogPost[] = [];
+    for (const s of prioritySlugs) {
+      const post = others.find((p) => p.slug === s);
+      if (post) picked.push(post);
+    }
+    const rest = others.filter((p) => !prioritySlugs.includes(p.slug));
+    return [...picked, ...rest].slice(0, limit);
+  }
+  if (currentSlug === "best-areas-buy-flat-near-siddharth-vihar-ghaziabad") {
+    const prioritySlugs = [
+      "what-makes-siddharth-vihar-different-ghaziabad",
+      "siddharth-vihar-vs-indirapuram",
+      "the-prestige-city-siddharth-vihar-homebuyers-2026",
+      "siddharth-vihar-connectivity-guide",
+      "2-bhk-vs-3-bhk-flats-siddharth-vihar",
       "best-neighborhoods-ghaziabad-value-growth-2026",
     ];
     const picked: BlogPost[] = [];
