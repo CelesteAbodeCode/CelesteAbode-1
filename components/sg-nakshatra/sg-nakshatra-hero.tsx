@@ -61,10 +61,17 @@ export function SgNakshatraHero() {
 
         <div className="relative flex min-h-0 flex-1 flex-col px-4 pb-10 pt-[calc(var(--site-header-total,6rem)+0.75rem)] sm:px-6 sm:pb-12 sm:pt-[calc(7rem+var(--site-banner-h,0px))] md:px-10 lg:px-14">
           <div className="pointer-events-auto max-w-5xl text-left">
+            {/* Hardcoded pre-launch (moved to Launch in admin)
             <p
               className={`font-hero-display text-sm font-semibold uppercase tracking-[0.28em] text-[#CBB27A] sm:text-base`}
             >
               Pre-launch · EOI booking ongoing
+            </p>
+            */}
+            <p
+              className={`font-hero-display text-sm font-semibold uppercase tracking-[0.28em] text-[#CBB27A] sm:text-base`}
+            >
+              New Launch · EOI booking ongoing
             </p>
             <h1
               id="sg-nakshatra-h1"
@@ -80,14 +87,14 @@ export function SgNakshatraHero() {
                 className="text-sm font-semibold text-white/95 drop-shadow sm:text-lg"
                 style={{ fontFamily: "Poppins, sans-serif" }}
               >
-                Siddharth Vihar, NH-24 · 3 &amp; 4 BHK · Pre Launch
+                Siddharth Vihar, NH-24 · 3 &amp; 4 BHK{/* · Pre Launch */}
               </p>
             </div>
           </div>
 
           <div className="pointer-events-auto mt-auto flex w-full justify-start pt-10 sm:pt-12">
             <div className="grid w-full max-w-[min(100%,20rem)] grid-cols-2 gap-2 sm:max-w-2xl sm:grid-cols-4 sm:gap-3">
-              <SpecPill label="Pre-launch BSP" icon={<IndianRupee className="h-4 w-4" aria-hidden />}>
+              <SpecPill label="BSP" icon={<IndianRupee className="h-4 w-4" aria-hidden />}>
                 ₹8,899/sq ft*
               </SpecPill>
               <SpecPill label="EOI" icon={<BadgePercent className="h-4 w-4" aria-hidden />}>

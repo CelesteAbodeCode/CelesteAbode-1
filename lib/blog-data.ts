@@ -742,6 +742,50 @@ export const blogPosts: BlogPost[] = [
     ogImageAlt:
       "Best areas to buy a flat near Siddharth Vihar Ghaziabad: high-rise homes beside the expressway",
   },
+  {
+    id: 35,
+    title: "Property Buying Checklist for First-Time Homebuyers in Siddharth Vihar",
+    slug: "property-buying-checklist-first-time-homebuyers-siddharth-vihar",
+    excerpt:
+      "First-time checklist to buy property in Siddharth Vihar and buy a flat in Siddharth Vihar: EMI, commute, size, GST, and RERA.",
+    category: "Buyer Guide",
+    readTime: "8 min read",
+    date: "November 3, 2026",
+    image:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Blog%3A%20Best%20areas%20near%20Siddharth%20Vihar/Best%20areas%20near%20Siddharth%20Vihar_1.webp",
+    featured: true,
+    views: "0",
+    heroFullscreen: true,
+    metaTitle: "Property Buying Checklist for First-Time Homebuyers in Siddharth Vihar",
+    metaDescription:
+      "Property buying checklist for first-time homebuyers in Siddharth Vihar: buy property in Siddharth Vihar, buy a flat in Siddharth Vihar, and a 2026 buying guide.",
+    ogImage:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Blog%3A%20Best%20areas%20near%20Siddharth%20Vihar/Best%20areas%20near%20Siddharth%20Vihar_1.webp",
+    ogImageAlt:
+      "Property buying checklist for first-time homebuyers in Siddharth Vihar: high-rise homes beside the expressway",
+  },
+  {
+    id: 36,
+    title: "Best Residential Projects in Sector 150 Noida: A Complete Buyer's Guide",
+    slug: "best-residential-projects-sector-150-noida-buyers-guide",
+    excerpt:
+      "A simple comparison of projects in Sector 150 and along the Noida Expressway, so you can pick what fits your office, budget, and move-in date.",
+    category: "Buyer Guide",
+    readTime: "8 min read",
+    date: "November 3, 2026",
+    image:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Blogs%3A%20Best%20Residential%20Projects%20in%20Sector%20150%20Noida/Best%20Residential%20Projects%20in%20Sector%20150%20Noida.webp",
+    featured: true,
+    views: "0",
+    heroFullscreen: true,
+    metaTitle: "Best Residential Projects in Sector 150 Noida: A Complete Buyer's Guide",
+    metaDescription:
+      "Best residential projects in Sector 150 Noida for 2026 buyers: Prateek Sector 150, Ace Sector 150, Prateek Canary, and when to compare Greater Noida.",
+    ogImage:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Blogs%3A%20Best%20Residential%20Projects%20in%20Sector%20150%20Noida/Best%20Residential%20Projects%20in%20Sector%20150%20Noida.webp",
+    ogImageAlt:
+      "Sector 150 on the Noida Expressway",
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
@@ -752,6 +796,7 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
   const others = blogPosts.filter((p) => p.slug !== currentSlug);
   if (currentSlug === "noida-vs-greater-noida-investment-2026") {
     const prioritySlugs = [
+      "best-residential-projects-sector-150-noida-buyers-guide",
       "is-godrej-global-business-city-good-investment-2026",
       "best-locations-buy-flats-greater-noida-2026",
       "jewar-airport-ncr-property-buyers-2026",
@@ -900,6 +945,7 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
   }
   if (currentSlug === "sector-150-noida-best-investment-destination-2026") {
     const prioritySlugs = [
+      "best-residential-projects-sector-150-noida-buyers-guide",
       "top-reasons-invest-sector-150-noida-expressway-jewar-airport",
       "noida-expressway-best-place-buy-property-2026",
       "top-10-tips-valuing-residential-property-noida",
@@ -1059,6 +1105,7 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
   }
   if (currentSlug === "siddharth-vihar-vs-indirapuram") {
     const prioritySlugs = [
+      "property-buying-checklist-first-time-homebuyers-siddharth-vihar",
       "best-areas-buy-flat-near-siddharth-vihar-ghaziabad",
       "what-makes-siddharth-vihar-different-ghaziabad",
       "the-prestige-city-siddharth-vihar-homebuyers-2026",
@@ -1101,6 +1148,7 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
   }
   if (currentSlug === "top-reasons-invest-sector-150-noida-expressway-jewar-airport") {
     const prioritySlugs = [
+      "best-residential-projects-sector-150-noida-buyers-guide",
       "sector-150-noida-best-investment-destination-2026",
       "noida-expressway-best-place-buy-property-2026",
       "noida-international-airport-boosting-yamuna-expressway-property",
@@ -1117,6 +1165,7 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
   }
   if (currentSlug === "2-bhk-vs-3-bhk-flats-siddharth-vihar") {
     const prioritySlugs = [
+      "property-buying-checklist-first-time-homebuyers-siddharth-vihar",
       "what-makes-siddharth-vihar-different-ghaziabad",
       "the-prestige-city-siddharth-vihar-homebuyers-2026",
       "ready-to-move-vs-under-construction-siddharth-vihar",
@@ -1136,6 +1185,7 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
   }
   if (currentSlug === "ready-to-move-vs-under-construction-siddharth-vihar") {
     const prioritySlugs = [
+      "property-buying-checklist-first-time-homebuyers-siddharth-vihar",
       "what-makes-siddharth-vihar-different-ghaziabad",
       "the-prestige-city-siddharth-vihar-homebuyers-2026",
       "2-bhk-vs-3-bhk-flats-siddharth-vihar",
@@ -1240,12 +1290,47 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
   }
   if (currentSlug === "best-areas-buy-flat-near-siddharth-vihar-ghaziabad") {
     const prioritySlugs = [
+      "property-buying-checklist-first-time-homebuyers-siddharth-vihar",
       "what-makes-siddharth-vihar-different-ghaziabad",
       "siddharth-vihar-vs-indirapuram",
       "the-prestige-city-siddharth-vihar-homebuyers-2026",
       "siddharth-vihar-connectivity-guide",
       "2-bhk-vs-3-bhk-flats-siddharth-vihar",
       "best-neighborhoods-ghaziabad-value-growth-2026",
+    ];
+    const picked: BlogPost[] = [];
+    for (const s of prioritySlugs) {
+      const post = others.find((p) => p.slug === s);
+      if (post) picked.push(post);
+    }
+    const rest = others.filter((p) => !prioritySlugs.includes(p.slug));
+    return [...picked, ...rest].slice(0, limit);
+  }
+  if (currentSlug === "property-buying-checklist-first-time-homebuyers-siddharth-vihar") {
+    const prioritySlugs = [
+      "best-areas-buy-flat-near-siddharth-vihar-ghaziabad",
+      "2-bhk-vs-3-bhk-flats-siddharth-vihar",
+      "ready-to-move-vs-under-construction-siddharth-vihar",
+      "the-prestige-city-siddharth-vihar-homebuyers-2026",
+      "siddharth-vihar-connectivity-guide",
+      "siddharth-vihar-vs-indirapuram",
+    ];
+    const picked: BlogPost[] = [];
+    for (const s of prioritySlugs) {
+      const post = others.find((p) => p.slug === s);
+      if (post) picked.push(post);
+    }
+    const rest = others.filter((p) => !prioritySlugs.includes(p.slug));
+    return [...picked, ...rest].slice(0, limit);
+  }
+  if (currentSlug === "best-residential-projects-sector-150-noida-buyers-guide") {
+    const prioritySlugs = [
+      "top-reasons-invest-sector-150-noida-expressway-jewar-airport",
+      "sector-150-noida-best-investment-destination-2026",
+      "noida-expressway-best-place-buy-property-2026",
+      "noida-vs-greater-noida-investment-2026",
+      "is-godrej-global-business-city-good-investment-2026",
+      "why-property-near-jewar-airport-best-investment-2026",
     ];
     const picked: BlogPost[] = [];
     for (const s of prioritySlugs) {

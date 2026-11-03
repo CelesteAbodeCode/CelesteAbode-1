@@ -1,3 +1,4 @@
+/** Dead hardcoded SG Nakshatra page. Not imported. Admin properties_v3 is live. */
 import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 import {
@@ -136,7 +137,7 @@ export function SgNakshatraPage() {
     "@type": "ApartmentComplex",
     name: PROJECT_NAME,
     description:
-      "SG Nakshatra by SG Group in Siddharth Vihar, NH-24, Ghaziabad. Pre-launch 3 and 4 BHK from Rs 8,899 per sq ft.",
+      "SG Nakshatra by SG Group in Siddharth Vihar, NH-24, Ghaziabad. 3 and 4 BHK from Rs 8,899 per sq ft.",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Siddharth Vihar, Ghaziabad",
@@ -188,8 +189,8 @@ export function SgNakshatraPage() {
                   <SectionHeading
                     id="eoi-h2"
                     icon={Zap}
-                    title="EOI & Pre-Launch Benefits"
-                    subtitle="Hold the SG Nakshatra pre-launch rate before a wider public booking."
+                    title="EOI Benefits"
+                    subtitle="Hold the SG Nakshatra rate before a wider public booking."
                   />
                   <ul className="grid w-full gap-4 sm:grid-cols-2" role="list">
                     <li className="rounded-2xl border border-[#CBB27A]/30 bg-[#CBB27A]/5 px-5 py-5 text-sm font-semibold leading-relaxed text-gray-900">
@@ -238,7 +239,7 @@ export function SgNakshatraPage() {
                 <section className="mb-12 sm:mb-16 md:mb-24" aria-labelledby="amenities-h2">
                   <SectionHeading id="amenities-h2" icon={Sparkles} title="Key Amenities" />
                   <PropertyScrollSubtext className="mb-6 text-sm sm:text-base">
-                    Planning and inclusions listed for the SG Nakshatra pre-launch in Siddharth Vihar.
+                    Planning and inclusions listed for SG Nakshatra in Siddharth Vihar.
                   </PropertyScrollSubtext>
                   <div className="grid w-full grid-cols-2 gap-4 sm:gap-5 md:grid-cols-3">
                     {AMENITIES.map(({ label, icon: AmIcon }) => (

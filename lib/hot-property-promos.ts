@@ -7,7 +7,7 @@ export const HOT_PROPERTY_ANNOUNCEMENTS = [
   "Kviraaj Mayfair Residency · Move in with just 20% down · Pay the remaining 80% only on possession",
   "Nirala Trio · ₹2 Cr Onwards · Pay Just 20% Now · 80% Later · EOI Open",
   "Godrej Global Business City · Pre-launch 1, 2 & 3 BHK in DMIC Greater Noida · EOI from ₹1.35 Cr*",
-  "SG Nakshatra · Pre-launch 3 & 4 BHK in Siddharth Vihar · BSP ₹8,899/sq ft* · EOI ₹12 Lakh",
+  "SG Nakshatra · 3 & 4 BHK in Siddharth Vihar · BSP ₹8,899/sq ft* · EOI ₹12 Lakh",
   "Perigon Vasundhara · Pre-launch 3 & 4 BHK in Sector 4 · BSP ₹8,999/sq ft* · EOI open",
   "Prateek Sector 150 Noida · Pre-launch Art Deco 2.0 · BSP ₹16,500/sq ft* · EOI ₹10 Lakh*",
   "Irish ETA-1 Greater Noida · Pre-launch from ₹8,500/sq ft* · EOI 25% · 25:25:25:25 plan",

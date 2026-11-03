@@ -87,7 +87,7 @@ export function SgNakshatraStickySidebar({
       return;
     }
 
-    const message = `WhatsApp enquiry for ${SG_NAKSHATRA_PROJECT_NAME} (pre-launch). Submitted from the property page.`;
+    const message = `WhatsApp enquiry for ${SG_NAKSHATRA_PROJECT_NAME}. Submitted from the property page.`;
 
     setIsSubmitting(true);
     try {
@@ -154,7 +154,7 @@ export function SgNakshatraStickySidebar({
                 </p>
                 <p className="mt-0.5 text-sm font-bold leading-tight text-white">Brochure &amp; floor plans</p>
                 <p className="mt-1 text-[11px] leading-snug text-gray-400">
-                  EOI is open. Share your details and we will send the current pre-launch brief.
+                  EOI is open. Share your details and we will send the current brief.
                 </p>
               </div>
             </div>

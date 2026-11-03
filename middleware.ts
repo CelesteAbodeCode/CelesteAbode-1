@@ -5,7 +5,8 @@ import { SUPPORT_ADMIN_EMAIL } from '@/lib/admin-access';
 const STATIC_PROPERTY_ROUTE_EXCEPTIONS = new Set([
   '/properties-in-ghaziabad/fusion-vasundhara',
   '/properties-in-ghaziabad/perigon-vasundhara',
-  '/properties-in-ghaziabad/sg-nakshatra-siddharth-vihar-nh24-ghaziabad',
+  // Hardcoded SG Nakshatra page is unused; admin properties_v3 serves this slug
+  // '/properties-in-ghaziabad/sg-nakshatra-siddharth-vihar-nh24-ghaziabad',
   '/properties-in-ghaziabad/model-town-extension-ghaziabad',
   '/properties-in-ghaziabad/karyan-nh24-ghaziabad',
   '/properties-in-ghaziabad/avs-nh24-ghaziabad',
