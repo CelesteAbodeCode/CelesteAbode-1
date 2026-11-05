@@ -8,7 +8,7 @@ import { verifyCSRFToken } from "@/lib/csrf";
 export async function POST(request: NextRequest) {
   try {
     // Strict authentication check
-    const auth = await requireAdminAuth(request);
+    const auth = await requireAdminAuth(request, "support");
     if (!auth.authenticated) {
       return auth.response!;
     }

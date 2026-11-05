@@ -9,7 +9,6 @@ import { Label } from "@/components/ui/label";
 import { Lock, Mail, Building2, Loader2 } from "lucide-react";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
-import { SUPPORT_ADMIN_EMAIL } from "@/lib/admin-access";
 
 export default function AdminLoginPage() {
   const router = useRouter();
@@ -37,8 +36,9 @@ export default function AdminLoginPage() {
         return;
       }
 
-      const email = (data?.user?.email || "").toString().toLowerCase();
-      const target = email === SUPPORT_ADMIN_EMAIL ? "/admin" : "/admin/inventory";
+      const nextPath = new URLSearchParams(window.location.search).get("next");
+      const safeNext = nextPath === "/ca-internal-inventory-v1" ? nextPath : null;
+      const target = safeNext || (data?.role === "support" ? "/admin" : "/admin/inventory");
       router.push(target);
       router.refresh();
     } catch (err) {

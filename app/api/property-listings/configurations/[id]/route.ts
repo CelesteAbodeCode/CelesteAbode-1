@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdminClient } from "@/lib/supabase-server";
-import { isPropertyListingsEditAuthorized } from "@/lib/property-listings-edit-auth";
+import { requireInventorySession } from "@/lib/property-listings-edit-auth";
 import { isUuid } from "@/lib/uuid";
 import {
   isValidInventoryDigitsOrEmpty,
@@ -33,15 +33,8 @@ export async function PATCH(
   context: { params: Promise<{ id: string }> }
 ) {
   try {
-    if (!process.env.PROPERTY_LISTINGS_EDIT_SECRET?.trim()) {
-      return NextResponse.json(
-        { error: "Editing is not configured (PROPERTY_LISTINGS_EDIT_SECRET)" },
-        { status: 503 }
-      );
-    }
-    if (!isPropertyListingsEditAuthorized(request)) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-    }
+    const inventoryDenied = await requireInventorySession(request);
+    if (inventoryDenied) return inventoryDenied;
 
     const { id } = await context.params;
     if (!isUuid(id)) {
@@ -114,15 +107,8 @@ export async function DELETE(
   context: { params: Promise<{ id: string }> }
 ) {
   try {
-    if (!process.env.PROPERTY_LISTINGS_EDIT_SECRET?.trim()) {
-      return NextResponse.json(
-        { error: "Editing is not configured (PROPERTY_LISTINGS_EDIT_SECRET)" },
-        { status: 503 }
-      );
-    }
-    if (!isPropertyListingsEditAuthorized(request)) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-    }
+    const inventoryDenied = await requireInventorySession(request);
+    if (inventoryDenied) return inventoryDenied;
 
     const { id } = await context.params;
     if (!isUuid(id)) {

@@ -15,7 +15,7 @@ const QUERY_TIMEOUT = 10000;
 export async function GET(request: NextRequest) {
   try {
     // Strict authentication check using centralized guard
-    const auth = await requireAdminAuth(request);
+    const auth = await requireAdminAuth(request, "support");
     if (!auth.authenticated) {
       return auth.response!;
     }

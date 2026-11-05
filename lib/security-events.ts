@@ -3,6 +3,7 @@
 // Enables incident investigation and anomaly detection
 
 import { getSupabaseAdminClient } from './supabase-server';
+import { trustedIpFromHeaders } from './client-ip';
 
 export type SecurityEventType =
   | 'LOGIN_SUCCESS'
@@ -79,13 +80,10 @@ export async function logSecurityEvent(
  */
 export function getClientIP(
   forwardedFor?: string | null,
-  clientIP?: string | null
+  clientIP?: string | null,
+  vercelForwardedFor?: string | null
 ): string {
-  if (forwardedFor) {
-    // X-Forwarded-For can contain multiple IPs, take the first one
-    return forwardedFor.split(',')[0].trim();
-  }
-  return clientIP || 'unknown';
+  return trustedIpFromHeaders(forwardedFor, clientIP, vercelForwardedFor);
 }
 
 /**

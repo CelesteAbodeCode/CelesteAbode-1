@@ -1,14 +1,19 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { sendFormSubmissionEmail } from '@/lib/email-service';
-import { sanitizeInput, isValidPhone, isValidName, getClientIP, checkRateLimit } from '@/lib/security';
+import { getClientIP } from '@/lib/security';
 import { storeLead, updateLeadEmailStatus } from '@/lib/lead-service';
+import { checkDistributedRateLimit } from '@/lib/redis-rate-limit';
+import { firstFormError, locationContactSchema, splitPersonName } from '@/lib/public-form-schemas';
 
 export async function POST(request: NextRequest) {
   try {
     // Rate limiting
     const clientIP = getClientIP(request);
-    const rateLimit = checkRateLimit(`location-contact:${clientIP}`, 10, 60000);
-    if (!rateLimit.allowed) {
+    const rateLimit = await checkDistributedRateLimit(`location-contact:${clientIP}`, {
+      maxRequests: 10,
+      windowMs: 60_000,
+    });
+    if (!rateLimit.success) {
       return NextResponse.json(
         { error: 'Too many requests. Please wait a moment before trying again.' },
         { status: 429 }
@@ -27,49 +32,17 @@ export async function POST(request: NextRequest) {
     }
     
     // Extract and validate fields
-    const { name, phone, message, location, locationDisplayName } = body;
-    
-    if (!name || !phone || !message || !location) {
-      return NextResponse.json(
-        { error: 'Missing required fields' },
-        { status: 400 }
-      );
+    const parsed = locationContactSchema.safeParse(body);
+    if (!parsed.success) {
+      return NextResponse.json({ error: firstFormError(parsed.error) }, { status: 400 });
     }
 
-    // Sanitize and validate inputs
-    const sanitizedName = sanitizeInput(String(name));
-    const sanitizedPhone = sanitizeInput(String(phone));
-    const sanitizedMessage = sanitizeInput(String(message));
-    const sanitizedLocation = sanitizeInput(String(location));
-    const sanitizedLocationDisplay = locationDisplayName 
-      ? sanitizeInput(String(locationDisplayName))
-      : sanitizedLocation;
-
-    // Split name into firstName and lastName
-    const nameParts = sanitizedName.trim().split(" ");
-    const firstName = nameParts[0] || sanitizedName;
-    const lastName = nameParts.slice(1).join(" ") || "N/A";
-
-    if (!isValidName(firstName) || !isValidName(lastName)) {
-      return NextResponse.json(
-        { error: 'Invalid name format' },
-        { status: 400 }
-      );
-    }
-
-    if (!isValidPhone(sanitizedPhone)) {
-      return NextResponse.json(
-        { error: 'Invalid phone format' },
-        { status: 400 }
-      );
-    }
-
-    if (sanitizedMessage.length < 10 || sanitizedMessage.length > 5000) {
-      return NextResponse.json(
-        { error: 'Message must be between 10 and 5000 characters' },
-        { status: 400 }
-      );
-    }
+    const { name, phone, message, location, locationDisplayName } = parsed.data;
+    const { firstName, lastName } = splitPersonName(name);
+    const sanitizedPhone = phone;
+    const sanitizedMessage = message;
+    const sanitizedLocation = location;
+    const sanitizedLocationDisplay = locationDisplayName || sanitizedLocation;
 
     // Create full message with location context
     const fullMessage = `Location: ${sanitizedLocationDisplay}\n\n${sanitizedMessage}`;

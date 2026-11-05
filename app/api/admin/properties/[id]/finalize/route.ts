@@ -1,7 +1,7 @@
 // Finalize property after uploads complete
 // Updates property with media URLs and marks as ready
 import { NextRequest, NextResponse } from "next/server";
-import { getCurrentUser } from "@/lib/auth";
+import { getSupportUser } from "@/lib/auth";
 import { getSupabaseAdminClient } from "@/lib/supabase-server";
 import { supabaseV3ToProperty } from "@/lib/supabase-property-mapper";
 import { checkDistributedRateLimit, DISTRIBUTED_RATE_LIMITS } from "@/lib/redis-rate-limit";
@@ -36,7 +36,7 @@ export async function PATCH(
 
   try {
     // Authentication
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json(
         { error: "Unauthorized", correlationId },

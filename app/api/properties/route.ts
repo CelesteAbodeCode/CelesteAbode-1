@@ -7,7 +7,7 @@ import { addLocationSlugToProperties } from "@/lib/property-location-helper";
 // Query timeout: 10 seconds
 const QUERY_TIMEOUT = 10000;
 
-// GET - Get all properties (public endpoint - shows all properties including unpublished)
+// GET - Published properties for the public site.
 export async function GET(request: NextRequest) {
   try {
     // Rate limiting for public endpoint
@@ -26,18 +26,17 @@ export async function GET(request: NextRequest) {
       );
     }
 
-    // Get Supabase admin client to bypass RLS and fetch all properties
-    // Note: This allows showing all properties (published and unpublished) on the dashboard
+    // Service role stays until the published-only anon policy in
+    // sql/security-rls-lockdown-2026-11.sql is applied. The filter below
+    // keeps the one unpublished project off the public homepage.
     const supabase = getSupabaseAdminClient();
 
-    // Fetch ALL properties - NO filter on is_published
-    // This explicitly fetches both published and unpublished properties
     const queryPromise = supabase
       .from("properties_v3")
       .select(
         "id, slug, project_name, developer, location, location_id, locality_id, project_status, description, hero_image, hero_image_alt, featured, is_published, created_at, updated_at"
       )
-      // NO .eq("is_published", true) filter - we want ALL properties
+      .eq("is_published", true)
       .order("featured", { ascending: false, nullsFirst: false })
       .order("created_at", { ascending: false }); // Newest first
 
@@ -55,7 +54,7 @@ export async function GET(request: NextRequest) {
       );
     }
 
-    // Convert snake_case to camelCase - DO NOT filter by is_published
+    // Published rows only. Drafts stay on the admin properties API.
     const properties = (data || []).map((prop) => {
       try {
         return supabaseV3ToProperty(prop as any);

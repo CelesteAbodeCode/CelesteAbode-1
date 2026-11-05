@@ -1,7 +1,13 @@
-import { NextResponse } from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
 import { getHealthCheck } from '@/lib/monitoring';
 
-export async function GET() {
+export async function GET(request: NextRequest) {
+  const secret = process.env.HEALTH_CHECK_SECRET?.trim();
+  const provided = request.headers.get('x-health-token');
+  if (!secret || provided !== secret) {
+    return NextResponse.json({ status: 'ok' });
+  }
+
   try {
     const health = await getHealthCheck();
     

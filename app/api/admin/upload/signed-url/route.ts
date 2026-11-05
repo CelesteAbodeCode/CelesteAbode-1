@@ -1,7 +1,7 @@
 // Generate signed URLs for direct R2 uploads
 // Prevents large files from passing through API routes
 import { NextRequest, NextResponse } from "next/server";
-import { getCurrentUser } from "@/lib/auth";
+import { getSupportUser } from "@/lib/auth";
 import { verifyCSRFToken } from "@/lib/csrf";
 import { generateSignedUploadUrl, GenerateSignedUrlParams } from "@/lib/r2-signed-urls";
 import { checkDistributedRateLimit, DISTRIBUTED_RATE_LIMITS } from "@/lib/redis-rate-limit";
@@ -25,7 +25,7 @@ export async function POST(request: NextRequest) {
 
   try {
     // Authentication
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json(
         { error: "Unauthorized", correlationId },

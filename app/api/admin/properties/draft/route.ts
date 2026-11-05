@@ -1,7 +1,7 @@
 // Create draft property (staged flow)
 // Returns property ID immediately, allowing uploads to proceed
 import { NextRequest, NextResponse } from "next/server";
-import { getCurrentUser } from "@/lib/auth";
+import { getSupportUser } from "@/lib/auth";
 import { getSupabaseAdminClient } from "@/lib/supabase-server";
 import { checkDistributedRateLimit, DISTRIBUTED_RATE_LIMITS } from "@/lib/redis-rate-limit";
 import { getRateLimitIdentifier } from "@/lib/rate-limit";
@@ -88,7 +88,7 @@ export async function POST(request: NextRequest) {
 
   try {
     // Authentication
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json(
         { error: "Unauthorized", correlationId },

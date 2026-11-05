@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getCurrentUser } from "@/lib/auth";
+import { getSupportUser } from "@/lib/auth";
 import { getSupabaseServerClient, getSupabaseAdminClient } from "@/lib/supabase-server";
 import { Property } from "@/types/property";
 import { supabaseV3ToProperty, propertyToSupabaseV3 } from "@/lib/supabase-property-mapper";
@@ -19,7 +19,7 @@ const QUERY_TIMEOUT = 30000;
 export async function GET(request: NextRequest) {
   try {
     // Authentication check
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     }
@@ -208,7 +208,7 @@ export async function POST(request: NextRequest) {
 
   try {
     // Authentication check
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     }

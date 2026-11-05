@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { adminRoleForEmail } from '@/lib/admin-access';
 import { authenticateUser } from '@/lib/auth';
 import {
   canAttemptLogin,
@@ -20,7 +21,8 @@ export async function POST(request: NextRequest) {
   try {
     const ip = getClientIP(
       request.headers.get('x-forwarded-for'),
-      request.headers.get('x-real-ip')
+      request.headers.get('x-real-ip'),
+      request.headers.get('x-vercel-forwarded-for')
     );
     const userAgent = getUserAgent(request.headers.get('user-agent'));
 
@@ -98,7 +100,7 @@ export async function POST(request: NextRequest) {
       });
 
       return NextResponse.json(
-        { error: result.error || 'Invalid credentials' },
+        { error: 'Invalid credentials' },
         { status: 401 }
       );
     }
@@ -117,6 +119,7 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json({
       success: true,
+      role: adminRoleForEmail(result.user?.email),
       user: result.user,
     });
   } catch (error) {

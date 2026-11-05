@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdminClient } from "@/lib/supabase-server";
+import { requireInventorySession } from "@/lib/property-listings-edit-auth";
 import { checkRateLimit, getRateLimitIdentifier, RATE_LIMITS } from "@/lib/rate-limit";
 import {
   buildPagedInventoryItems,
@@ -17,6 +18,9 @@ const DEFAULT_PER_PAGE = DEFAULT_INVENTORY_PER_PAGE;
 
 export async function GET(request: NextRequest) {
   try {
+    const inventoryDenied = await requireInventorySession(request);
+    if (inventoryDenied) return inventoryDenied;
+
     const rateLimitId = getRateLimitIdentifier(request);
     const rateLimit = checkRateLimit(rateLimitId, RATE_LIMITS.PUBLIC);
     if (!rateLimit.success) {
@@ -93,7 +97,7 @@ export async function GET(request: NextRequest) {
           totalProperties,
           totalPages,
         },
-        editModeAvailable: Boolean(process.env.PROPERTY_LISTINGS_EDIT_SECRET?.trim()),
+        editModeAvailable: true,
       },
       {
         headers: {

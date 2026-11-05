@@ -1,6 +1,7 @@
 // Supabase Authentication for admin panel
 import { createClient } from '@supabase/supabase-js';
 import { cookies } from 'next/headers';
+import { adminRoleForEmail, type AdminRole } from './admin-access';
 import { getSupabaseAdminClient } from './supabase-server';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
@@ -43,12 +44,8 @@ export async function authenticateUser(email: string, password: string): Promise
       password,
     });
 
-    if (error) {
-      return { success: false, error: error.message };
-    }
-
-    if (!data.user || !data.session) {
-      return { success: false, error: 'Authentication failed' };
+    if (error || !data.user || !data.session) {
+      return { success: false, error: "Invalid credentials" };
     }
 
     // Set session cookies with reduced lifetimes for enhanced security
@@ -80,7 +77,7 @@ export async function authenticateUser(email: string, password: string): Promise
     console.error('Authentication error:', error);
     return {
       success: false,
-      error: error instanceof Error ? error.message : 'Authentication failed',
+      error: "Invalid credentials",
     };
   }
 }
@@ -89,6 +86,16 @@ export async function authenticateUser(email: string, password: string): Promise
  * Get current authenticated user from Supabase session
  * Uses caching to minimize database calls
  */
+export async function getSupportUser(): Promise<AdminUser | null> {
+  const user = await getCurrentUser();
+  if (!user || adminRoleForEmail(user.email) !== "support") return null;
+  return user;
+}
+
+export function roleForUser(user: { email?: string } | null | undefined): AdminRole {
+  return adminRoleForEmail(user?.email);
+}
+
 export async function getCurrentUser(): Promise<AdminUser | null> {
   try {
     const cookieStore = await cookies();
@@ -159,11 +166,17 @@ export async function isAuthenticated(): Promise<boolean> {
 export async function signOut(): Promise<void> {
   try {
     const cookieStore = await cookies();
+    const accessToken = cookieStore.get('sb-access-token')?.value;
+    if (accessToken) {
+      userCache.delete(accessToken);
+    }
     cookieStore.delete('sb-access-token');
     cookieStore.delete('sb-refresh-token');
-    
-    const supabase = getSupabaseClient();
-    await supabase.auth.signOut();
+
+    if (accessToken) {
+      const supabaseAdmin = getSupabaseAdminClient();
+      await supabaseAdmin.auth.admin.signOut(accessToken, "global");
+    }
   } catch (error) {
     console.error('Sign out error:', error);
   }

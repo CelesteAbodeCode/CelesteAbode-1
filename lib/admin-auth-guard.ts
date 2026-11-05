@@ -3,6 +3,7 @@
 // Ensures consistent security across all endpoints
 
 import { NextRequest, NextResponse } from 'next/server';
+import { isSupportAdmin } from './admin-access';
 import { getCurrentUser } from './auth';
 
 export interface AuthResult {
@@ -16,7 +17,10 @@ export interface AuthResult {
  * Returns response object if not authenticated
  * Otherwise returns authenticated user
  */
-export async function requireAdminAuth(request: NextRequest): Promise<AuthResult> {
+export async function requireAdminAuth(
+  request: NextRequest,
+  scope: "any" | "support" = "any"
+): Promise<AuthResult> {
   try {
     const user = await getCurrentUser();
     
@@ -31,6 +35,16 @@ export async function requireAdminAuth(request: NextRequest): Promise<AuthResult
               'WWW-Authenticate': 'Bearer',
             },
           }
+        ),
+      };
+    }
+
+    if (scope === "support" && !isSupportAdmin(user.email)) {
+      return {
+        authenticated: false,
+        response: NextResponse.json(
+          { error: "Forbidden" },
+          { status: 403 }
         ),
       };
     }

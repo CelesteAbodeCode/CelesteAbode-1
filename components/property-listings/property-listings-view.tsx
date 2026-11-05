@@ -24,7 +24,6 @@ export function PropertyListingsView() {
   const [error, setError] = useState<string | null>(null);
   const [editModeAvailable, setEditModeAvailable] = useState(false);
   const [editKey, setEditKey] = useState<string | null>(null);
-  const [keyInput, setKeyInput] = useState("");
   const [searchDraft, setSearchDraft] = useState("");
   const [committedSearch, setCommittedSearch] = useState("");
   const abortRef = useRef<AbortController | null>(null);
@@ -44,8 +43,7 @@ export function PropertyListingsView() {
 
   useEffect(() => {
     try {
-      const k = sessionStorage.getItem(SESSION_EDIT_KEY);
-      if (k) setEditKey(k);
+      sessionStorage.removeItem(SESSION_EDIT_KEY);
     } catch {
       /* ignore */
     }
@@ -130,23 +128,10 @@ export function PropertyListingsView() {
   }, [page, committedSearch, buildListQueryString]);
 
   const unlockEditing = () => {
-    const k = keyInput.trim();
-    if (!k) return;
-    try {
-      sessionStorage.setItem(SESSION_EDIT_KEY, k);
-    } catch {
-      /* ignore */
-    }
-    setEditKey(k);
-    setKeyInput("");
+    setEditKey("session");
   };
 
   const lockEditing = () => {
-    try {
-      sessionStorage.removeItem(SESSION_EDIT_KEY);
-    } catch {
-      /* ignore */
-    }
     setEditKey(null);
   };
 
@@ -202,31 +187,13 @@ export function PropertyListingsView() {
                     </button>
                   </div>
                 ) : (
-                  <div className="flex w-full max-w-xs flex-col items-center gap-2">
-                    <p className="w-full text-center font-poppins text-xs text-muted-foreground">
-                      Enter password to unlock editing
-                    </p>
-                    <div className="flex w-full items-stretch gap-2">
-                      <input
-                        type="password"
-                        value={keyInput}
-                        onChange={(e) => setKeyInput(e.target.value)}
-                        onKeyDown={(e) => {
-                          if (e.key === "Enter") unlockEditing();
-                        }}
-                        placeholder="Password"
-                        autoComplete="off"
-                        className="h-10 min-h-10 min-w-0 flex-1 rounded-md border border-black bg-white px-3 font-poppins text-sm outline-none focus:border-black focus:ring-1 focus:ring-black/20"
-                      />
-                      <button
-                        type="button"
-                        onClick={unlockEditing}
-                        className="inline-flex h-10 min-h-10 w-[6.5rem] shrink-0 items-center justify-center rounded-md border border-black bg-neutral-100 font-poppins text-sm font-medium text-foreground transition hover:bg-neutral-200/90"
-                      >
-                        Unlock
-                      </button>
-                    </div>
-                  </div>
+                  <button
+                    type="button"
+                    onClick={unlockEditing}
+                    className="inline-flex h-10 items-center justify-center rounded-md border border-black bg-neutral-100 px-4 font-poppins text-sm font-medium text-foreground transition hover:bg-neutral-200/90"
+                  >
+                    Edit prices
+                  </button>
                 )
               ) : (
                 <p className="max-w-sm text-center font-poppins text-xs text-muted-foreground">

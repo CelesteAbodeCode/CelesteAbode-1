@@ -17,7 +17,7 @@ export async function GET(
 ) {
   try {
     // Strict authentication check
-    const auth = await requireAdminAuth(request);
+    const auth = await requireAdminAuth(request, "support");
     if (!auth.authenticated) {
       return auth.response!;
     }
@@ -75,7 +75,7 @@ export async function PUT(
 ) {
   try {
     // Strict authentication check
-    const auth = await requireAdminAuth(request);
+    const auth = await requireAdminAuth(request, "support");
     if (!auth.authenticated) {
       return auth.response!;
     }
@@ -290,7 +290,7 @@ export async function DELETE(
 ) {
   try {
     // Strict authentication check
-    const auth = await requireAdminAuth(request);
+    const auth = await requireAdminAuth(request, "support");
     if (!auth.authenticated) {
       return auth.response!;
     }

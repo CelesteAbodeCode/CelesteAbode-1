@@ -73,6 +73,8 @@ ALTER TABLE leads ENABLE ROW LEVEL SECURITY;
 
 -- Policy: Only admins can view leads (handled via service role key in API routes)
 -- Public can insert leads (for form submissions)
+-- Do not re-apply this file. It opens leads to the public anon key.
+-- Use sql/security-rls-lockdown-2026-11.sql instead.
 CREATE POLICY "Public can insert leads"
   ON leads
   FOR INSERT

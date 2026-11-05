@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import { Building2 } from "lucide-react";
 import { AdminLayoutShell } from "@/components/admin/admin-layout-shell";
-import { SUPPORT_ADMIN_EMAIL } from "@/lib/admin-access";
 
 export default function AdminLayout({
   children,
@@ -14,7 +13,7 @@ export default function AdminLayout({
   const router = useRouter();
   const pathname = usePathname();
   const [isAuthenticated, setIsAuthenticated] = useState<boolean | null>(null);
-  const [userEmail, setUserEmail] = useState<string | null>(null);
+  const [role, setRole] = useState<"support" | "inventory" | null>(null);
 
   useEffect(() => {
     // CRITICAL SECURITY: Add noindex meta tags to prevent search engine indexing
@@ -66,17 +65,17 @@ export default function AdminLayout({
       .then(async (res) => {
         if (!res.ok) {
           setIsAuthenticated(false);
-          setUserEmail(null);
+          setRole(null);
           router.push("/admin/login");
           return;
         }
 
         const data = await res.json().catch(() => ({}));
-        const email = (data?.user?.email || "").toString().toLowerCase();
-        const isInventoryOnlyUser = email !== SUPPORT_ADMIN_EMAIL;
+        const nextRole = data?.role === "support" ? "support" : "inventory";
+        const isInventoryOnlyUser = nextRole !== "support";
 
         setIsAuthenticated(true);
-        setUserEmail(email || null);
+        setRole(nextRole);
 
         const inventoryAllowedPath =
           pathname === "/admin/inventory" || pathname.startsWith("/admin/inventory/");
@@ -86,7 +85,7 @@ export default function AdminLayout({
       })
       .catch(() => {
         setIsAuthenticated(false);
-        setUserEmail(null);
+        setRole(null);
         router.push("/admin/login");
       });
   }, [pathname, router]);
@@ -117,7 +116,7 @@ export default function AdminLayout({
     return null;
   }
 
-  const isInventoryOnlyUser = Boolean(userEmail && userEmail !== SUPPORT_ADMIN_EMAIL);
+  const isInventoryOnlyUser = role === "inventory";
 
   return <AdminLayoutShell inventoryOnly={isInventoryOnlyUser}>{children}</AdminLayoutShell>;
 }

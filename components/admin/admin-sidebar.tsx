@@ -154,7 +154,13 @@ export default function AdminSidebar({ inventoryOnly = false }: AdminSidebarProp
 
   const handleLogout = async () => {
     try {
-      await fetch("/api/admin/auth/logout", { method: "POST" });
+      const csrfRes = await fetch("/api/admin/auth/csrf");
+      const csrfData = await csrfRes.json().catch(() => ({}));
+      const csrfToken = typeof csrfData.csrfToken === "string" ? csrfData.csrfToken : "";
+      await fetch("/api/admin/auth/logout", {
+        method: "POST",
+        headers: csrfToken ? { "x-csrf-token": csrfToken } : {},
+      });
       router.push("/admin/login");
       router.refresh();
     } catch (error) {

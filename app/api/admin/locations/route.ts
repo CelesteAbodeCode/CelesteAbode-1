@@ -14,7 +14,7 @@ const QUERY_TIMEOUT = 30000; // 30 seconds
 export async function GET(request: NextRequest) {
   try {
     // Strict authentication check
-    const auth = await requireAdminAuth(request);
+    const auth = await requireAdminAuth(request, "support");
     if (!auth.authenticated) {
       return auth.response!;
     }
@@ -52,7 +52,7 @@ export async function GET(request: NextRequest) {
 export async function POST(request: NextRequest) {
   try {
     // Strict authentication check
-    const auth = await requireAdminAuth(request);
+    const auth = await requireAdminAuth(request, "support");
     if (!auth.authenticated) {
       return auth.response!;
     }

@@ -106,6 +106,23 @@ const nextConfig = {
             key: 'Cache-Control',
             value: 'public, max-age=0, must-revalidate',
           },
+          {
+            key: 'Content-Security-Policy',
+            value: [
+              "default-src 'self'",
+              `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "production" ? "" : " 'unsafe-eval'"} https://connect.facebook.net https://www.googletagmanager.com https://www.google-analytics.com https://www.instagram.com https://*.cdninstagram.com https://va.vercel-scripts.com`,
+              "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://api.fontshare.com",
+              "font-src 'self' data: https://fonts.gstatic.com https://cdn.fontshare.com",
+              "img-src 'self' data: blob: https:",
+              "media-src 'self' blob: https:",
+              `connect-src 'self' https://*.supabase.co https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://connect.facebook.net https://www.instagram.com https://vitals.vercel-insights.com${process.env.NODE_ENV === "production" ? "" : " ws: wss: http://localhost:* http://127.0.0.1:*"}`,
+              "frame-src https://www.google.com https://maps.google.com https://www.instagram.com https://www.facebook.com",
+              "object-src 'none'",
+              "base-uri 'self'",
+              "form-action 'self'",
+              "frame-ancestors 'none'",
+            ].join('; '),
+          },
         ],
       },
       // Hard deindex for legacy Sobha Rivana slugs that permanently redirect.

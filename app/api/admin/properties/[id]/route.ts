@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getCurrentUser } from "@/lib/auth";
+import { getSupportUser } from "@/lib/auth";
 import { getSupabaseServerClient, getSupabaseAdminClient } from "@/lib/supabase-server";
 import { supabaseV3ToProperty, propertyToSupabaseV3 } from "@/lib/supabase-property-mapper";
 import { deleteR2ObjectsByPrefix, deleteR2ObjectByKey, deriveR2KeyFromUrl } from "@/lib/r2-upload";
@@ -21,7 +21,7 @@ export async function GET(
 ) {
   try {
     // Authentication check
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     }
@@ -118,7 +118,7 @@ export async function PATCH(
 
   try {
     // Authentication check
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     }
@@ -519,7 +519,7 @@ export async function DELETE(
 
   try {
     // Authentication check
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     }

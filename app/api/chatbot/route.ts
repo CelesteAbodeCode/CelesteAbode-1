@@ -1,62 +1,20 @@
 import { NextRequest, NextResponse } from "next/server";
 import { sendFormSubmissionEmail } from "@/lib/email-service";
-import { sanitizeInput, isValidEmail, isValidPhone, isValidName, getClientIP, checkRateLimit } from "@/lib/security";
+import { getClientIP } from "@/lib/security";
 import { storeLead, updateLeadEmailStatus } from "@/lib/lead-service";
-
-// Simple in-memory rate limiting per IP for chatbot submissions
-const RATE_LIMIT_WINDOW_MS = 60_000; // 1 minute
-const RATE_LIMIT_MAX_REQUESTS = 5; // max 5 chatbot submissions per minute per IP
-
-type RateEntry = {
-  count: number;
-  firstRequestAt: number;
-};
-
-const ipRateMap = new Map<string, RateEntry>();
-
-function getClientIp(req: NextRequest): string {
-  const xff = req.headers.get("x-forwarded-for");
-  if (xff) {
-    const parts = xff.split(",");
-    if (parts[0]) return parts[0].trim();
-  }
-  // @ts-expect-error: ip is available in some runtimes
-  const directIp = (req.ip as string | undefined) || req.headers.get("x-real-ip");
-  return directIp || "unknown";
-}
-
-function isRateLimited(req: NextRequest): boolean {
-  const now = Date.now();
-  const ip = getClientIp(req);
-  const existing = ipRateMap.get(ip);
-
-  if (!existing) {
-    ipRateMap.set(ip, { count: 1, firstRequestAt: now });
-    return false;
-  }
-
-  if (now - existing.firstRequestAt > RATE_LIMIT_WINDOW_MS) {
-    // window expired, reset
-    ipRateMap.set(ip, { count: 1, firstRequestAt: now });
-    return false;
-  }
-
-  if (existing.count >= RATE_LIMIT_MAX_REQUESTS) {
-    return true;
-  }
-
-  existing.count += 1;
-  ipRateMap.set(ip, existing);
-  return false;
-}
+import { checkDistributedRateLimit } from "@/lib/redis-rate-limit";
+import { chatbotFormSchema, firstFormError } from "@/lib/public-form-schemas";
 
 export async function POST(request: NextRequest) {
   try {
     // Enhanced rate limiting using security utility
     const clientIP = getClientIP(request);
-    const rateLimit = checkRateLimit(`chatbot:${clientIP}`, 5, 60000);
+    const rateLimit = await checkDistributedRateLimit(`chatbot:${clientIP}`, {
+      maxRequests: 5,
+      windowMs: 60000,
+    });
     
-    if (!rateLimit.allowed) {
+    if (!rateLimit.success) {
       return NextResponse.json(
         { 
           error: "Too many requests. Please wait a moment before trying again.",
@@ -85,6 +43,11 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    const parsed = chatbotFormSchema.safeParse(body);
+    if (!parsed.success) {
+      return NextResponse.json({ error: firstFormError(parsed.error) }, { status: 400 });
+    }
+
     const {
       userIntent,
       propertyType,
@@ -102,44 +65,13 @@ export async function POST(request: NextRequest) {
       phoneNumber,
       contactPreference,
       email,
-    } = body || {};
+    } = parsed.data;
 
-    // Validate and sanitize required fields
-    if (!userName || !phoneNumber) {
-      return NextResponse.json(
-        { error: "Missing required contact details" },
-        { status: 400 }
-      );
-    }
-
-    // Sanitize and validate name
-    const sanitizedName = sanitizeInput(String(userName));
-    if (!isValidName(sanitizedName)) {
-      return NextResponse.json(
-        { error: "Invalid name format" },
-        { status: 400 }
-      );
-    }
-
-    // Sanitize and validate phone
-    const sanitizedPhone = sanitizeInput(String(phoneNumber));
-    if (!isValidPhone(sanitizedPhone)) {
-      return NextResponse.json(
-        { error: "Invalid phone number format" },
-        { status: 400 }
-      );
-    }
-
-    // Validate email if provided
-    if (email && !isValidEmail(String(email))) {
-      return NextResponse.json(
-        { error: "Invalid email format" },
-        { status: 400 }
-      );
-    }
-
-    const firstName = sanitizedName.split(" ")[0] || "";
-    const lastName = sanitizedName.split(" ").slice(1).join(" ") || "N/A"; // Use "N/A" if no last name provided
+    const sanitizedName = userName;
+    const sanitizedPhone = phoneNumber;
+    const nameParts = sanitizedName.split(" ");
+    const firstName = nameParts[0] || sanitizedName;
+    const lastName = nameParts.slice(1).join(" ") || "Not Provided";
 
     const ts = new Date();
     const timestamp = ts.toLocaleString("en-IN", {
@@ -169,7 +101,7 @@ export async function POST(request: NextRequest) {
 
     const message = `New chatbot lead received via website chatbot. See structured details below.`;
 
-    const clientEmail = typeof email === "string" ? email.trim() : "";
+    const clientEmail = email?.trim() || "";
 
     // Get page URL from referer header if available
     const referer = request.headers.get('referer') || undefined;
@@ -179,7 +111,7 @@ export async function POST(request: NextRequest) {
     const leadResult = await storeLead({
       firstName,
       lastName,
-      email: clientEmail ? sanitizeInput(clientEmail).toLowerCase() : undefined,
+      email: clientEmail ? clientEmail.toLowerCase() : undefined,
       phone: sanitizedPhone,
       formType: 'chatbot',
       formSource: 'website-chatbot',
@@ -214,7 +146,7 @@ export async function POST(request: NextRequest) {
       formType: "chatbot",
       firstName,
       lastName,
-      email: clientEmail ? sanitizeInput(clientEmail).toLowerCase() : "", // optional for chatbot; server will handle empty
+      email: clientEmail ? clientEmail.toLowerCase() : "", // optional for chatbot; server will handle empty
       phone: sanitizedPhone,
       message,
       chatbotUserIntent: userIntent,

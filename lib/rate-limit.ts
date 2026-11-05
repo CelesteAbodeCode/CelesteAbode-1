@@ -1,3 +1,5 @@
+import { trustedIpFromRequest } from "@/lib/client-ip";
+
 // Rate limiting middleware for API routes
 // Prevents rapid repeated DB hits, accidental infinite loops, and malicious hammering
 
@@ -91,9 +93,7 @@ export function getRateLimitIdentifier(
   }
 
   // Try to get IP from various headers
-  const forwarded = request.headers.get('x-forwarded-for');
-  const realIp = request.headers.get('x-real-ip');
-  const ip = forwarded?.split(',')[0] || realIp || 'unknown';
+  const ip = trustedIpFromRequest(request);
 
   return `ip:${ip}`;
 }

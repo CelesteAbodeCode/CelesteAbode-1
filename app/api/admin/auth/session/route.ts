@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { adminRoleForEmail } from '@/lib/admin-access';
 import { requireAdminAuth } from '@/lib/admin-auth-guard';
 
 export async function GET(request: NextRequest) {
@@ -11,7 +12,10 @@ export async function GET(request: NextRequest) {
 
     const user = auth.user;
 
-    return NextResponse.json({ user });
+    return NextResponse.json({
+      user,
+      role: adminRoleForEmail(user?.email),
+    });
   } catch (error) {
     console.error('Session error:', error);
     return NextResponse.json(

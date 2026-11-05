@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
-import { SUPPORT_ADMIN_EMAIL } from '@/lib/admin-access';
+import { isSupportAdmin } from '@/lib/admin-access';
 
 const STATIC_PROPERTY_ROUTE_EXCEPTIONS = new Set([
   '/properties-in-ghaziabad/fusion-vasundhara',
@@ -24,24 +24,28 @@ const PROPERTY_SLUG_REDIRECTS: Record<string, string> = {
     '/properties-in-greater-noida/godrej-global-business-city-greater-noida',
 };
 
-function getEmailFromJwt(token: string | undefined): string | null {
+async function getVerifiedEmail(token: string | undefined): Promise<string | null> {
   if (!token) return null;
-  const parts = token.split('.');
-  if (parts.length < 2) return null;
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const anonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  if (!supabaseUrl || !anonKey) return null;
   try {
-    const b64 = parts[1].replace(/-/g, '+').replace(/_/g, '/');
-    const padded = b64.padEnd(Math.ceil(b64.length / 4) * 4, '=');
-    const json = atob(padded);
-    const payload = JSON.parse(json) as {
-      email?: string;
-    };
-    return typeof payload.email === 'string' ? payload.email.toLowerCase() : null;
+    const response = await fetch(`${supabaseUrl}/auth/v1/user`, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+        apikey: anonKey,
+      },
+      cache: "no-store",
+    });
+    if (!response.ok) return null;
+    const data = (await response.json()) as { email?: string };
+    return typeof data.email === "string" ? data.email.toLowerCase() : null;
   } catch {
     return null;
   }
 }
 
-export function middleware(request: NextRequest) {
+export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   const slugRedirect = PROPERTY_SLUG_REDIRECTS[pathname];
@@ -59,13 +63,22 @@ export function middleware(request: NextRequest) {
   // Server-side admin route gate:
   // - unauthenticated users -> /admin/login
   // - non-support users -> /admin/inventory only
-  if (pathname.startsWith('/admin') && pathname !== '/admin/login') {
+  const needsSession =
+    (pathname.startsWith('/admin') && pathname !== '/admin/login') ||
+    pathname === '/ca-internal-inventory-v1' ||
+    pathname.startsWith('/ca-internal-inventory-v1/');
+
+  if (needsSession) {
     const token = request.cookies.get('sb-access-token')?.value;
-    const email = getEmailFromJwt(token);
+    const email = await getVerifiedEmail(token);
     if (!email) {
-      return NextResponse.redirect(new URL('/admin/login', request.url));
+      const loginUrl = new URL('/admin/login', request.url);
+      if (pathname === '/ca-internal-inventory-v1') {
+        loginUrl.searchParams.set('next', pathname);
+      }
+      return NextResponse.redirect(loginUrl);
     }
-    if (email !== SUPPORT_ADMIN_EMAIL) {
+    if (pathname.startsWith('/admin') && !isSupportAdmin(email)) {
       const inventoryOnly =
         pathname === '/admin/inventory' ||
         pathname.startsWith('/admin/inventory/');

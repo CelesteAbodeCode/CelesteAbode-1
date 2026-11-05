@@ -10,7 +10,7 @@ import { getSupabaseAdminClient } from "@/lib/supabase-server";
 export async function GET(request: NextRequest) {
   try {
     // Strict authentication check
-    const auth = await requireAdminAuth(request);
+    const auth = await requireAdminAuth(request, "support");
     if (!auth.authenticated) {
       return auth.response!;
     }

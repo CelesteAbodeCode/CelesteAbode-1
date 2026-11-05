@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getCurrentUser } from "@/lib/auth";
+import { getSupportUser } from "@/lib/auth";
 import { uploadImageToR2, uploadHeroImageToR2, uploadFloorPlanImageToR2 } from "@/lib/r2-upload";
 import { verifyCSRFToken } from "@/lib/csrf";
 import { validateUploadedFile, sanitizeFilename, COMMON_CONFIGS } from "@/lib/file-upload-validator";
@@ -14,7 +14,7 @@ const ImageUploadParamsSchema = z.object({
 
 export async function POST(request: NextRequest) {
   try {
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     }

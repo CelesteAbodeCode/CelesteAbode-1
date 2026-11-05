@@ -3,13 +3,7 @@
  * Uses both a custom header and `Authorization: Bearer` so auth survives proxies
  * that drop non-standard names.
  */
-export function propertyListingsEditFetchHeaders(token: string | null | undefined): Record<string, string> {
-  const k = (token ?? "").trim();
-  const headers: Record<string, string> = {
-    "X-Ca-Property-Listings-Edit-Key": k,
-  };
-  if (k) {
-    headers.Authorization = `Bearer ${k}`;
-  }
-  return headers;
+/** Inventory writes use the admin session cookie. Do not send a shared secret. */
+export function propertyListingsEditFetchHeaders(_token?: string | null): Record<string, string> {
+  return {};
 }

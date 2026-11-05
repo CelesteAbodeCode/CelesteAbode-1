@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getSupabaseAdminClient } from '@/lib/supabase-server';
-import { getCurrentUser } from '@/lib/auth';
+import { getSupportUser } from '@/lib/auth';
 import { verifyCSRFToken } from '@/lib/csrf';
 import {
   validateQueryParams,
@@ -13,7 +13,7 @@ import { logSecurityEvent, getClientIP, getUserAgent } from '@/lib/security-even
 export async function GET(request: NextRequest) {
   try {
     // Authentication check
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
     }
@@ -135,7 +135,7 @@ export async function GET(request: NextRequest) {
 export async function PATCH(request: NextRequest) {
   try {
     // Authentication check
-    const user = await getCurrentUser();
+    const user = await getSupportUser();
     if (!user) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
     }

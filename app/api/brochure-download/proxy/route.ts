@@ -1,17 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-
-function isAllowedAssetHost(urlString: string): boolean {
-  try {
-    const { hostname } = new URL(urlString);
-    return (
-      hostname.endsWith("r2.dev") ||
-      hostname.includes("cloudflarestorage.com") ||
-      hostname.endsWith("supabase.co")
-    );
-  } catch {
-    return false;
-  }
-}
+import { isAllowedAssetUrl, maxProxyBytes, safeDownloadFilename } from "@/lib/allowed-asset-url";
 
 function inferAssetHeaders(urlString: string, filename: string): { contentType: string; accept: string } {
   const path = (urlString.split("?")[0] || "").toLowerCase();
@@ -46,17 +34,13 @@ export async function GET(request: NextRequest) {
   try {
     const searchParams = request.nextUrl.searchParams;
     const url = searchParams.get("url");
-    const filename = searchParams.get("filename") || "download";
+    const filename = safeDownloadFilename(searchParams.get("filename") || "download");
 
     if (!url) {
       return NextResponse.json({ error: "URL parameter is required" }, { status: 400 });
     }
 
-    if (!url.startsWith("http://") && !url.startsWith("https://")) {
-      return NextResponse.json({ error: "Invalid URL" }, { status: 400 });
-    }
-
-    if (!isAllowedAssetHost(url)) {
+    if (!isAllowedAssetUrl(url)) {
       return NextResponse.json({ error: "Invalid URL source" }, { status: 400 });
     }
 
@@ -72,13 +56,21 @@ export async function GET(request: NextRequest) {
       return NextResponse.json({ error: "Failed to fetch asset" }, { status: response.status });
     }
 
+    const advertised = Number(response.headers.get("content-length") || "0");
+    if (advertised > maxProxyBytes()) {
+      return NextResponse.json({ error: "File is too large" }, { status: 413 });
+    }
+
     const buffer = await response.arrayBuffer();
+    if (buffer.byteLength > maxProxyBytes()) {
+      return NextResponse.json({ error: "File is too large" }, { status: 413 });
+    }
 
     return new NextResponse(buffer, {
       status: 200,
       headers: {
         "Content-Type": contentType,
-        "Content-Disposition": `attachment; filename="${filename.replace(/"/g, "")}"`,
+        "Content-Disposition": `attachment; filename="${filename}"`,
         "Content-Length": buffer.byteLength.toString(),
         "Cache-Control": "no-cache",
       },

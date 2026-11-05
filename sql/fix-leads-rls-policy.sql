@@ -1,3 +1,5 @@
+-- Do not re-apply this file. "USING (true)" lets the public anon key read every lead.
+-- Use sql/security-rls-lockdown-2026-11.sql instead.
 -- Fix RLS policies for leads table to ensure admin can view all leads
 -- Run this SQL in your Supabase SQL Editor
 

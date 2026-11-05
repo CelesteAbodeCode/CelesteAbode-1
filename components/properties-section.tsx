@@ -235,7 +235,7 @@ export function PropertiesSection() {
               {/* Carousel Indicators */}
               <div className="flex flex-col items-center mt-8 gap-4">
                 <div className="text-sm text-muted-foreground">
-                  Showing {properties.length} properties ({properties.filter(p => p.isPublished === false).length} draft{properties.filter(p => p.isPublished === false).length !== 1 ? 's' : ''})
+                  Showing {properties.length} properties
                 </div>
                 <div className="flex justify-center gap-2">
                   {properties.map((_, index) => (
