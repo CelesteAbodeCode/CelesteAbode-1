@@ -38,6 +38,7 @@ import { AmenityIcon } from "@/lib/amenity-icons";
 import type { Property } from "@/types/property";
 import { isValidPhone, isValidName, sanitizeInput } from "@/lib/security";
 import { formatProjectGalleryHeading } from "@/lib/project-gallery-heading";
+import { ProjectGalleryLeadGate } from "@/components/property-public/project-gallery-lead-gate";
 
 const NCR_LINKS = [
   { href: "/properties-in-greater-noida", title: "Greater Noida", sub: "Expressway belt & new launches" },
@@ -730,7 +731,7 @@ export default function PropertyDemoLayout({
                   </section>
                 ) : null}
 
-                {gallerySlides.length > 0 ? (
+                {gallerySlides.length > 0 || heroSlide ? (
                   <section className="mb-12 sm:mb-16 md:mb-24" aria-labelledby="project-gallery-h2">
                     <SectionHeading
                       id="project-gallery-h2"
@@ -739,7 +740,17 @@ export default function PropertyDemoLayout({
                       subtitle="Elevation, interiors, and lifestyle views — explore the project before your site visit."
                     />
                     <div className="w-full">
-                      <SobhaRivanaGallery slides={gallerySlides} theme="dark" cinema />
+                      <ProjectGalleryLeadGate
+                        projectName={projectNamePlain}
+                        propertySlug={property.slug}
+                        propertyLocation={property.location}
+                      >
+                        <SobhaRivanaGallery
+                          slides={gallerySlides.length > 0 ? gallerySlides : heroSlide ? [heroSlide] : []}
+                          theme="dark"
+                          cinema
+                        />
+                      </ProjectGalleryLeadGate>
                     </div>
                   </section>
                 ) : null}
