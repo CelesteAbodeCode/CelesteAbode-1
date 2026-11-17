@@ -786,6 +786,28 @@ export const blogPosts: BlogPost[] = [
     ogImageAlt:
       "Sector 150 on the Noida Expressway",
   },
+  {
+    id: 37,
+    title: "Sector 150 Noida Property Price Trends 2026: Investment Opportunities & Future Growth",
+    slug: "sector-150-noida-property-price-trends-2026",
+    excerpt:
+      "Sector 150 Noida sits on the Expressway. Here is the location, the 2026 prices, and the projects we take buyers to see.",
+    category: "Market Intelligence",
+    readTime: "8 min read",
+    date: "November 17, 2026",
+    image:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Prestige_sector150.webp",
+    featured: true,
+    views: "0",
+    heroFullscreen: true,
+    metaTitle:
+      "Sector 150 Noida Property Price Trends 2026: Investment Opportunities & Future Growth",
+    metaDescription:
+      "Sector 150 Noida location, 2026 prices, and projects: Prateek, Ace, Prestige Sector 150, and Prateek Canary. Expressway, Sector 148 metro, and Jewar.",
+    ogImage:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Prestige_sector150.webp",
+    ogImageAlt: "Prestige Sector 150 Noida pre-launch on the Noida Expressway",
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
@@ -1325,11 +1347,29 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
   }
   if (currentSlug === "best-residential-projects-sector-150-noida-buyers-guide") {
     const prioritySlugs = [
+      "sector-150-noida-property-price-trends-2026",
       "top-reasons-invest-sector-150-noida-expressway-jewar-airport",
       "sector-150-noida-best-investment-destination-2026",
       "noida-expressway-best-place-buy-property-2026",
       "noida-vs-greater-noida-investment-2026",
       "is-godrej-global-business-city-good-investment-2026",
+      "why-property-near-jewar-airport-best-investment-2026",
+    ];
+    const picked: BlogPost[] = [];
+    for (const s of prioritySlugs) {
+      const post = others.find((p) => p.slug === s);
+      if (post) picked.push(post);
+    }
+    const rest = others.filter((p) => !prioritySlugs.includes(p.slug));
+    return [...picked, ...rest].slice(0, limit);
+  }
+  if (currentSlug === "sector-150-noida-property-price-trends-2026") {
+    const prioritySlugs = [
+      "best-residential-projects-sector-150-noida-buyers-guide",
+      "noida-expressway-property-price-trends-2026",
+      "top-reasons-invest-sector-150-noida-expressway-jewar-airport",
+      "sector-150-noida-best-investment-destination-2026",
+      "noida-expressway-best-place-buy-property-2026",
       "why-property-near-jewar-airport-best-investment-2026",
     ];
     const picked: BlogPost[] = [];

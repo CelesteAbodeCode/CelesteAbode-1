@@ -21,19 +21,29 @@ function reinitCarousel(api: CarouselApi | undefined) {
   })
 }
 
-/** Instagram embed permalinks (posts + reels) — order matches site carousel */
+/** Instagram reel embed permalinks — newest first, unique shortcodes only */
 const POSTS = [
-  "https://www.instagram.com/reel/DdZM4ybThpB/?utm_source=ig_embed&utm_campaign=loading",
-  "https://www.instagram.com/reel/DdT4h9uTRx2/?utm_source=ig_embed&utm_campaign=loading",
-  "https://www.instagram.com/p/DdKqE7jzjQB/?utm_source=ig_embed&utm_campaign=loading",
-  "https://www.instagram.com/reel/DdGNzIyTr02/?utm_source=ig_embed&utm_campaign=loading",
-  "https://www.instagram.com/p/Dc0XaOxCMg3/?utm_source=ig_embed&utm_campaign=loading",
-  "https://www.instagram.com/reel/DbVlskhzG8m/?utm_source=ig_embed&utm_campaign=loading",
-  "https://www.instagram.com/reel/Dakt18oPIzV/?utm_source=ig_embed&utm_campaign=loading",
-  "https://www.instagram.com/reel/DaQYcPeP06I/?utm_source=ig_embed&utm_campaign=loading",
-  "https://www.instagram.com/p/DaDPJQWD2P6/?utm_source=ig_embed&utm_campaign=loading",
-  "https://www.instagram.com/reel/DZ7kRYnvbUU/?utm_source=ig_embed&utm_campaign=loading",
+  "https://www.instagram.com/reel/DfkZo0LTjjk/?utm_source=ig_embed&utm_campaign=loading",
+  "https://www.instagram.com/reel/Dfhzm1OPlqx/?utm_source=ig_embed&utm_campaign=loading",
+  "https://www.instagram.com/reel/DfeONvzPIPE/?utm_source=ig_embed&utm_campaign=loading",
+  "https://www.instagram.com/reel/DfXk2AETKbX/?utm_source=ig_embed&utm_campaign=loading",
+  "https://www.instagram.com/reel/De-Ai1nTiq4/?utm_source=ig_embed&utm_campaign=loading",
+  "https://www.instagram.com/reel/DexKveLzZKA/?utm_source=ig_embed&utm_campaign=loading",
+  "https://www.instagram.com/reel/DeraG-mzT5h/?utm_source=ig_embed&utm_campaign=loading",
+  "https://www.instagram.com/reel/DeozTEmTVRt/?utm_source=ig_embed&utm_campaign=loading",
+  "https://www.instagram.com/reel/DejydcITbsw/?utm_source=ig_embed&utm_campaign=loading",
+  "https://www.instagram.com/reel/DehOGAazcx-/?utm_source=ig_embed&utm_campaign=loading",
 ] as const
+
+function uniqueReelUrls(urls: readonly string[]) {
+  const seen = new Set<string>()
+  return urls.filter((url) => {
+    const code = url.match(/\/(?:reel|reels|p)\/([^/?#]+)/)?.[1]
+    if (!code || seen.has(code)) return false
+    seen.add(code)
+    return true
+  })
+}
 
 export function InstagramEmbedsSection() {
   const [carouselApi, setCarouselApi] = useState<CarouselApi | undefined>()
@@ -57,7 +67,6 @@ export function InstagramEmbedsSection() {
   useEffect(() => {
     if (!carouselApi) return
     const onSelect = () => {
-      processInstagramEmbeds()
       reinitCarousel(carouselApi)
     }
     carouselApi.on("select", onSelect)
@@ -88,7 +97,7 @@ export function InstagramEmbedsSection() {
             setApi={setCarouselApi}
             opts={{
               align: "start",
-              loop: true,
+              loop: false,
             }}
             className="relative w-full"
           >
@@ -105,9 +114,9 @@ export function InstagramEmbedsSection() {
               />
 
               <CarouselContent className="-ml-2 md:-ml-4">
-                {POSTS.map((url, index) => (
+                {uniqueReelUrls(POSTS).map((url) => (
                   <CarouselItem
-                    key={`${index}-${url}`}
+                    key={url}
                     className="basis-full pl-2 md:pl-4 lg:basis-1/3"
                   >
                     <InstagramEmbedSlide url={url} />

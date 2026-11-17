@@ -8,9 +8,9 @@ import {
 } from "@/components/ui/accordion";
 
 export function SobhaRivanaFaqAccordion({
-  items,
+  items = [],
 }: {
-  items: { question: string; answer: string }[];
+  items?: { question: string; answer: string }[];
 }) {
   return (
     <Accordion type="single" collapsible className="w-full border border-gray-200 rounded-xl px-4 sm:px-5 bg-white shadow-sm">

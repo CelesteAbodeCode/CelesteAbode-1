@@ -12,6 +12,7 @@ const YE = "/properties-in-yamuna-expressway";
 const ACE_SECTOR_150 = "/properties-in-noida/ace-sector-150-noida";
 const PRATEEK_SECTOR_150 = "/properties-in-noida/prateek-sector-150-noida";
 const PRATEEK_CANARY = "/properties-in-noida/prateek-canary-sector-150-noida";
+const PRESTIGE_SECTOR_150 = "/properties-in-noida/prestige-sector-150-noida";
 const TRUMP_TOWERS = "/properties-in-noida/trump-towers-noida";
 const ELIE_SAAB = "/properties-in-noida/smart-world-elie-saab-residencies";
 const LE_COURTYARD = "/properties-in-noida/smart-world-le-courtyard";
@@ -43,6 +44,11 @@ const COMPARE_ROWS: { project: string; why: string; buyIf: string }[] = [
     project: "Ace Sector 150 Noida",
     why: "Inside Sector 150. ACE pre-launch. About 15 acres, 11 towers, 3, 4 and 4.5 BHK. From about ₹16,995 per sq ft.",
     buyIf: "You want the ACE pre-launch in Sector 150. Booking is open.",
+  },
+  {
+    project: "Prestige Sector 150 Noida",
+    why: "Inside Sector 150. Prestige Group pre-launch. 2, 3 and 4 BHK from about 1,300 to 3,250 sq ft. Expected from about ₹18,500 per sq ft.",
+    buyIf: "You want the Prestige pre-launch on this Expressway. Name and RERA are awaited.",
   },
   {
     project: "Prateek Canary",
@@ -83,27 +89,27 @@ export const bestResidentialProjectsSector150FaqSchemaItems: {
   {
     question: "Which are the best residential projects in Sector 150 Noida in 2026?",
     answer:
-      "The best residential projects in Sector 150 Noida in 2026 are Prateek Sector 150 Noida, Ace Sector 150 Noida, and Prateek Canary. Prateek Sector 150 is the Prateek pre-launch, with 3 and 4 BHK from about ₹16,500 per sq ft. Ace Sector 150 is the ACE pre-launch, with 3, 4 and 4.5 BHK from about ₹16,995 per sq ft. Prateek Canary is also by Prateek. It faces the golf course, with 3 BHK Elite from about ₹2.89 Cr and possession around October 2027.",
+      "The best residential projects in Sector 150 Noida in 2026 are Prateek Sector 150 Noida, Ace Sector 150 Noida, Prestige Sector 150 Noida, and Prateek Canary. Prateek Sector 150 is the Prateek pre-launch, with 3 and 4 BHK from about ₹16,500 per sq ft. Ace Sector 150 is the ACE pre-launch, with 3, 4 and 4.5 BHK from about ₹16,995 per sq ft. Prestige Sector 150 is the Prestige Group pre-launch, with 2, 3 and 4 BHK expected from about ₹18,500 per sq ft. Prateek Canary is also by Prateek. It faces the golf course, with 3 BHK Elite from about ₹2.89 Cr and possession around October 2027.",
   },
   {
     question: "Is Sector 150 a good place to buy flats in Noida?",
     answer:
-      "Yes, Sector 150 is a good place to buy flats in Noida in 2026. It sits on the Noida-Greater Noida Expressway, with Aqua Line metro at Sector 148 about 3 to 4 km away, more open space than central Noida, and a drive of about 35 to 46 km to Noida International Airport at Jewar. Projects here include Prateek Sector 150 Noida, Ace Sector 150 Noida, and Prateek Canary.",
+      "Yes, Sector 150 is a good place to buy flats in Noida in 2026. It sits on the Noida-Greater Noida Expressway, with Aqua Line metro at Sector 148 about 3 to 4 km away, more open space than central Noida, and a drive of about 35 to 46 km to Noida International Airport at Jewar. Projects here include Prateek Sector 150 Noida, Ace Sector 150 Noida, Prestige Sector 150 Noida, and Prateek Canary.",
   },
   {
     question: "What else is there on the Noida Expressway besides Sector 150?",
     answer:
-      "Besides Sector 150, flats in Noida on the Noida Expressway include Smart World Elie Saab Residencies in Sector 98, Trump Towers Noida in Sector 94, Ivory County, Smart World Le Courtyard, and M3M Jacob & Co. These are Noida addresses on the same highway. The three residential projects inside Sector 150 are Prateek Sector 150 Noida, Ace Sector 150 Noida, and Prateek Canary.",
+      "Besides Sector 150, flats in Noida on the Noida Expressway include Smart World Elie Saab Residencies in Sector 98, Trump Towers Noida in Sector 94, Ivory County, Smart World Le Courtyard, and M3M Jacob & Co. These are Noida addresses on the same highway. The residential projects inside Sector 150 are Prateek Sector 150 Noida, Ace Sector 150 Noida, Prestige Sector 150 Noida, and Prateek Canary.",
   },
   {
     question: "What is the price of projects in Sector 150 Noida?",
     answer:
-      "The price of projects in Sector 150 Noida in 2026 is about ₹12,000 to ₹15,000 per sq ft before parking and extra floor charges. Prateek Sector 150 Noida, the Prateek pre-launch, starts from about ₹16,500 per sq ft. Ace Sector 150 Noida, the ACE pre-launch, starts from about ₹16,995 per sq ft. Prateek Canary 3 BHK Elite, also by Prateek, starts from about ₹2.89 Cr. Under-construction projects add 5 percent GST.",
+      "The price of projects in Sector 150 Noida in 2026 is about ₹12,000 to ₹15,000 per sq ft before parking and extra floor charges. Prateek Sector 150 Noida, the Prateek pre-launch, starts from about ₹16,500 per sq ft. Ace Sector 150 Noida, the ACE pre-launch, starts from about ₹16,995 per sq ft. Prestige Sector 150 Noida, the Prestige Group pre-launch, is expected from about ₹18,500 per sq ft. Prateek Canary 3 BHK Elite, also by Prateek, starts from about ₹2.89 Cr. Under-construction projects add 5 percent GST.",
   },
   {
     question: "Should I buy in Sector 150 or look at properties in Greater Noida?",
     answer:
-      "Buy in Sector 150 if you want a Noida Expressway address and a new premium tower such as Prateek Sector 150, Ace Sector 150, or Prateek Canary. Look at properties in Greater Noida if you work on that side of the Expressway. Strong Greater Noida options include Sobha Rivana, Godrej Majesty, Godrej Global Business City, Panchsheel Greens 2, and Irish ETA-1.",
+      "Buy in Sector 150 if you want a Noida Expressway address and a new premium tower such as Prateek Sector 150, Ace Sector 150, Prestige Sector 150, or Prateek Canary. Look at properties in Greater Noida if you work on that side of the Expressway. Strong Greater Noida options include Sobha Rivana, Godrej Majesty, Godrej Global Business City, Panchsheel Greens 2, and Irish ETA-1.",
   },
   {
     question: "Is Prateek Canary the same as Prateek Sector 150 Noida?",
@@ -118,7 +124,7 @@ export const bestResidentialProjectsSector150FaqSchemaItems: {
   {
     question: "Can Celeste Abode compare Sector 150, Noida Expressway, and Greater Noida together?",
     answer:
-      "Yes, Celeste Abode can compare Sector 150, the Noida Expressway, and Greater Noida on one visit plan. Buyers share office location, budget, and move-in date. Celeste Abode then shows matching projects such as Prateek Sector 150, Ace Sector 150, Prateek Canary, Smart World Elie Saab, Trump Towers Noida, and Sobha Rivana, and handles RERA papers with the buyer.",
+      "Yes, Celeste Abode can compare Sector 150, the Noida Expressway, and Greater Noida on one visit plan. Buyers share office location, budget, and move-in date. Celeste Abode then shows matching projects such as Prateek Sector 150, Ace Sector 150, Prestige Sector 150, Prateek Canary, Smart World Elie Saab, Trump Towers Noida, and Sobha Rivana, and handles RERA papers with the buyer.",
   },
 ];
 
@@ -221,7 +227,7 @@ export function BestResidentialProjectsSector150Content() {
       <section id="lead" className="scroll-mt-24 mb-12">
         <p className="text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Sector 150 sits on the Noida Expressway, with open space, a quieter stretch of road, and a clear run toward
-          Greater Noida and Jewar. Inside the sector we currently have three residential projects. The same highway also
+          Greater Noida and Jewar. Inside the sector we currently have four residential projects. The same highway also
           has strong Noida projects in Sector 98 and Sector 94. This guide walks you through all of them, then Greater Noida
           if that side of the road suits your office.
         </p>
@@ -248,7 +254,7 @@ export function BestResidentialProjectsSector150Content() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            If you are buying in Sector 150 this year, start with three projects we take people to see.{" "}
+            If you are buying in Sector 150 this year, start with four projects we take people to see.{" "}
             <Link href={PRATEEK_SECTOR_150} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               Prateek Sector 150 Noida
             </Link>{" "}
@@ -258,6 +264,10 @@ export function BestResidentialProjectsSector150Content() {
               Ace Sector 150 Noida
             </Link>{" "}
             is the ACE pre-launch. It has 3, 4 and 4.5 BHK from about ₹16,995 per sq ft.{" "}
+            <Link href={PRESTIGE_SECTOR_150} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
+              Prestige Sector 150 Noida
+            </Link>{" "}
+            is the Prestige Group pre-launch. It has 2, 3 and 4 BHK, expected from about ₹18,500 per sq ft.{" "}
             <Link href={PRATEEK_CANARY} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               Prateek Canary
             </Link>{" "}
@@ -273,7 +283,7 @@ export function BestResidentialProjectsSector150Content() {
           </p>
           <p>
             Asking prices in Sector 150 often sit near ₹12,000 to ₹15,000 per sq ft before extras. New launches quote a
-            little higher. Put Prateek Sector 150, Ace Sector 150, and Prateek Canary on one visit. Then add the other Noida Expressway projects if you
+            little higher. Put Prateek Sector 150, Ace Sector 150, Prestige Sector 150, and Prateek Canary on one visit. Then add the other Noida Expressway projects if you
             want a different size, a different sector, or a different builder on the same road.
           </p>
         </div>
@@ -326,8 +336,9 @@ export function BestResidentialProjectsSector150Content() {
           </p>
           <p>
             Prateek Sector 150 is the Prateek pre-launch. We stay with you on the papers as the official name and RERA
-            come through. Ace Sector 150 is the ACE pre-launch. Prateek Canary is the other Prateek in Sector 150. It
-            faces the golf course, with possession around October 2027.
+            come through. Ace Sector 150 is the ACE pre-launch. Prestige Sector 150 is the Prestige Group pre-launch.
+            Prateek Canary is the other Prateek in Sector 150. It faces the golf course, with possession around October
+            2027.
           </p>
           <p>
             GST on a typical new 3 or 4 BHK is 5 percent. A ready flat after a completion certificate does not carry GST.
@@ -366,7 +377,7 @@ export function BestResidentialProjectsSector150Content() {
           How The Projects Compare
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          The first three rows are Sector 150. The rest are other Noida Expressway projects we take buyers to see. Rates
+          The first four rows are Sector 150. The rest are other Noida Expressway projects we take buyers to see. Rates
           are published 2026 prices. On a visit we add parking, GST on under-construction, and the possession date so the
           full picture is clear.
         </p>
@@ -470,7 +481,7 @@ export function BestResidentialProjectsSector150Content() {
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
             You tell us where you work, your budget, and when you want to move. We put Prateek Sector 150, Ace Sector
-            150, and Prateek Canary next to Elie Saab, Trump Towers, Ivory County, or Sobha Rivana if that still helps.
+            150, Prestige Sector 150, and Prateek Canary next to Elie Saab, Trump Towers, Ivory County, or Sobha Rivana if that still helps.
             Then we take you to the projects that fit, and we stay with you on the papers.
           </p>
         </div>
