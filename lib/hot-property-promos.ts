@@ -1,5 +1,6 @@
 /** Continuous announcement lines for the sitewide ticker (edit copy here). */
 export const HOT_PROPERTY_ANNOUNCEMENTS = [
+  "Prestige Sector 150 Noida · Pre-launch 2, 3 & 4 BHK · Expected ₹18,500/sq ft* · RERA awaited",
   "AVS Group Pre Launch · 3 & 4 BHK on NH-24, Ghaziabad · BSP ₹5,999/sq ft* · EOI from ₹5 Lakh*",
   "Forest Walk Villas · Nature-Inspired Township in Ghaziabad · Exclusive Early Access Available · Premium Villa Living Experience",
   "Model Town Extension · GDA plots on GT Road, Ghaziabad · From ₹1.36 Cr* · Registry in 90 days",
@@ -24,6 +25,11 @@ export type HotPropertyProjectLink = {
 
 /** Dropdown destinations from the banner CTA */
 export const HOT_PROPERTY_PROJECT_LINKS: HotPropertyProjectLink[] = [
+  {
+    label: "Prestige Sector 150 Noida",
+    href: "/properties-in-noida/prestige-sector-150-noida",
+    location: "Noida",
+  },
   {
     label: "AVS Group Pre Launch",
     href: "/properties-in-ghaziabad/avs-nh24-ghaziabad",

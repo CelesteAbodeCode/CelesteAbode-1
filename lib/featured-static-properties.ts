@@ -43,6 +43,12 @@ import {
   AVS_NH24_PROJECT_NAME,
   AVS_NH24_SLUG,
 } from "@/lib/avs-nh24-assets";
+import {
+  PRESTIGE_SECTOR_150_HERO_ALT,
+  PRESTIGE_SECTOR_150_HERO_IMAGE,
+  PRESTIGE_SECTOR_150_PROJECT_NAME,
+  PRESTIGE_SECTOR_150_SLUG,
+} from "@/lib/prestige-sector-150-assets";
 
 const FUSION_VASUNDHARA_FEATURED: Property & { locationSlug: string } = {
   id: "featured-fusion-vasundhara",
@@ -410,6 +416,51 @@ const GODREJ_DMIC_FEATURED: Property & { locationSlug: string } = {
   locationSlug: "greater-noida",
 };
 
+const PRESTIGE_SECTOR_150_FEATURED: Property & { locationSlug: string } = {
+  id: "featured-prestige-sector-150-noida",
+  slug: PRESTIGE_SECTOR_150_SLUG,
+  projectName: PRESTIGE_SECTOR_150_PROJECT_NAME,
+  developer: "Prestige Group",
+  location: "Sector 150, Noida",
+  locationCategory: null,
+  locationId: null,
+  localityId: null,
+  propertyType: "Apartment/Flats",
+  reraId: "Pre-launch, details awaited",
+  projectStatus: "New Launch",
+  possessionDate: "",
+  configuration: ["2 BHK", "3 BHK", "4 BHK"],
+  sizes: "1300 - 3250 sq ft",
+  description:
+    "Prestige Group pre-launch in Sector 150, Noida. 2, 3 and 4 BHK. Official name and RERA awaited.",
+  heroImage: PRESTIGE_SECTOR_150_HERO_IMAGE,
+  heroImageAlt: PRESTIGE_SECTOR_150_HERO_ALT,
+  brochureUrl: "",
+  images: [PRESTIGE_SECTOR_150_HERO_IMAGE],
+  amenities: [
+    "Six-court tennis centre",
+    "Clubhouse",
+    "Swimming pool",
+    "Landscaped gardens",
+  ],
+  priceMin: null,
+  priceMax: null,
+  priceUnit: "From Rs 18,500/sq ft*",
+  seo: {
+    title: "Prestige Sector 150 Noida - Pre-Launch 2, 3 & 4 BHK",
+    description:
+      "Prestige Group pre-launch in Sector 150, Noida. 2, 3 and 4 BHK from about 1,300 sq ft. Expected Rs 18,500/sq ft.",
+    keywords:
+      "prestige sector 150 noida, prestige group noida, prestige bougainvillea gardens, sector 150 pre launch",
+    canonical: `/properties-in-noida/${PRESTIGE_SECTOR_150_SLUG}`,
+  },
+  featured: true,
+  isPublished: true,
+  createdAt: new Date(0).toISOString(),
+  updatedAt: new Date(0).toISOString(),
+  locationSlug: "noida",
+};
+
 const AVS_NH24_FEATURED: Property & { locationSlug: string } = {
   id: "featured-avs-nh24-ghaziabad",
   slug: AVS_NH24_SLUG,
@@ -502,6 +553,7 @@ const MODEL_TOWN_EXTENSION_FEATURED: Property & { locationSlug: string } = {
 
 /** Static property pages with dedicated routes (not only in properties_v2). Latest first. */
 export const FEATURED_STATIC_PROPERTY_PAGES: (Property & { locationSlug: string })[] = [
+  PRESTIGE_SECTOR_150_FEATURED,
   AVS_NH24_FEATURED,
   MODEL_TOWN_EXTENSION_FEATURED,
   GODREJ_DMIC_FEATURED,
@@ -536,6 +588,7 @@ export function getPublishedFeaturedStaticPropertyPageCount(): number {
 
 /** Slugs on the dedicated pre-launch catalog (latest first, oldest last). */
 export const PRE_LAUNCH_PROPERTY_SLUGS = [
+  PRESTIGE_SECTOR_150_SLUG,
   AVS_NH24_SLUG,
   GODREJ_DMIC_SLUG,
   // Moved to Launch in admin — do not keep on the hardcoded pre-launch catalog
