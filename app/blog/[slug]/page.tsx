@@ -165,6 +165,16 @@ import {
   Sector150NoidaPropertyPriceTrends2026CtaPair,
   sector150NoidaPropertyPriceTrends2026FaqSchemaItems,
 } from "./sector-150-noida-property-price-trends-2026-content";
+import {
+  NoidaMetroAquaLineExtensionGreaterNoidaWestContent,
+  NoidaMetroAquaLineExtensionGreaterNoidaWestCtaPair,
+  noidaMetroAquaLineExtensionGreaterNoidaWestFaqSchemaItems,
+} from "./noida-metro-aqua-line-extension-greater-noida-west-content";
+import {
+  GreaterNoidaWest3NewUnderpassesContent,
+  GreaterNoidaWest3NewUnderpassesCtaPair,
+  greaterNoidaWest3NewUnderpassesFaqSchemaItems,
+} from "./greater-noida-west-3-new-underpasses-content";
 import { Calendar, Clock, ArrowLeft, ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -222,6 +232,10 @@ const ARTICLE_CONTENT: Record<string, ComponentType> = {
     BestResidentialProjectsSector150Content,
   "sector-150-noida-property-price-trends-2026":
     Sector150NoidaPropertyPriceTrends2026Content,
+  "noida-metro-aqua-line-extension-greater-noida-west":
+    NoidaMetroAquaLineExtensionGreaterNoidaWestContent,
+  "greater-noida-west-3-new-underpasses-traffic-relief":
+    GreaterNoidaWest3NewUnderpassesContent,
 };
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.celesteabode.com";
@@ -277,7 +291,9 @@ export async function generateMetadata({
     post.slug === "best-areas-buy-flat-near-siddharth-vihar-ghaziabad" ||
     post.slug === "property-buying-checklist-first-time-homebuyers-siddharth-vihar" ||
     post.slug === "best-residential-projects-sector-150-noida-buyers-guide" ||
-    post.slug === "sector-150-noida-property-price-trends-2026"
+    post.slug === "sector-150-noida-property-price-trends-2026" ||
+    post.slug === "noida-metro-aqua-line-extension-greater-noida-west" ||
+    post.slug === "greater-noida-west-3-new-underpasses-traffic-relief"
       ? post.title
       : `${post.title} - Blog`;
   const description = post.excerpt;
@@ -739,6 +755,35 @@ export async function generateMetadata({
       "flats for sale in Noida",
       "Celeste Abode",
     ],
+    "noida-metro-aqua-line-extension-greater-noida-west": [
+      "Noida Metro Aqua Line extension",
+      "Aqua Line Greater Noida West",
+      "Greater Noida West metro",
+      "Noida Extension metro",
+      "Noida Sector 51 to Greater Noida Sector 4",
+      "Aqua Line 2390 crore",
+      "Noida Metro Blue Line interchange Sector 61",
+      "property in Greater Noida West",
+      "flats in Greater Noida West",
+      "properties in Greater Noida",
+      "flats for sale in Greater Noida",
+      "Gaur City metro",
+      "Celeste Abode",
+    ],
+    "greater-noida-west-3-new-underpasses-traffic-relief": [
+      "Greater Noida West underpasses",
+      "Greater Noida West traffic",
+      "Noida Extension underpass",
+      "Rise Police Chowki underpass",
+      "Tilpata roundabout Greater Noida West",
+      "Panchmukhi Hanuman Temple roundabout",
+      "Gaur Chowk underpass",
+      "properties in Greater Noida",
+      "property in Greater Noida West",
+      "flats in Greater Noida West",
+      "Techzone 4 Greater Noida West",
+      "Celeste Abode",
+    ],
     "ready-to-move-vs-under-construction-siddharth-vihar": [
       "ready to move vs under construction Siddharth Vihar",
       "ready to move flats in Siddharth Vihar",
@@ -959,6 +1004,8 @@ export default async function BlogPostPage({
     slug === "property-buying-checklist-first-time-homebuyers-siddharth-vihar";
   const isSector150BuyersGuide = slug === "best-residential-projects-sector-150-noida-buyers-guide";
   const isSector150PriceTrends = slug === "sector-150-noida-property-price-trends-2026";
+  const isAquaLineGnWest = slug === "noida-metro-aqua-line-extension-greater-noida-west";
+  const isGnWestUnderpasses = slug === "greater-noida-west-3-new-underpasses-traffic-relief";
   const isSiddharthGuideLayout =
     isSiddharthVsIndirapuram ||
     isSiddharthConnectivity ||
@@ -972,7 +1019,9 @@ export default async function BlogPostPage({
     isBestAreasNearSiddharth ||
     isSiddharthFirstTimeChecklist ||
     isSector150BuyersGuide ||
-    isSector150PriceTrends;
+    isSector150PriceTrends ||
+    isAquaLineGnWest ||
+    isGnWestUnderpasses;
   const heroTitle = isSobhaRivana ? "Sobha Rivana, Greater Noida West" : post.title;
   const heroEyebrow = isSobhaRivana
     ? "Project Spotlight | Sector 1, Greater Noida West"
@@ -1034,6 +1083,10 @@ export default async function BlogPostPage({
       ? "Buyer Guide | Sector 150 Noida Projects 2026"
     : isSector150PriceTrends
       ? "Market Intelligence | Sector 150 Noida Price Trends 2026"
+    : isAquaLineGnWest
+      ? "Market Intelligence | Aqua Line Greater Noida West 2026"
+    : isGnWestUnderpasses
+      ? "Market Intelligence | Greater Noida West Underpasses 2026"
     : isThreeBhkGreaterNoida
       ? "Greater Noida West & Noida Extension | 2026"
     : isNoidaVsGreaterNoida
@@ -1077,6 +1130,10 @@ export default async function BlogPostPage({
       ? "If you are looking at Sector 150, here is a simple comparison of the projects here, the rest of the Noida Expressway, and what fits your office and budget."
     : isSector150PriceTrends
       ? "Sector 150 Noida sits on the Expressway. Here is the location, the 2026 prices, and the projects we take buyers to see."
+    : isAquaLineGnWest
+      ? "Cabinet approval on 11 November 2026: 8.449 km, five stations, ₹2,390 crore. Here is what that means if you are buying a property in Greater Noida West."
+    : isGnWestUnderpasses
+      ? "GNIDA has proposed underpasses at Rise Police Chowki, the Panchmukhi Hanuman Temple roundabout and Tilpata. They are still proposals, not approved construction."
     : post.excerpt;
 
   const breadcrumbItems = [
@@ -1192,6 +1249,12 @@ export default async function BlogPostPage({
       ) : null}
       {slug === "sector-150-noida-property-price-trends-2026" ? (
         <FAQPageSchema faqs={sector150NoidaPropertyPriceTrends2026FaqSchemaItems} />
+      ) : null}
+      {slug === "noida-metro-aqua-line-extension-greater-noida-west" ? (
+        <FAQPageSchema faqs={noidaMetroAquaLineExtensionGreaterNoidaWestFaqSchemaItems} />
+      ) : null}
+      {slug === "greater-noida-west-3-new-underpasses-traffic-relief" ? (
+        <FAQPageSchema faqs={greaterNoidaWest3NewUnderpassesFaqSchemaItems} />
       ) : null}
         <main className="pt-0">
           {/* Hero – image starts from top (behind fixed header) */}
@@ -1415,6 +1478,14 @@ export default async function BlogPostPage({
                     ) : isSector150PriceTrends ? (
                       <div className="mb-6 flex w-full justify-end px-1 sm:px-2">
                         <Sector150NoidaPropertyPriceTrends2026CtaPair direction="row" hero />
+                      </div>
+                    ) : isAquaLineGnWest ? (
+                      <div className="mb-6 flex w-full justify-end px-1 sm:px-2">
+                        <NoidaMetroAquaLineExtensionGreaterNoidaWestCtaPair direction="row" hero />
+                      </div>
+                    ) : isGnWestUnderpasses ? (
+                      <div className="mb-6 flex w-full justify-end px-1 sm:px-2">
+                        <GreaterNoidaWest3NewUnderpassesCtaPair direction="row" hero />
                       </div>
                     ) : isThreeBhkGreaterNoida || isBestLocationsGreaterNoida ? (
                       <div className="mb-6 flex w-full justify-end px-1 sm:px-2">

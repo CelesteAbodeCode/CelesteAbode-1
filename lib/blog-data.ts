@@ -808,6 +808,47 @@ export const blogPosts: BlogPost[] = [
       "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Prestige_sector150.webp",
     ogImageAlt: "Prestige Sector 150 Noida pre-launch on the Noida Expressway",
   },
+  {
+    id: 38,
+    title: "Noida Metro Aqua Line Extension to Greater Noida West Approved for ₹2,390 Crore",
+    slug: "noida-metro-aqua-line-extension-greater-noida-west",
+    excerpt:
+      "Cabinet approval on 11 November 2026: 8.449 km, five stations, ₹2,390 crore. Here is what that means if you are buying a property in Greater Noida West.",
+    category: "Market Intelligence",
+    readTime: "8 min read",
+    date: "November 25, 2026",
+    image: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/metro_or_night_view.webp",
+    featured: true,
+    views: "0",
+    heroFullscreen: true,
+    metaTitle:
+      "Noida Metro Aqua Line Extension to Greater Noida West Approved for ₹2,390 Crore",
+    metaDescription:
+      "Union Cabinet approved the Aqua Line extension to Greater Noida West: 8.449 km, five elevated stations, ₹2,390 crore. Stations, timeline, and what it means for buyers.",
+    ogImage: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/metro_or_night_view.webp",
+    ogImageAlt: "Noida metro at night along the Aqua Line corridor",
+  },
+  {
+    id: 39,
+    title: "Greater Noida West to Get 3 New Underpasses: Traffic Relief on the Way",
+    slug: "greater-noida-west-3-new-underpasses-traffic-relief",
+    excerpt:
+      "GNIDA has proposed underpasses at Rise Police Chowki, the Panchmukhi Hanuman Temple roundabout and Tilpata. They are still proposals, not approved construction.",
+    category: "Market Intelligence",
+    readTime: "7 min read",
+    date: "November 28, 2026",
+    image:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/BLOG%3A%20Greater%20Noida%20West%20to%20Get%203%20New%20Underpasses/Greater%20Noida%20West%20to%20Get%203%20New%20Underpasses_0.webp",
+    featured: true,
+    views: "0",
+    heroFullscreen: true,
+    metaTitle: "Greater Noida West to Get 3 New Underpasses: Traffic Relief on the Way",
+    metaDescription:
+      "GNIDA has proposed three Greater Noida West underpasses at Rise Police Chowki, Panchmukhi Hanuman Temple roundabout and Tilpata. Status, locations, and what buyers should know.",
+    ogImage:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/BLOG%3A%20Greater%20Noida%20West%20to%20Get%203%20New%20Underpasses/Greater%20Noida%20West%20to%20Get%203%20New%20Underpasses_0.webp",
+    ogImageAlt: "Greater Noida West roads and junctions where three underpasses are proposed",
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
@@ -1371,6 +1412,41 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
       "sector-150-noida-best-investment-destination-2026",
       "noida-expressway-best-place-buy-property-2026",
       "why-property-near-jewar-airport-best-investment-2026",
+    ];
+    const picked: BlogPost[] = [];
+    for (const s of prioritySlugs) {
+      const post = others.find((p) => p.slug === s);
+      if (post) picked.push(post);
+    }
+    const rest = others.filter((p) => !prioritySlugs.includes(p.slug));
+    return [...picked, ...rest].slice(0, limit);
+  }
+  if (currentSlug === "noida-metro-aqua-line-extension-greater-noida-west") {
+    const prioritySlugs = [
+      "greater-noida-west-3-new-underpasses-traffic-relief",
+      "best-locations-buy-flats-greater-noida-2026",
+      "3bhk-flats-in-greater-noida",
+      "infrastructure-driving-property-prices-greater-noida",
+      "sobha-rivana-greater-noida-west",
+      "noida-vs-greater-noida-investment-2026",
+      "panchsheel-greens-2-greater-noida-west",
+    ];
+    const picked: BlogPost[] = [];
+    for (const s of prioritySlugs) {
+      const post = others.find((p) => p.slug === s);
+      if (post) picked.push(post);
+    }
+    const rest = others.filter((p) => !prioritySlugs.includes(p.slug));
+    return [...picked, ...rest].slice(0, limit);
+  }
+  if (currentSlug === "greater-noida-west-3-new-underpasses-traffic-relief") {
+    const prioritySlugs = [
+      "noida-metro-aqua-line-extension-greater-noida-west",
+      "infrastructure-driving-property-prices-greater-noida",
+      "best-locations-buy-flats-greater-noida-2026",
+      "3bhk-flats-in-greater-noida",
+      "sobha-rivana-greater-noida-west",
+      "panchsheel-greens-2-greater-noida-west",
     ];
     const picked: BlogPost[] = [];
     for (const s of prioritySlugs) {
