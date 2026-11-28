@@ -50,13 +50,13 @@ const COMPARE_ROWS: {
     indirapuram: "Usually shorter to Noida Sector 62-63 and Blue Line. You still deal with inner-road traffic.",
   },
   {
-    point: "Invest vs live-now",
-    siddharth: "Lower entry than Indirapuram, newer towers, expressway location. Better if you can wait through handover.",
-    indirapuram: "Deeper ready stock and rental demand today. Better if you need keys this year.",
+    point: "Wait vs live now",
+    siddharth: "Lower asking rates than Indirapuram, newer towers, expressway location. Better if you can wait through handover.",
+    indirapuram: "Deeper ready stock and daily conveniences today. Better if you need keys this year.",
   },
   {
-    point: "Buy this if",
-    siddharth: "You want a new 3 or 4 BHK, or you are buying to hold for a few years.",
+    point: "This suits you if",
+    siddharth: "You want a new 3 or 4 BHK and can wait for construction.",
     indirapuram: "You want to move in now, with schools and shops already next door.",
   },
 ];
@@ -75,12 +75,12 @@ export const siddharthViharVsIndirapuramFaqSchemaItems: { question: string; answ
   {
     question: "Is Siddharth Vihar cheaper than Indirapuram in 2026?",
     answer:
-      "On asking rates, Siddharth Vihar high-rise is near ₹9,800 per sq ft and Indirapuram near ₹10,500. That lower entry is one reason people buy Siddharth Vihar to hold. Still check the unit: parking, GST on under-construction, and possession date change the all-in number.",
+      "On asking rates, Siddharth Vihar high-rise is near ₹9,800 per sq ft and Indirapuram near ₹10,500. The lower headline is not the full cost. Check parking, GST on under-construction, and possession date before you call it cheaper.",
   },
   {
     question: "Will I get a ready flat or will I wait for construction?",
     answer:
-      "Indirapuram has more ready and resale 2 and 3 BHK, especially in Shakti Khand and Niti Khand. Siddharth Vihar has more new 3 and 4 BHK, including projects that are building now. That new stock is the investment story: you buy a new tower on the expressway, not a 15-year-old floor. Indirapuram Extension on NH-24 is also a new project buy, even if the name says Indirapuram.",
+      "Indirapuram has more ready and resale 2 and 3 BHK, especially in Shakti Khand and Niti Khand. Siddharth Vihar has more new 3 and 4 BHK, including projects that are building now. You would be buying a new tower on the expressway, not a 15-year-old floor. Indirapuram Extension on NH-24 is also a new project, even if the name says Indirapuram.",
   },
   {
     question: "Is there metro in Siddharth Vihar like Indirapuram?",
@@ -179,32 +179,32 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
           </li>
           <li>
             <a href="#prices-product" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              property in Siddharth Vihar vs Indirapuram
+              Prices And What You Get
             </a>
           </li>
           <li>
             <a href="#daily-commute" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Office, school, weekends
+              Office, School And Weekends
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Side-by-side table
+              Side By Side Table
             </a>
           </li>
           <li>
             <a href="#who-fits" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              flats in Siddharth Vihar vs Indirapuram
+              Which Area Fits You
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How we help
+              How We Help
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Frequently Asked Questions
             </a>
           </li>
         </ol>
@@ -214,13 +214,13 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
         <p className="text-lg leading-[1.75] text-gray-700 md:text-xl">
           A lot of buyers end up on the same call with us: Siddharth Vihar vs Indirapuram. Both are in east Ghaziabad.
           Both sit off NH-24. They are not the same kind of area. Indirapuram is the ready city: societies, schools, chemist
-          downstairs. Siddharth Vihar is the newer expressway side: fresh 3 and 4 BHK towers, a lower entry rate, and
-          a stronger hold if you are buying to invest. This is written so you pick the right one, whether you live here,
-          commute out, or buy to hold.
+          downstairs. Siddharth Vihar is the newer expressway side: fresh 3 and 4 BHK towers and a lower asking rate,
+          with a longer wait for shops and possession. This is written so you pick the right one for how you will live
+          and when you need keys.
         </p>
         <blockquote className="mt-8 rounded-r-xl border-l-4 border-[#CBB27A] bg-amber-50/60 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
           Indirapuram if you want to live like the area is already built. Siddharth Vihar if you want a new home on
-          the expressway and you are open to holding it. Both are real buys.
+          the expressway and can wait for construction. Both are real buys.
         </blockquote>
       </header>
 
@@ -240,10 +240,10 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
           </p>
           <p>
             Siddharth Vihar is the newer stretch east of the Hindon, on the 14-lane Delhi-Meerut Expressway. Towers are
-            newer, internal roads are wider, and nights are quieter. That is why a lot of buyers use it for investment:
-            you enter below Indirapuram rates, you get a current 3 or 4 BHK, and the highway is already there. Shops
-            and daily retail are filling in with the new projects. You still have Indirapuram and Noida next door for
-            a mall or a specialist clinic. That is proximity, not a problem.
+            newer, internal roads are wider, and nights are quieter. Asking rates often sit below Indirapuram high-rise.
+            You get a current 3 or 4 BHK, and the highway is already there. Shops and daily retail are filling in with
+            the new projects. You still have Indirapuram and Noida next door for a mall or a specialist clinic. That is
+            proximity, not a problem.
           </p>
           <p>
             One more mix-up: Indirapuram Extension on NH-24. It uses the Indirapuram name, but it lives more like a new
@@ -275,14 +275,14 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="prices-product" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          property in Siddharth Vihar vs Indirapuram
+          Prices And What You Get
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
             On 2026 portal asking rates, Siddharth Vihar high-rise is near ₹9,800 per sq ft. Indirapuram is near
-            ₹10,500. That gap is why many people buy Siddharth Vihar to hold. You get a newer flat for less than a
-            comparable Indirapuram high-rise, as long as you are fine with the possession timeline. Always add parking
-            and GST on under-construction before you call it cheaper.
+            ₹10,500. You may get a newer flat for less than a comparable Indirapuram high-rise, as long as you are
+            fine with the possession timeline. Always add parking and GST on under-construction before you call it
+            cheaper.
           </p>
           <p>
             The homes themselves are different. Siddharth Vihar has more new 3 and 4 BHK towers.{" "}
@@ -335,7 +335,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="daily-commute" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Office, school, and weekends
+          Office, School And Weekends
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -369,7 +369,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Side by side at a glance
+          Side By Side Table
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Keep this when someone tries to sell both as one east Ghaziabad story.
@@ -417,15 +417,14 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="who-fits" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          flats in Siddharth Vihar vs Indirapuram
+          Which Area Fits You
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
           Choose Indirapuram if you need to move in now and you want schools and shops already around you. Choose
-          Siddharth Vihar if you want a new 3 or 4 BHK, a lower entry, and you can hold through handover. That is also
-          the investment case here. Choose Indirapuram Extension if you like the highway and a large new township.
-          Flats in Siddharth Vihar vs Indirapuram are easier to judge if you put two real options on one sheet: one
-          ready home, one new tower, same budget, same office.
+          Siddharth Vihar if you want a new 3 or 4 BHK, a lower asking rate, and you can wait through handover.
+          Choose Indirapuram Extension if you like the highway and a large new township. The two areas are easier to
+          judge if you put two real options on one sheet: one ready home, one new tower, same budget, same office.
           </p>
           <p>
             Before the visit, write where you work, when you need keys, and your all-in number including registration.
@@ -444,7 +443,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How we help
+          How We Help
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -476,7 +475,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Questions people actually ask
+          Frequently Asked Questions
         </h2>
         <SobhaRivanaFaqAccordion items={siddharthViharVsIndirapuramFaqSchemaItems} />
       </section>

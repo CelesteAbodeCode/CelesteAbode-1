@@ -26,21 +26,21 @@ const COMPARE_ROWS: { point: string; helps: string; wait: string }[] = [
     helps:
       "Prestige Group's first large NCR township on NH-24. About 62.5 acres as marketed. 2, 3 and 4 BHK, plus larger family and penthouse plans. A full township, not a one-tower fill-in.",
     wait:
-      "You buy early, while the township is still rising. That early entry is what a longer-run return is built on. Handover is a few years out, as marketed around late 2029.",
+      "You would be booking while the township is still under construction. Handover is a few years out, as marketed around late 2029. Confirm the current possession date before you treat it as a home you can move into soon.",
   },
   {
     point: "Who it fits",
     helps:
-      "Homebuyers who want a Prestige address on the Siddharth Vihar / NH-24 corridor, and investors who can hold through construction. Families who want 3 or 4 BHK in a large new township.",
+      "Buyers who want a Prestige address on the Siddharth Vihar / NH-24 corridor and can wait for construction. Families looking at 3 or 4 BHK in a large new township.",
     wait:
-      "If you need keys this year, we also show ready Ghaziabad stock. Prestige stays the 2026 shortlist for people playing a longer run.",
+      "If you need keys this year, we also show ready Ghaziabad stock. Prestige is a longer timeline, not a ready society.",
   },
   {
-    point: "Return over a longer run",
+    point: "Location and timeline",
     helps:
-      "NH-24, Delhi-Meerut Expressway, Namo Bharat since February 2026, and a national builder entering NCR at this scale. That mix is why patient money looks here.",
+      "NH-24, the Delhi-Meerut Expressway, Namo Bharat since February 2026, and a national builder entering NCR at this scale. Use these as location facts, not as a forecast of price growth.",
     wait:
-      "Return is not overnight rent. You hold while the township fills, then you have a Prestige home on a highway more buyers already use.",
+      "A later buyer may value a Prestige township on a busy highway. That is not guaranteed. Judge the project on commute, total cost and possession, not on expected appreciation.",
   },
   {
     point: "Price",
@@ -70,12 +70,12 @@ export const prestigeCitySiddharthViharHomebuyers2026FaqSchemaItems: {
   {
     question: "Is The Prestige City the right choice for homebuyers in 2026?",
     answer:
-      "Yes for homebuyers who want a Prestige township on NH-24 and a return over a longer run. You buy while the township is still rising. If you need keys this year, we show ready Ghaziabad homes as well. Prestige remains the 2026 shortlist for the patient buyer.",
+      "It can be a fit if you want a Prestige township on NH-24 and can wait through construction. If you need keys this year, we show ready Ghaziabad homes as well. Judge it on possession, total cost and commute, not on a promised return.",
   },
   {
     question: "Is The Prestige City good for ROI?",
     answer:
-      "That is the main case. A national builder, a 62.5-acre township, and NH-24 with Namo Bharat already running. ROI here is a hold of several years, not a flip before keys. Returns are never guaranteed on any project. The setup is built for people who can wait.",
+      "Returns are never guaranteed. The project is a large Prestige township on NH-24, with Namo Bharat already running. That can matter to buyers with a longer horizon, but it is not a forecast. Compare possession, total cost and the actual unit before you treat it as an investment.",
   },
   {
     question: "What configurations does The Prestige City offer?",
@@ -179,12 +179,12 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why It Works For A Longer Run
+              What To Weigh Before You Book
             </a>
           </li>
           <li>
             <a href="#right-choice-2026" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Is The Prestige City the Right Choice for Homebuyers in 2026
+              Is The Prestige City The Right Choice In 2026
             </a>
           </li>
           <li>
@@ -194,7 +194,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions People Actually Ask
+              Frequently Asked Questions
             </a>
           </li>
         </ol>
@@ -202,16 +202,16 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
 
       <section id="lead" className="scroll-mt-24 mb-12">
         <p className="text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          Homebuyers keep typing The Prestige City Siddharth Vihar into the search bar. They want a Prestige home on
-          NH-24, and they want to know if 2026 is the year to book.
+          Buyers looking at The Prestige City often want a Prestige home on NH-24 and need to know whether the project
+          fits their commute, budget and move-in date.
         </p>
         <blockquote className="my-8 border-l-4 border-[#CBB27A] bg-gray-50 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
-          The Prestige City is for people who want return over a longer run. You buy the township early. The highway
-          and the brand do the rest of the work.
+          The Prestige City is a large township on NH-24. Buyers considering it should evaluate construction and
+          possession, location, pricing and the overall township offering before making a decision.
         </blockquote>
         <p className="text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          Short answer: yes. It is the right 2026 choice if you want a Prestige township on the Siddharth Vihar /
-          NH-24 corridor and you can hold through construction. That wait is the ROI story, not a flaw. Start from{" "}
+          It can be a fit if you want a Prestige township on the Siddharth Vihar / NH-24 corridor and can wait through
+          construction. That wait is a possession timeline, not a guaranteed return. Start from{" "}
           <Link href={PRESTIGE_CITY} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
             The Prestige City
           </Link>
@@ -234,7 +234,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
             Prestige is a national builder. This is their first housing of this scale in Delhi NCR. The site is about
             62.5 acres as marketed. Plans run 2, 3 and 4 BHK, with larger home-office and penthouse options. Compact 2
             BHK starts around 1,300 sq ft on public lists. Family 3 and 4 BHK is the size most people actually walk.
-            That mix is why both end users and longer-run investors shortlist it in 2026.
+            That mix is why families and buyers who can wait through construction shortlist it.
           </p>
           <p>
             The same highway also has{" "}
@@ -245,8 +245,8 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
             <Link href={AU_COSMOS} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               AU Cosmos Corner
             </Link>
-            . Those are useful compares. Prestige is the township play: more land, more plans, a brand NCR did not have
-            at this scale until now. Tour Prestige first if that is the home you want.
+            .             Those are useful compares. Prestige is the larger township: more land, more plans, and a brand that did not
+            previously have this scale in NCR. Tour Prestige first if that is the home you want.
           </p>
         </div>
       </section>
@@ -263,7 +263,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          Prestige Group on NH-24. A full township on the Siddharth Vihar corridor, built for a longer hold.
+          Prestige Group on NH-24. A full township on the Siddharth Vihar corridor, still under construction.
         </figcaption>
       </figure>
 
@@ -284,7 +284,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
           <p>
             Namo Bharat has been running on the Delhi-Ghaziabad-Meerut line since February 2026. Shaheed Sthal metro is
             the Red Line people use from this side, with a short road hop. Put that next to NH-24 and you have a
-            corridor that more of NCR will keep using. That is the location case for a longer hold.
+            corridor that more of NCR already uses. Time the commute from the project before you treat that as a reason to book.
           </p>
           <p>
             See{" "}
@@ -317,16 +317,16 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          NH-24, Namo Bharat, and a Prestige township. Time the commute once. That drive is why this highway holds value.
+          NH-24, Namo Bharat, and a Prestige township. Time the commute once from the project you are considering.
         </figcaption>
       </figure>
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why It Works For A Longer Run
+          What To Weigh Before You Book
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          Read this as a 2026 homebuyer sheet. The wait is the point of this buy.
+          Use this as a 2026 homebuyer sheet. The wait is a construction timeline. Confirm it before you book.
         </p>
         <div className="overflow-x-auto rounded-2xl border border-gray-200">
           <table className="w-full min-w-[640px] text-left text-sm text-gray-700">
@@ -334,7 +334,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
               <tr>
                 <th className="px-4 py-3">Point</th>
                 <th className="px-4 py-3">What Helps</th>
-                <th className="px-4 py-3">How The Hold Works</th>
+                <th className="px-4 py-3">What To Check</th>
               </tr>
             </thead>
             <tbody>
@@ -352,24 +352,22 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
 
       <section id="right-choice-2026" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Is The Prestige City the Right Choice for Homebuyers in 2026
+          Is The Prestige City The Right Choice In 2026
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Yes. For 2026 homebuyers who want a Prestige address and a return over a longer run, The Prestige City is
-            the right shortlist. Prestige did not have this NCR footprint before. You get scale, NH-24, and a name
-            people already trust from other cities, at an entry that still belongs to a rising township.
+            It can be, if you want a Prestige address on NH-24 and can wait through construction. Prestige did not have
+            this NCR footprint before. You get scale, a highway commute, and a builder known from other cities. None of
+            that is a promise that prices will rise.
           </p>
           <p>
-            That is how the ROI works. You book while towers are still going up. You pay GST like any under-construction
-            home. You take keys when the file says you take keys. By then the highway, the metro hop, and the township
-            amenities are the story a later buyer pays for. No one can promise a number. The setup is built for people
-            who can wait a few years.
+            You would book while towers are still going up. You pay GST like any under-construction home. You take keys
+            when the file says you take keys. Compare the actual unit, the possession date, and the total cost. Do not
+            book on the idea that a later buyer will automatically pay more.
           </p>
           <p>
-            It also works as a home. 3 and 4 BHK plans, a large site, and a builder used to delivering townships. If
-            you need keys this calendar year, we will show ready Ghaziabad inventory in the same conversation. Prestige
-            stays the 2026 buy for the longer clock.
+            It can also work as a home. 3 and 4 BHK plans, a large site, and a builder used to delivering townships. If
+            you need keys this calendar year, we will show ready Ghaziabad inventory in the same conversation.
           </p>
           <p>
             We treat RERA as our job. We read the registration for the phase and tower you are actually buying. You do
@@ -390,7 +388,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          Book early, hold through construction, live in a Prestige township on NH-24. That is the 2026 case.
+          Check construction progress, possession, and total cost before you book a Prestige township on NH-24.
         </figcaption>
       </figure>
 
@@ -400,9 +398,8 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            We work for the buyer in Ghaziabad. You tell us the commute, the budget, and whether The Prestige City is
-            a home, a longer-run hold, or both. We walk the plans, the payment, and the RERA file, then take you to the
-            site.
+            Tell us the commute, the budget, and when you need keys. We walk the plans, the payment, and the RERA file
+            for The Prestige City, then take you to the site if it still matches.
           </p>
         </div>
 
@@ -429,7 +426,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Questions People Actually Ask
+          Frequently Asked Questions
         </h2>
         <SobhaRivanaFaqAccordion items={prestigeCitySiddharthViharHomebuyers2026FaqSchemaItems} />
       </section>

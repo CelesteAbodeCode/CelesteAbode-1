@@ -47,7 +47,7 @@ const COMPARE_ROWS: { point: string; two: string; three: string }[] = [
     three: "Deeper buyer pool for families who want a new home on the expressway. Possession date and builder delivery still decide the next sale.",
   },
   {
-    point: "Buy this if",
+    point: "This suits you if",
     two: "EMI is the limit, you are two people, or the flat is mainly a rent play.",
     three: "You will live here, someone works from home, or you want the size this market actually trades.",
   },
@@ -161,22 +161,22 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
           </li>
           <li>
             <a href="#two-bhk" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              2 BHK Flats in Siddharth Vihar
+              Choosing A 2 BHK
             </a>
           </li>
           <li>
             <a href="#three-bhk" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              3 BHK Flats in Siddharth Vihar
+              Choosing A 3 BHK
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Side by Side Table
+              Side By Side Table
             </a>
           </li>
           <li>
             <a href="#flats-ghz" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Flats in Siddharth Vihar Ghaziabad
+              How These Flats Sit
             </a>
           </li>
           <li>
@@ -186,7 +186,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions People Actually Ask
+              Frequently Asked Questions
             </a>
           </li>
         </ol>
@@ -194,10 +194,10 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <header className="mb-12 scroll-mt-24" id="lead">
         <p className="text-lg leading-[1.75] text-gray-700 md:text-xl">
-          Most people who call us on Siddharth Vihar are not choosing a pin on a map. They are stuck on size. 2 BHK vs
-          3 BHK flats in Siddharth Vihar sounds simple. It is not. New towers here lean toward 3 and 4 BHK. A 2 BHK
-          can still be the right buy if the EMI has to stay small. This page is for people who live in Ghaziabad, commute
-          to Delhi or Noida, or buy to hold. Pick the rooms you will use, not the floor plan that photographs well.
+          Most people who call us on Siddharth Vihar are not choosing a pin on a map. They are stuck on size. 2 BHK
+          versus 3 BHK sounds simple. It is not. New towers here lean toward 3 and 4 BHK. A 2 BHK can still be the
+          right buy if the EMI has to stay small. This page is for people who live in Ghaziabad or commute to Delhi
+          or Noida. Pick the rooms you will use, not the floor plan that photographs well.
         </p>
         <blockquote className="mt-8 rounded-r-xl border-l-4 border-[#CBB27A] bg-amber-50/60 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
           2 BHK if the EMI has to stay tight. 3 BHK if you will live here or you want the size this market actually
@@ -207,14 +207,14 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="two-bhk" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          2 BHK Flats in Siddharth Vihar
+          Choosing A 2 BHK
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            2 BHK flats in Siddharth Vihar exist, but they are not the default new launch. A lot of current high-rise
-            here starts at 3 BHK. That does not make 2 BHK a bad idea. It means you should ask for live inventory, not
-            assume every tower has a compact stack. If the unit is real, a 2 BHK is the cleaner path for two people, a
-            first home, or a rent play where EMI has to stay in a band.
+            2 BHK units exist here, but they are not the default new launch. A lot of current high-rise starts at 3
+            BHK. That does not make 2 BHK a bad idea. It means you should ask for live inventory, not assume every
+            tower has a compact stack. If the unit is real, a 2 BHK is the cleaner path for two people, a first home,
+            or a lower EMI.
           </p>
           <p>
             What you give up is obvious. One less door. Less storage. A work desk often lands in the living room. What
@@ -259,12 +259,11 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="three-bhk" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          3 BHK Flats in Siddharth Vihar
+          Choosing A 3 BHK
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            3 BHK flats in Siddharth Vihar are the size most new buyers actually tour. Families want a third room.
-            Investors want the size this area resells.{" "}
+            A 3 BHK is the size most new buyers actually tour. Families want a third room.{" "}
             <Link href={SG_NAKSHATRA} className="font-medium text-[#CBB27A] hover:underline">
               SG Nakshatra
             </Link>{" "}
@@ -282,10 +281,8 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
           </p>
           <p>
             Portal asking for Siddharth Vihar high-rise in 2026 sits near ₹9,800 per sq ft. Listings run from the
-            mid-₹7,000s to about ₹12,000. That is still often below Indirapuram high-rise asking near ₹10,500. The 3
-            BHK wins on space if you will live here. It wins on resale if the next buyer is a family who wants a new
-            tower and the Delhi-Meerut Expressway. It loses if you stretch the EMI so far that one delay on possession
-            hurts.
+            mid-₹7,000s to about ₹12,000. That is still often below Indirapuram high-rise asking near ₹10,500.             The 3 BHK wins on space if you will live here. It loses if you stretch the EMI so far that one delay on
+            possession hurts.
           </p>
           <p>
             Office trips from this belt work for Delhi, Meerut side, and many Noida runs. Shaheed Sthal metro is a few
@@ -298,7 +295,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Side by Side at a Glance
+          Side By Side Table
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Keep this when a salesperson treats both sizes as the same Siddharth Vihar story.
@@ -346,11 +343,11 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="flats-ghz" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Flats in Siddharth Vihar Ghaziabad
+          How These Flats Sit
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Flats in Siddharth Vihar Ghaziabad sit east of the Hindon, on the 14-lane expressway and NH-24. Internals
+            These flats sit east of the Hindon, on the 14-lane expressway and NH-24. Internals
             are newer and quieter than a filled-in khand. Daily retail is growing with the towers. You are next to
             Indirapuram for a mall or a specialist clinic. That is proximity, not a gap. Buyers come from Ghaziabad,
             Delhi, and Noida offices. The size question is the same for all of them: will you use the third room. For
@@ -438,7 +435,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Questions People Actually Ask
+          Frequently Asked Questions
         </h2>
         <SobhaRivanaFaqAccordion items={twoVsThreeBhkSiddharthViharFaqSchemaItems} />
       </section>

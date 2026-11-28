@@ -24,20 +24,20 @@ const CHECKLIST_ROWS: { step: string; doThis: string; why: string }[] = [
   {
     step: "1. Budget and EMI",
     doThis: "Fix the monthly EMI you can pay, not the brochure price. Add parking, GST on a new tower, stamp duty, and registration.",
-    why: "A first home fails when the EMI is set on base rate only. Banks look at your income. The full cost looks at extras.",
+    why: "Your budget can become unrealistic if you calculate the EMI using only the base price. Banks look at your income. The full cost includes extras.",
   },
   {
     step: "2. Drive to office",
     doThis: "Drive from the project to your office on a weekday morning. Do the same for school if you have kids.",
-    why: "Siddharth Vihar sits on NH-24 and the Delhi-Meerut Expressway. Sunday maps is not a working day.",
+    why: "Siddharth Vihar sits on NH-24 and the Delhi-Meerut Expressway. A Sunday commute may not reflect weekday traffic conditions.",
   },
   {
     step: "3. Size of the flat",
-    doThis: "Decide 2 BHK or 3 BHK before you fall in love with a sample. New towers here lean 3 and 4 BHK.",
+    doThis: "Decide 2 BHK or 3 BHK before you fall in love with a sample. Most new developments here offer larger configurations, including 3 and 4 BHK apartments.",
     why: "A 2 BHK can keep EMI lower. A 3 BHK is what most new launches here actually sell.",
   },
   {
-    step: "4. Keys this year or wait",
+    step: "4. Possession Timeline",
     doThis: "If you need to live here in 2026, look at a ready society nearby. If you can wait, a new Siddharth Vihar tower can still fit.",
     why: "Most new stock here is under construction. Possession on paper can sit years out. Match the date to your life.",
   },
@@ -49,7 +49,7 @@ const CHECKLIST_ROWS: { step: string; doThis: string; why: string }[] = [
   {
     step: "6. Payment plan",
     doThis: "See how much you pay now, how much at each slab, and what happens if possession slips.",
-    why: "A cheap booking amount is not a cheap home. The plan decides cash you need after the first cheque.",
+    why: "A low booking amount does not necessarily mean a lower overall purchase cost. The plan decides cash you need after the first cheque.",
   },
 ];
 
@@ -75,7 +75,7 @@ export const propertyBuyingChecklistSiddharthViharFaqSchemaItems: {
   {
     question: "What extra costs sit on a new flat in Siddharth Vihar?",
     answer:
-      "Parking, PLC, and GST on under-construction. Stamp duty in Uttar Pradesh is usually 7 percent for a male buyer, 6 percent if the woman is the sole owner, and 6.5 percent for joint names, plus about 1 percent registration. Ready flats after completion certificate do not carry GST. Add these before you lock EMI.",
+      "Parking, PLC, and GST on under-construction flats. Ready flats sold after a completion certificate generally do not carry GST. Stamp duty and registration in Uttar Pradesh depend on how the property is owned and can change. Confirm the current rates with the registrar and your bank, then add those costs before you lock EMI.",
   },
   {
     question: "Should a first-time buyer pick ready or under-construction in Siddharth Vihar?",
@@ -164,22 +164,22 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
           </li>
           <li>
             <a href="#buy-property" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Buy Property in Siddharth Vihar
+              Buying Property in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#buy-flat" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Buy Flat in Siddharth Vihar
+              Choosing a Flat in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#checklist-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              The First-Time Buyer Checklist
+              First-Time Homebuyer Checklist
             </a>
           </li>
           <li>
             <a href="#buying-guide" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Siddharth Vihar Property Buying Guide
+              Property Buying Guide
             </a>
           </li>
           <li>
@@ -189,7 +189,7 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions People Actually Ask
+              Frequently Asked Questions
             </a>
           </li>
         </ol>
@@ -197,46 +197,49 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
 
       <section id="lead" className="scroll-mt-24 mb-12">
         <p className="text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          A first home in Siddharth Vihar is not hard because the locality is new. It is hard because people skip the
-          order. They like a sample flat, then find the EMI, the GST, or the possession date does not fit.
+          Buying your first home in Siddharth Vihar can be confusing when you start looking at projects before setting
+          your budget, commute and possession requirements. People like a sample flat, then find the EMI, the GST, or
+          the possession date does not fit.
         </p>
         <blockquote className="my-8 border-l-4 border-[#CBB27A] bg-gray-50 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
           Write three things before you visit: where you work, what EMI you can pay, and when you need keys. Then look
           at projects. Not the other way around.
         </blockquote>
         <p className="text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          This checklist is for people buying their first home on this highway, whether they work in Ghaziabad, Delhi, or
-          Noida. See{" "}
+          This checklist is for first-time homebuyers considering Siddharth Vihar, whether they work in Ghaziabad, Delhi
+          or Noida. Explore{" "}
           <Link href={PROPERTIES_GHZ} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
-            Properties in Ghaziabad
+            properties in Ghaziabad
           </Link>{" "}
-          and we will walk the list with you.
+          or use this checklist to evaluate your options before booking.
         </p>
       </section>
 
       <section id="buy-property" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Buy Property in Siddharth Vihar
+          Buying Property in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Buy property in Siddharth Vihar only after you know the commute. The locality sits on NH-24 and the
-            Delhi-Meerut Expressway. Shaheed Sthal metro is a short drive. Namo Bharat has been running on the
-            Delhi-Ghaziabad-Meerut line since February 2026. That helps people who go to Delhi, Meerut, or Noida Sector
-            62. It does not replace a weekday drive from the tower you will actually buy.
+            Siddharth Vihar is located along NH-24 and the Delhi-Meerut Expressway, making it an option for buyers
+            commuting towards Delhi, Noida and other parts of Ghaziabad. Shaheed Sthal Metro Station is accessible by
+            road, while the Namo Bharat corridor adds another connectivity option for commuters. A weekday drive from
+            the tower you will actually buy still matters more than a map estimate.
           </p>
           <p>
-            Asking prices for Siddharth Vihar high-rise sit near ₹9,300 to ₹9,800 per sq ft on property websites.{" "}
+            Property listings indicate asking prices for high-rise apartments in Siddharth Vihar in the range of
+            ₹9,300–₹9,800 per sq. ft., although prices vary by project, floor, configuration and payment plan.{" "}
             <Link href={SG_NAKSHATRA} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               SG Nakshatra
-            </Link>{" "}
-            quotes from about ₹8,899 per sq ft plus PLC and GST. That is often below Indirapuram high-rise. The cheaper
-            headline is not the full amount. Add parking and GST on a new tower before you tell the bank your budget.
+            </Link>
+            , for example, has quoted prices starting around ₹8,899 per sq. ft., excluding additional charges such as
+            PLC and GST. However, the base price alone does not reflect the final cost of buying a flat. Add parking
+            and GST on a new tower before you tell the bank your budget.
           </p>
           <p>
-            A first-time buyer who needs shops and a school in the lane this year can still look next door in
-            Indirapuram. That is a ready first home, not a failure of Siddharth Vihar. Stay here if you want a new
-            expressway address and you can wait for the tower to finish.
+            Buyers who need an established neighbourhood with schools, shops and daily conveniences already in place may
+            also consider nearby Indirapuram. Siddharth Vihar may be more suitable for those looking for a newer
+            development along the expressway who are comfortable waiting for construction and possession.
           </p>
         </div>
       </section>
@@ -245,7 +248,7 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
         <div className="relative aspect-[16/9] w-full">
           <Image
             src={VISUAL_1}
-            alt="Buy property in Siddharth Vihar: first-time buyers comparing new high-rise homes"
+            alt="Buying property in Siddharth Vihar: first-time buyers comparing new high-rise homes"
             fill
             className="object-cover"
             sizes="(max-width: 768px) 100vw, 900px"
@@ -253,22 +256,24 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          Buy property in Siddharth Vihar after you fix EMI, commute, and move-in date. The sample flat comes later.
+          Fix EMI, commute, and move-in date before you visit a sample flat in Siddharth Vihar.
         </figcaption>
       </figure>
 
       <section id="buy-flat" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Buy Flat in Siddharth Vihar
+          Choosing a Flat in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Buy flat in Siddharth Vihar as a first home usually means a 3 BHK in a new tower. Families want a third
-            room. New launches here are built around that size. A 2 BHK still works if EMI has to stay lower.{" "}
+            For many first-time buyers in Siddharth Vihar, a 3 BHK in a new high-rise is a popular choice, particularly
+            for families looking for an additional room. However, a 2 BHK or a 2 BHK with a study may be more suitable
+            if keeping the EMI manageable is a priority.{" "}
             <Link href={KARYAN_NH24} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               Karyan on NH-24
             </Link>{" "}
-            has smaller 2 BHK and 2 BHK plus study flats on the same highway.
+            offers smaller configurations, including 2 BHK and 2 BHK-plus-study options, which may suit buyers looking
+            for a more manageable budget.
           </p>
           <p>
             <Link href={AU_COSMOS} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
@@ -278,13 +283,14 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
             <Link href={PRESTIGE_CITY} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               The Prestige City
             </Link>{" "}
-            is the large Prestige township on Indirapuram Extension, same NH-24. It is built for buyers who can wait a
-            few years for returns. See it if the brand and the township size matter. Skip it if you need keys this year.
+            is a larger township development along NH-24. Buyers considering it should evaluate the project’s
+            construction and possession timeline, location, pricing and overall township offering before making a
+            decision.
           </p>
           <p>
             Walk the actual plan. Check carpet area, not only BHK on the hoarding. Check which floor, which facing, and
-            whether parking is in the price. We quote the flat you will own, not an average from a property website.
-            See{" "}
+            whether parking is in the price. Instead of relying on average listing prices, compare the actual unit you
+            intend to buy, including its carpet area, floor, facing, parking and total cost. See{" "}
             <Link href={FLATS_GHZ} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               flats in Ghaziabad
             </Link>{" "}
@@ -297,7 +303,7 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
         <div className="relative aspect-[16/9] w-full">
           <Image
             src={VISUAL_2}
-            alt="Buy flat in Siddharth Vihar: under-construction towers versus a ready home"
+            alt="Choosing a flat in Siddharth Vihar: under-construction towers versus a ready home"
             fill
             className="object-cover"
             sizes="(max-width: 768px) 100vw, 900px"
@@ -305,13 +311,13 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          Buy a flat in Siddharth Vihar only after you know if you can wait for a new tower or need keys this year.
+          Decide whether you can wait for a new tower in Siddharth Vihar or need keys this year.
         </figcaption>
       </figure>
 
       <section id="checklist-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          The First-Time Buyer Checklist
+          First-Time Homebuyer Checklist
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Do these in order. Skipping a row is how first-time buyers overpay or book the wrong stage of construction.
@@ -340,18 +346,19 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
 
       <section id="buying-guide" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Siddharth Vihar Property Buying Guide
+          Property Buying Guide for Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            This Siddharth Vihar property buying guide is short on purpose. First-time buyers do not need twenty
-            theories. They need the full cost, a weekday drive, a size that fits, and papers that match the tower.
+            Buying a home in Siddharth Vihar comes down to a few important decisions: your total budget, daily commute,
+            preferred apartment size, possession timeline and the project&apos;s legal documents.
           </p>
           <p>
-            GST on a typical new 3 or 4 BHK here is 5 percent, not the 1 percent affordable rate. Ready flats sold after
-            a completion certificate do not carry GST. Stamp duty in Uttar Pradesh is usually 7 percent for a male
-            buyer, 6 percent if a woman is the sole owner, and 6.5 percent for joint names, plus about 1 percent
-            registration. Ask the bank for a sanction letter before you book. Then we match projects to that EMI.
+            GST, stamp duty and registration change the total cost of a new flat. GST on under-construction homes is
+            often quoted at 5 percent for typical 3 and 4 BHK units, which is not the 1 percent affordable rate. Ready
+            flats sold after a completion certificate generally do not carry GST. Stamp duty and registration in Uttar
+            Pradesh depend on how the property is owned and can change. Confirm the current rates with the registrar
+            and your bank before you book. Then match projects to the EMI the bank will actually sanction.
           </p>
           <p>
             We treat RERA as our job. We read the file for the tower you are actually buying: registration, promoter,
@@ -374,7 +381,7 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          A Siddharth Vihar property buying guide starts with the weekday drive to office, then the papers and the EMI.
+          Start with the weekday drive to office, then the papers and the EMI.
         </figcaption>
       </figure>
 
@@ -384,9 +391,10 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            We work for the buyer in Ghaziabad. You tell us where you work, your budget, and whether you need keys this
-            year. We compare SG Nakshatra, AU Cosmos Corner, The Prestige City, and Karyan against that list. Then we
-            take you only to the projects that match.
+            We help first-time homebuyers compare residential projects in Ghaziabad based on their budget, workplace,
+            preferred apartment size and possession timeline. If you are considering Siddharth Vihar, we can help you
+            evaluate projects such as SG Nakshatra, AU Cosmos Corner, The Prestige City and Karyan, compare available
+            units and understand the costs and documents involved before you make a decision.
           </p>
         </div>
 
@@ -413,7 +421,7 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Questions People Actually Ask
+          Frequently Asked Questions
         </h2>
         <SobhaRivanaFaqAccordion items={propertyBuyingChecklistSiddharthViharFaqSchemaItems} />
       </section>

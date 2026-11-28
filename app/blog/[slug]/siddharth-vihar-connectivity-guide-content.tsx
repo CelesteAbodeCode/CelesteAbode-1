@@ -170,42 +170,42 @@ export function SiddharthViharConnectivityGuideContent() {
           </li>
           <li>
             <a href="#roads" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Siddharth Vihar connectivity
+              Road Connectivity
             </a>
           </li>
           <li>
             <a href="#delhi" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Siddharth Vihar to Delhi
+              Drive To Delhi
             </a>
           </li>
           <li>
             <a href="#noida" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Siddharth Vihar to Noida
+              Drive To Noida
             </a>
           </li>
           <li>
             <a href="#metro" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Siddharth Vihar metro connectivity
+              Metro Connectivity
             </a>
           </li>
           <li>
             <a href="#indirapuram" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Indirapuram and nearby belts
+              Indirapuram And Nearby Belts
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Route table
+              Route Table
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How we help
+              How We Help
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions people actually ask
+              Frequently Asked Questions
             </a>
           </li>
         </ol>
@@ -214,19 +214,19 @@ export function SiddharthViharConnectivityGuideContent() {
       <header className="mb-12 scroll-mt-24" id="lead">
         <p className="text-lg leading-[1.75] text-gray-700 md:text-xl">
           People buy in Siddharth Vihar because the location works, not because a brochure said “well connected.”
-          Siddharth Vihar connectivity is the 14-lane Delhi-Meerut Expressway on NH-24, a short hop to Indirapuram,
-          and metro a few kilometres away. That mix serves families who live in Ghaziabad, people who go to Delhi,
-          people who go to Noida, and people who buy to hold. This guide is the route map we walk on site visits.
+          The mix is the 14-lane Delhi-Meerut Expressway on NH-24, a short hop to Indirapuram, and metro a few
+          kilometres away. That serves families who live in Ghaziabad, people who go to Delhi, and people who go to
+          Noida. This guide is the route map we walk on site visits.
         </p>
         <blockquote className="mt-8 rounded-r-xl border-l-4 border-[#CBB27A] bg-amber-50/60 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
-          Time the drive from the project at 9 a.m. Maps on Sunday is not your commute. The expressway is the
-          strength. The last kilometre still decides the day.
+          Time the drive from the project at 9 a.m. A Sunday commute may not reflect weekday traffic. The expressway
+          is the strength. The last kilometre still decides the day.
         </blockquote>
       </header>
 
       <section id="roads" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Siddharth Vihar connectivity
+          Road Connectivity
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -271,11 +271,11 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="delhi" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Siddharth Vihar to Delhi
+          Drive To Delhi
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Siddharth Vihar to Delhi is mostly an expressway trip. East Delhi and the Akshardham side are often about
+            The trip to Delhi is mostly an expressway run. East Delhi and the Akshardham side are often about
             14 km. Off-peak, many people do that in 15 to 25 minutes once they are on the 14-lane stretch. Central
             Delhi around ITO is about 22 km. Off-peak that is often 35 to 45 minutes. Peak hour lives at the ramps and
             the Ring Road, not on the expressway itself.
@@ -289,19 +289,19 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="noida" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Siddharth Vihar to Noida
+          Drive To Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Siddharth Vihar to Noida is a short highway run, not a far township commute. Sector 62-63 is about 8 km.
+            The trip to Noida is a short highway run, not a far township commute. Sector 62-63 is about 8 km.
             Off-peak, 15 to 20 minutes is common. Peak can stretch, especially at the Indirapuram-NH-24 junction. Blue
             Line at Noida Electronic City is about 5 to 8 km from most towers, so some people drive to metro instead of
             driving the whole office trip.
           </p>
           <p>
-            This is one reason, not the only reason, people buy here. Families who stay in Ghaziabad, people who go to
-            Delhi, and people who invest all use the same road. If Noida is your office, we still want one Tuesday
-            drive from the tower you like.
+            This is one reason, not the only reason, people buy here. Families who stay in Ghaziabad, and people who
+            go to Delhi or Noida, all use the same road. If Noida is your office, we still want one Tuesday drive from
+            the tower you like.
           </p>
         </div>
       </section>
@@ -324,11 +324,11 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="metro" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Siddharth Vihar metro connectivity
+          Metro Connectivity
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Siddharth Vihar metro connectivity is dual, not zero. Shaheed Sthal (New Bus Adda) on the Red Line is the
+            Metro access is dual, not zero. Shaheed Sthal (New Bus Adda) on the Red Line is the
             station most residents name, about 3.5 to 6 km depending on the society. That is a 10 to 15 minute car or
             auto on a normal day. Noida Electronic City on the Blue Line is the other useful station if your day is
             Noida offices. There is no metro in the lobby. That is true for a lot of good NCR addresses. The honest
@@ -350,7 +350,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="indirapuram" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Indirapuram, Vasundhara, and the rest of east Ghaziabad
+          Indirapuram And Nearby Belts
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -399,7 +399,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Typical NCR routes at a glance
+          Route Table
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Distances are locality ranges. Your tower can sit closer or farther. Off-peak times assume a clear
@@ -448,11 +448,11 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How we help
+          How We Help
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Tell us where you work, where the kids go, or whether you are buying to wait a few years. We time the commute
+            Tell us where you work, where the kids go, and when you need keys. We time the commute
             from the actual project, check project papers, and only take you to sites that still fit. Then{" "}
             <Link href={CONSULT} className="font-medium text-[#CBB27A] hover:underline">
               book a free consultation
@@ -484,7 +484,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Questions people actually ask
+          Frequently Asked Questions
         </h2>
         <SobhaRivanaFaqAccordion items={siddharthViharConnectivityFaqSchemaItems} />
       </section>

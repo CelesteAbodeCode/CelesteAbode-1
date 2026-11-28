@@ -28,7 +28,7 @@ const COMPARE_ROWS: { area: string; why: string; buyIf: string }[] = [
   {
     area: "Siddharth Vihar",
     why: "On NH-24 and the Delhi-Meerut Expressway. New 3 and 4 BHK. Asking prices on property websites sit near ₹9,300 to ₹9,800 per sq ft. Shaheed Sthal metro is a short drive. Namo Bharat has been running since February 2026.",
-    buyIf: "You want a new home on the expressway and can wait a few years for the area to grow. Start with SG Nakshatra and AU Cosmos Corner.",
+    buyIf: "You want a new home on the expressway and can wait for construction. Start with SG Nakshatra and AU Cosmos Corner.",
   },
   {
     area: "Indirapuram Extension / NH-24",
@@ -168,12 +168,12 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
           </li>
           <li>
             <a href="#property-near" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Property Near Siddharth Vihar
+              Nearby Areas Around Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#flats-near" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Flats Near Siddharth Vihar Ghaziabad
+              Choosing A Flat Nearby
             </a>
           </li>
           <li>
@@ -193,7 +193,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions People Actually Ask
+              Frequently Asked Questions
             </a>
           </li>
         </ol>
@@ -201,9 +201,8 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
 
       <section id="lead" className="scroll-mt-24 mb-12">
         <p className="text-[15px] leading-[1.75] text-gray-700 md:text-base">
-          Buyers who like Siddharth Vihar still ask a second question: where else nearby should I look? Property near
-          Siddharth Vihar is not one locality. It also includes NH-24, Indirapuram, Vasundhara, Vaishali, and Wave
-          City.
+          Buyers who like Siddharth Vihar still ask a second question: where else nearby should I look? The surrounding
+          belt is not one locality. It also includes NH-24, Indirapuram, Vasundhara, Vaishali, and Wave City.
         </p>
         <blockquote className="my-8 border-l-4 border-[#CBB27A] bg-gray-50 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
           The best area near Siddharth Vihar is the one with a workable drive to your office in the morning.
@@ -211,24 +210,24 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
         </blockquote>
         <p className="text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Start in Siddharth Vihar. Look at other areas only if you need a ready home, a lower EMI, or a different
-          move-in date. See{" "}
+          move-in date. Explore{" "}
           <Link href={PROPERTIES_GHZ} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
-            Properties in Ghaziabad
+            properties in Ghaziabad
           </Link>{" "}
-          and we will visit these areas with you.
+          or use this comparison before you book.
         </p>
       </section>
 
       <section id="property-near" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Property Near Siddharth Vihar
+          Nearby Areas Around Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Property near Siddharth Vihar starts on the same highway. The Delhi-Meerut Expressway and NH-24 make this
-            area useful for people who work in Delhi, Noida Sector 62, or Meerut. Shaheed Sthal metro is a short
-            drive from Siddharth Vihar. Namo Bharat has been running on the Delhi-Ghaziabad-Meerut line since February
-            2026. The areas below sit around this highway and this metro.
+            The comparison starts on the same highway. The Delhi-Meerut Expressway and NH-24 make this belt useful for
+            people who work in Delhi, Noida Sector 62, or Meerut. Shaheed Sthal metro is a short drive from Siddharth
+            Vihar. Namo Bharat has been running on the Delhi-Ghaziabad-Meerut line since February 2026. The areas
+            below sit around this highway and this metro.
           </p>
           <p>
             First stop is Siddharth Vihar itself.{" "}
@@ -247,7 +246,8 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
             <Link href={PRESTIGE_CITY} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               The Prestige City
             </Link>{" "}
-            is the large Prestige township. It is built for buyers who can wait a few years for returns.{" "}
+            is the large Prestige township. Buyers considering it should evaluate construction, possession, pricing and
+            the township offering before making a decision.{" "}
             <Link href={KARYAN_NH24} className="font-medium text-[#8a7340] underline-offset-2 hover:underline">
               Karyan on NH-24
             </Link>{" "}
@@ -269,19 +269,19 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          Property near Siddharth Vihar starts on NH-24. Check the morning drive to office, then decide how far from Siddharth Vihar you need to look.
+          Nearby options start on NH-24. Check the morning drive to office, then decide how far from Siddharth Vihar you need to look.
         </figcaption>
       </figure>
 
       <section id="flats-near" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Flats Near Siddharth Vihar Ghaziabad
+          Choosing A Flat Nearby
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Flats near Siddharth Vihar Ghaziabad come in two kinds. New towers on the highway, and ready floors in
-            societies that are already lived in, a few kilometres away. Both are real options. Do not treat a new
-            tower and a ready society as the same kind of home.
+            Nearby flats come in two kinds. New towers on the highway, and ready floors in societies that are already
+            lived in, a few kilometres away. Both are real options. Do not treat a new tower and a ready society as
+            the same kind of home.
           </p>
           <p>
             Indirapuram is the ready area next door, about 2 to 4 km, often ten minutes by car. DPS, Shipra Mall, and
@@ -333,7 +333,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          Flats near Siddharth Vihar Ghaziabad sit on this highway. New towers and ready societies are both options.
+          New towers and ready societies sit on this highway. Treat them as different kinds of homes.
         </figcaption>
       </figure>
 
@@ -351,7 +351,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
               <tr>
                 <th className="px-4 py-3">Area</th>
                 <th className="px-4 py-3">Why It Sits Near Siddharth Vihar</th>
-                <th className="px-4 py-3">Buy Here If</th>
+                <th className="px-4 py-3">This Suits You If</th>
               </tr>
             </thead>
             <tbody>
@@ -373,7 +373,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Best areas near Siddharth Vihar in 2026 are Siddharth Vihar, Indirapuram Extension, Indirapuram,
+            The areas we compare around Siddharth Vihar are Siddharth Vihar itself, Indirapuram Extension, Indirapuram,
             Vasundhara, Vaishali, and Wave City. This list is not a ranking from best to worst. First check the drive
             to office and when you get keys. Then look at the builder.
           </p>
@@ -387,7 +387,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
             Crossings Republik sits further on this highway and often costs less, near ₹6,800 per sq ft on several 2026
             surveys. Raj Nagar Extension has many more flats near Guldhar Namo Bharat, often near ₹6,900 per sq ft.
             Both can work if your office is that way. They are not the first places we show when you search for flats
-            near Siddharth Vihar Ghaziabad.
+            nearby.
           </p>
           <p>
             We treat RERA as our job in every area. You do not have to hunt listings yourself. See{" "}
@@ -411,7 +411,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
           />
         </div>
         <figcaption className="border-t border-gray-100 bg-white/90 px-4 py-3 text-center text-xs font-medium text-gray-600 md:text-sm">
-          Best areas near Siddharth Vihar share this road. Pick the area that matches when you need to move in and what you can pay.
+          These areas share this road. Pick the one that matches when you need to move in and what you can pay.
         </figcaption>
       </figure>
 
@@ -421,9 +421,9 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            We work for the buyer in Ghaziabad. You tell us where you work, your budget, and whether you need keys
-            this year. We compare SG Nakshatra and The Prestige City with homes in Indirapuram, Vasundhara, or Wave
-            City. Then we take you only to the projects that match.
+            Tell us where you work, your budget, and whether you need keys this year. We compare SG Nakshatra and The
+            Prestige City with homes in Indirapuram, Vasundhara, or Wave City, then take you only to the projects that
+            still match.
           </p>
         </div>
 
@@ -450,7 +450,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Questions People Actually Ask
+          Frequently Asked Questions
         </h2>
         <SobhaRivanaFaqAccordion items={bestAreasBuyFlatNearSiddharthViharFaqSchemaItems} />
       </section>

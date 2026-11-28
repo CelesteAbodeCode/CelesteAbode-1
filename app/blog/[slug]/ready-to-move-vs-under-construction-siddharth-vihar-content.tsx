@@ -23,7 +23,7 @@ const COMPARE_ROWS: { point: string; ready: string; under: string }[] = [
   {
     point: "Keys",
     ready: "You walk a finished flat. You can move in or rent after papers and fit-out. No crane calendar.",
-    under: "You wait on possession. Payment follows the builder schedule. GST usually sits on the remaining construction.",
+    under: "You wait on possession. Payment follows the builder schedule. GST on remaining construction applies as per prevailing rules.",
   },
   {
     point: "What you see",
@@ -41,12 +41,12 @@ const COMPARE_ROWS: { point: string; ready: string; under: string }[] = [
     under: "Delay, cash-flow, and builder delivery. A highway pin does not finish a tower.",
   },
   {
-    point: "Rent and hold",
-    ready: "Rent can start once the unit is live. Yield is real only if a tenant will pay that EMI band.",
-    under: "You wait through construction. The investment case is a newer tower on the expressway if possession lands.",
+    point: "Rent",
+    ready: "Rent can start once the unit is live, if a tenant will actually pay that EMI band.",
+    under: "You wait through construction. Rent cannot start until possession and fit-out.",
   },
   {
-    point: "Buy this if",
+    point: "This suits you if",
     ready: "You need to live here this year, or you want to see the actual home before you pay.",
     under: "You can wait, you want a new 3 or 4 BHK, and the all-in still fits after GST.",
   },
@@ -163,22 +163,22 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
           </li>
           <li>
             <a href="#ready" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Ready to Move Flats in Siddharth Vihar
+              Ready To Move
             </a>
           </li>
           <li>
             <a href="#under-construction" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Under Construction Flats in Siddharth Vihar
+              Under Construction
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Side by Side Table
+              Side By Side Table
             </a>
           </li>
           <li>
             <a href="#property-pin" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Property in Siddharth Vihar Ghaziabad
+              How The Pin Works
             </a>
           </li>
           <li>
@@ -188,7 +188,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions People Actually Ask
+              Frequently Asked Questions
             </a>
           </li>
         </ol>
@@ -196,11 +196,11 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <header className="mb-12 scroll-mt-24" id="lead">
         <p className="text-lg leading-[1.75] text-gray-700 md:text-xl">
-          Ready-to-move vs under-construction property in Siddharth Vihar is the call after the pin is already
-          chosen. People who live in Ghaziabad, commute to Delhi or Noida, and people who buy to hold all land on the
-          same question: do I wait for a new tower, or do I take keys now. This belt has more new high-rise than old
-          khands. That is the point of the pin. It is also why a ready flat here is not the same hunt as a ready flat
-          in a filled-in neighbourhood. Pick by move-in date and cash, not by which brochure looks newer.
+          Ready-to-move versus under-construction is the call after the pin is already chosen. People who live in
+          Ghaziabad, or commute to Delhi or Noida, land on the same question: do I wait for a new tower, or do I take
+          keys now. This belt has more new high-rise than old khands. That is the point of the pin. It is also why a
+          ready flat here is not the same hunt as a ready flat in a filled-in neighbourhood. Pick by move-in date and
+          cash, not by which brochure looks newer.
         </p>
         <blockquote className="mt-8 rounded-r-xl border-l-4 border-[#CBB27A] bg-amber-50/60 px-5 py-4 text-[15px] leading-relaxed text-gray-800 md:text-base">
           Ready if you need to live here this year and you want to walk the actual home. Under construction if you can
@@ -210,19 +210,19 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="ready" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Ready to Move Flats in Siddharth Vihar
+          Ready To Move
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Ready to move flats in Siddharth Vihar exist, but they are not the bulk of what is launching. You come
-            here for a newer expressway address. Delivered stock is thinner than in older east Ghaziabad societies.
+            Ready flats exist here, but they are not the bulk of what is launching. You come here for a newer
+            expressway address. Delivered stock is thinner than in older east Ghaziabad societies.
             If a live unit is on the list, you get the one thing a sample flat cannot give you: the real lift, the
             real parking, and the view from that floor.
           </p>
           <p>
             That visit is the job. Check water, power backup, society dues, and what is still unfinished in the
-            common areas. A ready home that looks cheap on a portal can carry pending work. Rent can start once papers
-            and fit-out are done. Yield only works if a tenant will pay that EMI band in this pocket.
+            common areas.             A ready home that looks cheap on a portal can carry pending work. Rent can start once papers
+            and fit-out are done, if a tenant will actually pay that EMI band in this pocket.
           </p>
           <p>
             If you need keys this year and Siddharth Vihar has no live stack in your budget, we still keep you on this
@@ -257,11 +257,11 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="under-construction" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Under Construction Flats in Siddharth Vihar
+          Under Construction
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Under construction flats in Siddharth Vihar are what this locality mainly sells. New 3 and 4 BHK towers,
+            Under-construction flats are what this locality mainly sells. New 3 and 4 BHK towers,
             quieter inside the project, and an expressway address.{" "}
             <Link href={SG_NAKSHATRA} className="font-medium text-[#CBB27A] hover:underline">
               SG Nakshatra
@@ -294,7 +294,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Side by Side at a Glance
+          Side By Side Table
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Keep this when someone sells both as the same Siddharth Vihar deal.
@@ -342,12 +342,12 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="property-pin" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Property in Siddharth Vihar Ghaziabad
+          How The Pin Works
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Property in Siddharth Vihar Ghaziabad sits east of the Hindon, on the 14-lane Delhi-Meerut Expressway and
-            NH-24. That is why people buy here to live and to wait a few years. The insides are newer and quieter than a filled-in
+            Siddharth Vihar sits east of the Hindon, on the 14-lane Delhi-Meerut Expressway and
+            NH-24. That is why people buy here to live, and why others accept a longer wait for a new tower. The insides are newer and quieter than a filled-in
             khand. Daily retail is growing with the towers. You are next to Indirapuram for a mall or a specialist
             clinic. Stage of construction does not change that map. It changes when you get keys. For a Siddharth
             Vihar under-construction 3 BHK we start with{" "}
@@ -426,7 +426,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Questions People Actually Ask
+          Frequently Asked Questions
         </h2>
         <SobhaRivanaFaqAccordion items={readyVsUnderConstructionSiddharthViharFaqSchemaItems} />
       </section>

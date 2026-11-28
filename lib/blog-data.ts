@@ -747,7 +747,7 @@ export const blogPosts: BlogPost[] = [
     title: "Property Buying Checklist for First-Time Homebuyers in Siddharth Vihar",
     slug: "property-buying-checklist-first-time-homebuyers-siddharth-vihar",
     excerpt:
-      "First-time checklist to buy property in Siddharth Vihar and buy a flat in Siddharth Vihar: EMI, commute, size, GST, and RERA.",
+      "A first-time homebuyer checklist for Siddharth Vihar: budget, commute, apartment size, possession timeline, and documents.",
     category: "Buyer Guide",
     readTime: "8 min read",
     date: "November 3, 2026",
@@ -758,7 +758,7 @@ export const blogPosts: BlogPost[] = [
     heroFullscreen: true,
     metaTitle: "Property Buying Checklist for First-Time Homebuyers in Siddharth Vihar",
     metaDescription:
-      "Property buying checklist for first-time homebuyers in Siddharth Vihar: buy property in Siddharth Vihar, buy a flat in Siddharth Vihar, and a 2026 buying guide.",
+      "Property buying checklist for first-time homebuyers in Siddharth Vihar: budget, commute, choosing a flat, possession timeline, and documents before you book.",
     ogImage:
       "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Blog%3A%20Best%20areas%20near%20Siddharth%20Vihar/Best%20areas%20near%20Siddharth%20Vihar_1.webp",
     ogImageAlt:

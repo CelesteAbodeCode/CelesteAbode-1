@@ -1119,13 +1119,13 @@ export default async function BlogPostPage({
     : isGodrejGbcInvest
       ? "Pre-launch in DMIC Greater Noida. EOI from Rs 1.35 Cr. A Godrej ticket you can wait for, not keys this year."
     : isPrestigeCitySiddharth
-      ? "A Prestige township on the Siddharth Vihar NH-24 corridor. Built for homebuyers who want return over a longer run."
+      ? "A Prestige township on the Siddharth Vihar NH-24 corridor. Check the possession timeline, pricing and township offering before you book."
     : isSiddharthDifferentGhaziabad
       ? "Siddharth Vihar Ghaziabad is the new expressway address. Here is how Siddharth Vihar real estate differs from Indirapuram, Vaishali, and Vasundhara."
     : isBestAreasNearSiddharth
       ? "Property near Siddharth Vihar across Indirapuram, Vasundhara, Vaishali, and Wave City. Pick the area that matches your move-in date and your budget."
     : isSiddharthFirstTimeChecklist
-      ? "A first-home checklist to buy property in Siddharth Vihar: EMI, weekday commute, size, GST, and RERA before you book."
+      ? "A first-time homebuyer checklist for Siddharth Vihar: budget, weekday commute, apartment size, possession timeline, and documents before you book."
     : isSector150BuyersGuide
       ? "If you are looking at Sector 150, here is a simple comparison of the projects here, the rest of the Noida Expressway, and what fits your office and budget."
     : isSector150PriceTrends
