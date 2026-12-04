@@ -49,6 +49,12 @@ import {
   PRESTIGE_SECTOR_150_PROJECT_NAME,
   PRESTIGE_SECTOR_150_SLUG,
 } from "@/lib/prestige-sector-150-assets";
+import {
+  RAMYUG_SIDDHARTH_VIHAR_HERO_ALT,
+  RAMYUG_SIDDHARTH_VIHAR_HERO_IMAGE,
+  RAMYUG_SIDDHARTH_VIHAR_PROJECT_NAME,
+  RAMYUG_SIDDHARTH_VIHAR_SLUG,
+} from "@/lib/ramyug-siddharth-vihar-assets";
 
 const FUSION_VASUNDHARA_FEATURED: Property & { locationSlug: string } = {
   id: "featured-fusion-vasundhara",
@@ -416,6 +422,51 @@ const GODREJ_DMIC_FEATURED: Property & { locationSlug: string } = {
   locationSlug: "greater-noida",
 };
 
+const RAMYUG_SIDDHARTH_VIHAR_FEATURED: Property & { locationSlug: string } = {
+  id: "featured-ramyug-siddharth-vihar-ghaziabad",
+  slug: RAMYUG_SIDDHARTH_VIHAR_SLUG,
+  projectName: RAMYUG_SIDDHARTH_VIHAR_PROJECT_NAME,
+  developer: "Ramyug Builders",
+  location: "Siddharth Vihar, Ghaziabad",
+  locationCategory: null,
+  locationId: null,
+  localityId: null,
+  propertyType: "Apartment/Flats",
+  reraId: "Pre-launch, details awaited",
+  projectStatus: "New Launch",
+  possessionDate: "",
+  configuration: ["2 BHK", "3 BHK"],
+  sizes: "To be confirmed after RERA",
+  description:
+    "Ramyug Builders pre-launch in Siddharth Vihar, Ghaziabad. 2 and 3 BHK across three G+28 towers on about 3.58 acres. RERA awaited.",
+  heroImage: RAMYUG_SIDDHARTH_VIHAR_HERO_IMAGE,
+  heroImageAlt: RAMYUG_SIDDHARTH_VIHAR_HERO_ALT,
+  brochureUrl: "",
+  images: [RAMYUG_SIDDHARTH_VIHAR_HERO_IMAGE],
+  amenities: [
+    "Triple basement parking",
+    "High-rise towers",
+    "Planned club facilities",
+    "Landscaped open areas",
+  ],
+  priceMin: null,
+  priceMax: null,
+  priceUnit: "From Rs 7,999/sq ft*",
+  seo: {
+    title: "Ramyug Siddharth Vihar - Pre-Launch 2 & 3 BHK",
+    description:
+      "Ramyug Builders pre-launch in Siddharth Vihar, Ghaziabad. 2 and 3 BHK from Rs 7,999/sq ft. EOI from Rs 7 Lakh. RERA awaited.",
+    keywords:
+      "ramyug siddharth vihar, ramyug builders ghaziabad, 2 bhk siddharth vihar, 3 bhk siddharth vihar pre launch",
+    canonical: `/properties-in-ghaziabad/${RAMYUG_SIDDHARTH_VIHAR_SLUG}`,
+  },
+  featured: true,
+  isPublished: true,
+  createdAt: new Date(0).toISOString(),
+  updatedAt: new Date(0).toISOString(),
+  locationSlug: "ghaziabad",
+};
+
 const PRESTIGE_SECTOR_150_FEATURED: Property & { locationSlug: string } = {
   id: "featured-prestige-sector-150-noida",
   slug: PRESTIGE_SECTOR_150_SLUG,
@@ -553,6 +604,7 @@ const MODEL_TOWN_EXTENSION_FEATURED: Property & { locationSlug: string } = {
 
 /** Static property pages with dedicated routes (not only in properties_v2). Latest first. */
 export const FEATURED_STATIC_PROPERTY_PAGES: (Property & { locationSlug: string })[] = [
+  RAMYUG_SIDDHARTH_VIHAR_FEATURED,
   PRESTIGE_SECTOR_150_FEATURED,
   AVS_NH24_FEATURED,
   MODEL_TOWN_EXTENSION_FEATURED,
@@ -588,6 +640,7 @@ export function getPublishedFeaturedStaticPropertyPageCount(): number {
 
 /** Slugs on the dedicated pre-launch catalog (latest first, oldest last). */
 export const PRE_LAUNCH_PROPERTY_SLUGS = [
+  RAMYUG_SIDDHARTH_VIHAR_SLUG,
   PRESTIGE_SECTOR_150_SLUG,
   AVS_NH24_SLUG,
   GODREJ_DMIC_SLUG,

@@ -1,5 +1,6 @@
 /** Continuous announcement lines for the sitewide ticker (edit copy here). */
 export const HOT_PROPERTY_ANNOUNCEMENTS = [
+  "Ramyug Siddharth Vihar · Pre-launch 2 & 3 BHK · BSP ₹7,999/sq ft* · EOI from ₹7 Lakh* · RERA awaited",
   "Prestige Sector 150 Noida · Pre-launch 2, 3 & 4 BHK · Expected ₹18,500/sq ft* · RERA awaited",
   "AVS Group Pre Launch · 3 & 4 BHK on NH-24, Ghaziabad · BSP ₹5,999/sq ft* · EOI from ₹5 Lakh*",
   "Forest Walk Villas · Nature-Inspired Township in Ghaziabad · Exclusive Early Access Available · Premium Villa Living Experience",
@@ -25,6 +26,11 @@ export type HotPropertyProjectLink = {
 
 /** Dropdown destinations from the banner CTA */
 export const HOT_PROPERTY_PROJECT_LINKS: HotPropertyProjectLink[] = [
+  {
+    label: "Ramyug Siddharth Vihar",
+    href: "/properties-in-ghaziabad/ramyug-siddharth-vihar-ghaziabad",
+    location: "Ghaziabad",
+  },
   {
     label: "Prestige Sector 150 Noida",
     href: "/properties-in-noida/prestige-sector-150-noida",
