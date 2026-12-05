@@ -31,7 +31,6 @@ const STATIC_FORM_SOURCES = new Set([
   "property-page-demo-layout-sidebar",
   "property-page-fusion-vasundhara",
   "demo-property-sobha-rivana",
-  "property-gallery-unlock",
 ]);
 
 export function isAllowedContactFormSource(value: string): boolean {
