@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getSupportUser } from "@/lib/auth";
+import { getCurrentUser, getSupportUser } from "@/lib/auth";
 import { getSupabaseServerClient, getSupabaseAdminClient } from "@/lib/supabase-server";
 import { Property } from "@/types/property";
 import { supabaseV3ToProperty, propertyToSupabaseV3 } from "@/lib/supabase-property-mapper";
@@ -16,10 +16,11 @@ import { sanitizeProjectNameSearch } from "@/lib/property-listing-search";
 const QUERY_TIMEOUT = 30000;
 
 // GET - List all properties with pagination
+// Readable by any authenticated admin (support + inventory) for messaging;
+// create/update/delete stay support-only.
 export async function GET(request: NextRequest) {
   try {
-    // Authentication check
-    const user = await getSupportUser();
+    const user = await getCurrentUser();
     if (!user) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     }
