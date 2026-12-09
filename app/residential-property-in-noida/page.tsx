@@ -9,6 +9,7 @@ import { fetchLocalitiesByLocationId } from "@/lib/fetch-localities";
 import { NoidaPropertiesGrid } from "@/components/noida-properties-grid";
 import { LocationPropertyFilters } from "@/components/location-property-filters";
 import { getFeaturedStaticPropertiesForLocation } from "@/lib/featured-static-properties";
+import { paginatePropertiesByCreatedAt } from "@/lib/fetch-location-listing-data";
 import { propertyMatchesListingTypeFilter } from "@/lib/fetch-location-listing-data";
 import { Building2, Phone } from "lucide-react";
 import { BreadcrumbSchema, WebPageSchema, FAQPageSchema } from "@/lib/structured-data";
@@ -76,7 +77,7 @@ export default async function ResidentialPropertyInNoidaPage() {
   let totalPropertiesCount: number | null = null;
 
   if (noidaLocation?.id) {
-    const [{ data: localitiesData }, { data: propertiesData }, { count }] = await Promise.all([
+    const [{ data: localitiesData }, { data: propertiesData }] = await Promise.all([
       fetchLocalitiesByLocationId(noidaLocation.id).then((list) => ({ data: list })),
       supabase
         .from("properties_v3")
@@ -84,18 +85,9 @@ export default async function ResidentialPropertyInNoidaPage() {
         .eq("location_id", noidaLocation.id)
         .in("property_type", ["Apartment/Flats", "Villas"])
         .eq("is_published", true)
-        .order("featured", { ascending: false, nullsFirst: false })
-        .order("created_at", { ascending: false })
-        .limit(6),
-      supabase
-        .from("properties_v3")
-        .select("id", { count: "exact", head: true })
-        .eq("location_id", noidaLocation.id)
-        .in("property_type", ["Apartment/Flats", "Villas"])
-        .eq("is_published", true),
+        .order("created_at", { ascending: false }),
     ]);
 
-    totalPropertiesCount = count;
     localities = Array.isArray(localitiesData) ? localitiesData : [];
     properties = (propertiesData || []).map((prop: any) => {
       const p = supabaseV3ToProperty(prop);
@@ -104,8 +96,9 @@ export default async function ResidentialPropertyInNoidaPage() {
     const featuredStatic = getFeaturedStaticPropertiesForLocation("noida").filter((p) =>
       propertyMatchesListingTypeFilter(p, "residential")
     );
-    properties = [...featuredStatic, ...properties].slice(0, 6);
-    totalPropertiesCount = (count ?? properties.length) + featuredStatic.length;
+    const merged = paginatePropertiesByCreatedAt(properties, featuredStatic, 0, 6);
+    properties = merged.properties;
+    totalPropertiesCount = merged.totalCount;
   }
 
   const breadcrumbItems = [

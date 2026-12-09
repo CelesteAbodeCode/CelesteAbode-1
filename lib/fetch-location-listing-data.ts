@@ -22,6 +22,57 @@ export function propertyMatchesListingTypeFilter(
   return true;
 }
 
+export function isListedFeatured(property: { featured?: boolean | null }): boolean {
+  return property.featured === true;
+}
+
+/**
+ * Database content wins when the same slug exists in both lists.
+ * Only the admin featured flag counts. Hardcoded pages are ordered by createdAt
+ * with every other non-featured project. Featured projects (newest first) lead,
+ * then the rest by createdAt. Each page is at most `limit` cards.
+ */
+export function paginatePropertiesByCreatedAt<
+  T extends { slug: string; createdAt?: string | null; featured?: boolean | null },
+>(
+  databaseProperties: T[],
+  staticProperties: T[],
+  offset = 0,
+  limit?: number
+) {
+  const bySlug = new Map<string, T>();
+  for (const property of staticProperties) {
+    bySlug.set(property.slug, { ...property, featured: false });
+  }
+  for (const property of databaseProperties) {
+    bySlug.set(property.slug, property);
+  }
+
+  const merged = [...bySlug.values()].sort((a, b) => {
+    const featuredDelta = Number(isListedFeatured(b)) - Number(isListedFeatured(a));
+    if (featuredDelta !== 0) return featuredDelta;
+    const aTime = Date.parse(a.createdAt || "") || 0;
+    const bTime = Date.parse(b.createdAt || "") || 0;
+    if (bTime !== aTime) return bTime - aTime;
+    return a.slug.localeCompare(b.slug);
+  });
+
+  const featuredCount = merged.reduce(
+    (count, property) => count + (isListedFeatured(property) ? 1 : 0),
+    0
+  );
+  const start = Math.max(0, offset);
+  const end = limit == null ? merged.length : start + limit;
+
+  return {
+    properties: merged.slice(start, end),
+    totalCount: merged.length,
+    hasMore: end < merged.length,
+    featuredCount,
+    firstPageSize: limit ?? merged.length,
+  };
+}
+
 export async function fetchLocationListingData(
   locationSlug: string,
   options: { propertyTypeFilter?: LocationListingPropertyTypeFilter; limit?: number } = {}
@@ -52,31 +103,17 @@ export async function fetchLocationListingData(
     .select(LISTING_SELECT)
     .eq("location_id", locationData.id)
     .eq("is_published", true)
-    .order("featured", { ascending: false, nullsFirst: false })
-    .order("created_at", { ascending: false })
-    .limit(limit);
-
-  let countQuery = supabase
-    .from("properties_v3")
-    .select("id", { count: "exact", head: true })
-    .eq("location_id", locationData.id)
-    .eq("is_published", true);
+    .order("created_at", { ascending: false });
 
   if (propertyTypeFilter === "apartments") {
     propertiesQuery = propertiesQuery.eq("property_type", "Apartment/Flats");
-    countQuery = countQuery.eq("property_type", "Apartment/Flats");
   } else if (propertyTypeFilter === "residential") {
     propertiesQuery = propertiesQuery.in("property_type", ["Apartment/Flats", "Villas"]);
-    countQuery = countQuery.in("property_type", ["Apartment/Flats", "Villas"]);
   } else if (propertyTypeFilter === "commercial") {
     propertiesQuery = propertiesQuery.eq("property_type", "Commercial");
-    countQuery = countQuery.eq("property_type", "Commercial");
   }
 
-  const [{ data: propertiesData, error }, { count: totalPropertiesCount }] = await Promise.all([
-    propertiesQuery,
-    countQuery,
-  ]);
+  const { data: propertiesData, error } = await propertiesQuery;
 
   if (error) {
     console.error(`Error fetching properties for location "${locationSlug}":`, error);
@@ -94,8 +131,9 @@ export async function fetchLocationListingData(
     propertyMatchesListingTypeFilter(p, propertyTypeFilter)
   );
 
-  const properties = [...featuredStatic, ...dbProperties].slice(0, limit);
-  const totalCount = (totalPropertiesCount ?? dbProperties.length) + featuredStatic.length;
+  const merged = paginatePropertiesByCreatedAt(dbProperties, featuredStatic, 0, limit);
+  const properties = merged.properties;
+  const totalCount = merged.totalCount;
 
   return {
     location: locationData,

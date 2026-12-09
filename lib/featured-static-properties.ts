@@ -95,7 +95,7 @@ const FUSION_VASUNDHARA_FEATURED: Property & { locationSlug: string } = {
   },
   featured: true,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-05-23T11:49:31.000Z",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "ghaziabad",
 };
@@ -141,7 +141,7 @@ const KARYAN_RESIDENCES_NH24_FEATURED: Property & { locationSlug: string } = {
   },
   featured: false,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-07-08T21:26:32+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "ghaziabad",
 };
@@ -187,7 +187,7 @@ const ACE_PARKWAY_2_0_FEATURED: Property & { locationSlug: string } = {
   },
   featured: false,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-07-08T21:26:32+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "noida",
 };
@@ -232,7 +232,7 @@ const IRISH_ETA_1_FEATURED: Property & { locationSlug: string } = {
   },
   featured: true,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-07-17T00:54:42+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "greater-noida",
 };
@@ -278,7 +278,7 @@ const PRATEEK_SECTOR_150_FEATURED: Property & { locationSlug: string } = {
   },
   featured: true,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-09-03T22:32:54+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "noida",
 };
@@ -324,7 +324,7 @@ const PERIGON_VASUNDHARA_FEATURED: Property & { locationSlug: string } = {
   },
   featured: true,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-09-13T17:26:24+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "ghaziabad",
 };
@@ -417,7 +417,7 @@ const GODREJ_DMIC_FEATURED: Property & { locationSlug: string } = {
   },
   featured: true,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-09-22T19:28:31+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "greater-noida",
 };
@@ -462,7 +462,7 @@ const RAMYUG_SIDDHARTH_VIHAR_FEATURED: Property & { locationSlug: string } = {
   },
   featured: true,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-12-04T16:55:00+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "ghaziabad",
 };
@@ -507,7 +507,7 @@ const PRESTIGE_SECTOR_150_FEATURED: Property & { locationSlug: string } = {
   },
   featured: true,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-11-17T19:02:37+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "noida",
 };
@@ -552,7 +552,7 @@ const AVS_NH24_FEATURED: Property & { locationSlug: string } = {
   },
   featured: true,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-10-20T19:11:58+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "ghaziabad",
 };
@@ -597,7 +597,7 @@ const MODEL_TOWN_EXTENSION_FEATURED: Property & { locationSlug: string } = {
   },
   featured: true,
   isPublished: true,
-  createdAt: new Date(0).toISOString(),
+  createdAt: "2026-10-05T21:13:51+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "ghaziabad",
 };

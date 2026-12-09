@@ -3,6 +3,8 @@ import { getSupabaseAdminClient } from "@/lib/supabase-server";
 import { supabaseV3ToProperty } from "@/lib/supabase-property-mapper";
 import { checkRateLimit, getRateLimitIdentifier, RATE_LIMITS } from "@/lib/rate-limit";
 import { addLocationSlugToProperties } from "@/lib/property-location-helper";
+import { getFeaturedStaticPropertiesForLocation } from "@/lib/featured-static-properties";
+import { paginatePropertiesByCreatedAt } from "@/lib/fetch-location-listing-data";
 
 // Query timeout: 10 seconds
 const QUERY_TIMEOUT = 10000;
@@ -66,18 +68,14 @@ export async function GET(
       );
     }
 
-    // Fetch properties from Supabase with pagination - optimized query (no count to speed up)
-    // Fetch limit + 1 to check if there are more properties without a separate count query
     const queryPromise = supabase
       .from("properties_v3")
       .select(
         "id, slug, project_name, developer, location, location_id, locality_id, project_status, description, hero_image, hero_image_alt, featured, is_published, created_at, updated_at"
       )
-      .eq("location_id", locationData.id) // Filter by location_id instead of location_category
+      .eq("location_id", locationData.id)
       .eq("is_published", true)
-      .order("featured", { ascending: false, nullsFirst: false })
-      .order("created_at", { ascending: false })
-      .range(offset, offset + limit); // Fetch limit + 1 to check for more
+      .order("created_at", { ascending: false });
 
     const timeoutPromise = new Promise<never>((_, reject) =>
       setTimeout(() => reject(new Error("Query timeout")), QUERY_TIMEOUT)
@@ -93,23 +91,21 @@ export async function GET(
       );
     }
 
-    // Check if there are more properties (if we got limit + 1, there are more)
-    const hasMore = (data || []).length > limit;
-    const properties = (data || []).slice(0, limit); // Return only the requested limit
-
-    // Convert snake_case to camelCase
-    const mappedProperties = properties.map((prop: any) => supabaseV3ToProperty(prop as any));
-
-    // Add locationSlug to all properties (though they should all have the same location)
+    const mappedProperties = (data || []).map((prop: any) => supabaseV3ToProperty(prop as any));
     const propertiesWithLocation = await addLocationSlugToProperties(mappedProperties, supabase);
+    const staticProperties = getFeaturedStaticPropertiesForLocation(normalizedCategory);
+    const merged = paginatePropertiesByCreatedAt(propertiesWithLocation, staticProperties, offset, limit);
 
     return NextResponse.json(
       { 
-        properties: propertiesWithLocation, 
+        properties: merged.properties, 
         category: normalizedCategory,
         limit,
         offset,
-        hasMore
+        totalCount: merged.totalCount,
+        featuredCount: merged.featuredCount,
+        firstPageSize: merged.firstPageSize,
+        hasMore: merged.hasMore
       },
       {
         headers: {

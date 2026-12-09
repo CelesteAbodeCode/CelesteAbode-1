@@ -8,6 +8,7 @@ import { PROPERTY_TYPES, PROJECT_STATUSES, CONFIGURATIONS, isValidPropertyType, 
 import { getPropertyIdsWithAnyConfigurationLabels } from "@/lib/property-inventory-configuration-filter";
 import { getFeaturedStaticPropertiesForLocation } from "@/lib/featured-static-properties";
 import {
+  paginatePropertiesByCreatedAt,
   propertyMatchesListingTypeFilter,
   type LocationListingPropertyTypeFilter,
 } from "@/lib/fetch-location-listing-data";
@@ -125,12 +126,6 @@ export async function GET(request: NextRequest) {
       .eq("location_id", locationData.id) // MANDATORY: Location filter using location_id
       .eq("is_published", true); // Only published properties
 
-    let countQuery = supabase
-      .from("properties_v3")
-      .select("*", { count: "exact", head: true })
-      .eq("location_id", locationData.id)
-      .eq("is_published", true);
-
     // Apply locality filter if provided (optional, but must belong to the location)
     if (localityFilters.length > 0) {
       // Fetch locality IDs from localities table using slugs
@@ -143,7 +138,6 @@ export async function GET(request: NextRequest) {
       if (localitiesData && localitiesData.length > 0) {
         const localityIds = localitiesData.map(loc => loc.id);
         query = query.in("locality_id", localityIds);
-        countQuery = countQuery.in("locality_id", localityIds);
       } else {
         // If no valid localities found, return empty results
         return NextResponse.json(
@@ -177,12 +171,10 @@ export async function GET(request: NextRequest) {
     if (propertyTypeFilter && propertyTypeFilter !== "all") {
       if (propertyTypeFilter === "residential") {
         query = query.in("property_type", ["Apartment/Flats", "Villas"]);
-        countQuery = countQuery.in("property_type", ["Apartment/Flats", "Villas"]);
       } else {
         const propertyTypeEnum = mapPropertyTypeFilter(propertyTypeFilter);
         if (propertyTypeEnum && isValidPropertyType(propertyTypeEnum)) {
           query = query.eq("property_type", propertyTypeEnum);
-          countQuery = countQuery.eq("property_type", propertyTypeEnum);
         } else {
           return NextResponse.json(
             { error: "Invalid property type" },
@@ -197,7 +189,6 @@ export async function GET(request: NextRequest) {
       const projectStatusEnum = mapProjectStatusFilter(projectStatusFilter);
       if (projectStatusEnum && isValidProjectStatus(projectStatusEnum)) {
         query = query.eq("project_status", projectStatusEnum);
-        countQuery = countQuery.eq("project_status", projectStatusEnum);
       } else {
         return NextResponse.json(
           { error: "Invalid project status" },
@@ -250,25 +241,16 @@ export async function GET(request: NextRequest) {
           );
         }
         query = query.in("id", configPropertyIds);
-        countQuery = countQuery.in("id", configPropertyIds);
       }
     }
 
-    // Order and paginate
-    // Fetch limit + 1 to check if there are more properties without a separate count query
-    query = query
-      .order("featured", { ascending: false, nullsFirst: false })
-      .order("created_at", { ascending: false })
-      .range(offset, offset + limit); // Fetch limit + 1
+    query = query.order("created_at", { ascending: false });
 
     const timeoutPromise = new Promise<never>((_, reject) =>
       setTimeout(() => reject(new Error("Query timeout")), QUERY_TIMEOUT)
     );
 
-    const [{ data, error }, { count: totalCountResult, error: countError }] = await Promise.all([
-      Promise.race([query, timeoutPromise]),
-      Promise.race([countQuery, timeoutPromise]),
-    ]);
+    const { data, error } = await Promise.race([query, timeoutPromise]);
 
     if (error) {
       console.error("Supabase error:", error);
@@ -277,46 +259,43 @@ export async function GET(request: NextRequest) {
         { status: 500 }
       );
     }
-    if (countError) {
-      console.error("Supabase count query error:", countError);
-    }
 
-    const filteredData = data || [];
-    const totalCount = typeof totalCountResult === "number" && totalCountResult >= 0 ? totalCountResult : filteredData.length;
+    const mappedProperties = (data || []).map((prop: unknown) => supabaseV3ToProperty(prop as any));
+    const databaseProperties = await addLocationSlugToProperties(mappedProperties, supabase);
 
-    // Check if there are more properties (if we got limit + 1, there are more)
-    const hasMore = filteredData.length > limit;
-    const propertiesToReturn = filteredData.slice(0, limit); // Return only the requested limit
+    const listingTypeFilter: LocationListingPropertyTypeFilter =
+      propertyTypeFilter === "apartments" ||
+      propertyTypeFilter === "residential" ||
+      propertyTypeFilter === "commercial"
+        ? propertyTypeFilter
+        : "all";
 
-    // Convert snake_case to camelCase
-    const mappedProperties = propertiesToReturn.map((prop: unknown) => supabaseV3ToProperty(prop as any));
+    const wantedStatus = projectStatusFilter ? mapProjectStatusFilter(projectStatusFilter) : null;
+    const wantedConfigurations = configurationFilters
+      .map(mapConfigurationFilter)
+      .filter((config): config is string => Boolean(config));
 
-    // Add locationSlug to all properties
-    let propertiesWithLocation = await addLocationSlugToProperties(mappedProperties, supabase);
-    let totalCountWithFeatured = totalCount;
+    const staticProperties =
+      localityFilters.length > 0
+        ? []
+        : getFeaturedStaticPropertiesForLocation(locationSlug.toLowerCase().trim()).filter((property) => {
+            if (!propertyMatchesListingTypeFilter(property, listingTypeFilter)) return false;
+            if (propertyTypeFilter === "villas" && property.propertyType !== "Villas") return false;
+            if (propertyTypeFilter === "plots" && property.propertyType !== "Plots/Lands") return false;
+            if (wantedStatus && property.projectStatus !== wantedStatus) return false;
+            if (
+              wantedConfigurations.length > 0 &&
+              !wantedConfigurations.some((config) => property.configuration?.includes(config as never))
+            ) {
+              return false;
+            }
+            return true;
+          });
 
-    // Include featured static cards on first page when user has not narrowed locality/status/configuration.
-    const hasUserAppliedFilter =
-      localityFilters.length > 0 ||
-      (projectStatusFilter !== null && projectStatusFilter !== "all") ||
-      configurationFilters.length > 0;
-
-    if (offset === 0 && !hasUserAppliedFilter) {
-      const listingTypeFilter: LocationListingPropertyTypeFilter =
-        propertyTypeFilter === "apartments" ||
-        propertyTypeFilter === "residential" ||
-        propertyTypeFilter === "commercial"
-          ? propertyTypeFilter
-          : "all";
-
-      const featuredStatic = getFeaturedStaticPropertiesForLocation(locationSlug.toLowerCase().trim()).filter(
-        (p) => propertyMatchesListingTypeFilter(p, listingTypeFilter)
-      );
-      if (featuredStatic.length > 0) {
-        propertiesWithLocation = [...featuredStatic, ...propertiesWithLocation].slice(0, limit);
-        totalCountWithFeatured += featuredStatic.length;
-      }
-    }
+    const merged = paginatePropertiesByCreatedAt(databaseProperties, staticProperties, offset, limit);
+    const propertiesWithLocation = merged.properties;
+    const totalCountWithFeatured = merged.totalCount;
+    const hasMore = merged.hasMore;
 
     return NextResponse.json(
       { 
@@ -332,6 +311,8 @@ export async function GET(request: NextRequest) {
         offset,
         total: propertiesWithLocation.length,
         totalCount: totalCountWithFeatured,
+        featuredCount: merged.featuredCount,
+        firstPageSize: merged.firstPageSize,
         hasMore
       },
       {

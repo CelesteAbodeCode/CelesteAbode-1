@@ -129,8 +129,8 @@ export default function ProjectsPage() {
           const fetchPromises = filterState.location.map(async (locationSlug) => {
             const params = new URLSearchParams();
             params.append("location", locationSlug);
-            params.append("limit", PROPERTIES_PER_PAGE.toString());
-            params.append("offset", offset.toString());
+            params.append("limit", "100");
+            params.append("offset", "0");
             if (filterState.propertyType && filterState.propertyType !== "all") {
               params.append("propertyType", filterState.propertyType);
             }
@@ -190,14 +190,10 @@ export default function ProjectsPage() {
           });
 
           const mergedSorted = Array.from(uniquePropertiesMap.values()).sort(sortPropertiesByFeaturedThenDateDesc);
-          const pageSlice = mergedSorted.slice(0, PROPERTIES_PER_PAGE);
+          const start = (page - 1) * PROPERTIES_PER_PAGE;
 
-          const totalSum = results.reduce((sum, result) => {
-            if (result === null) return sum;
-            return sum + result.totalCount;
-          }, 0);
-          setTotalCount(totalSum);
-          setProperties(pageSlice);
+          setTotalCount(mergedSorted.length);
+          setProperties(mergedSorted.slice(start, start + PROPERTIES_PER_PAGE));
           setCurrentPage(page);
         }
       } catch (error) {
