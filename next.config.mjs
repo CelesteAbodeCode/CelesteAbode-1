@@ -35,7 +35,9 @@ const nextConfig = {
     dangerouslyAllowSVG: true,
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
     loader: 'default',
-    unoptimized: false,
+    // Vercel on-demand image optimization is returning 402 for new remote
+    // images, which leaves admin-uploaded heroes blank. Load the file directly.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',

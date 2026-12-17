@@ -9,9 +9,6 @@ import { paginatePropertiesByCreatedAt } from "@/lib/fetch-location-listing-data
 // Query timeout: 10 seconds
 const QUERY_TIMEOUT = 10000;
 
-// Valid location categories
-const VALID_CATEGORIES = ["noida", "greater-noida", "yamuna-expressway", "ghaziabad"];
-
 // GET - Get properties by location category (public endpoint, only returns published properties)
 export async function GET(
   request: NextRequest,
@@ -39,14 +36,6 @@ export async function GET(
 
     const { category } = await params;
     const normalizedCategory = category.toLowerCase().trim();
-
-    // Validate category
-    if (!VALID_CATEGORIES.includes(normalizedCategory)) {
-      return NextResponse.json(
-        { error: "Invalid location category" },
-        { status: 400 }
-      );
-    }
 
     // Get pagination parameters
     const searchParams = request.nextUrl.searchParams;

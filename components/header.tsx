@@ -191,6 +191,13 @@ export function Header({ alwaysBlack = false, hideSocialIcons = false }: HeaderP
                             Properties in Greater Noida
                           </Link>
                           <Link
+                            href="/properties-in-greater-noida-west"
+                            className="block px-4 py-3 text-sm text-white hover:text-[#CBB27A] hover:bg-white/5 transition-all duration-200 font-poppins"
+                            onClick={() => setIsPropertiesOpen(false)}
+                          >
+                            Properties in Greater Noida West
+                          </Link>
+                          <Link
                             href="/properties-in-yamuna-expressway"
                             className="block px-4 py-3 text-sm text-white hover:text-[#CBB27A] hover:bg-white/5 transition-all duration-200 font-poppins"
                             onClick={() => setIsPropertiesOpen(false)}
@@ -388,6 +395,16 @@ export function Header({ alwaysBlack = false, hideSocialIcons = false }: HeaderP
                           }}
                         >
                           Properties in Greater Noida
+                        </Link>
+                        <Link
+                          href="/properties-in-greater-noida-west"
+                          className="block px-4 py-2 text-sm text-white/80 hover:text-[#CBB27A] hover:bg-white/5 rounded-lg transition-all duration-200 font-poppins"
+                          onClick={() => {
+                            setIsMobileMenuOpen(false);
+                            setIsMobilePropertiesOpen(false);
+                          }}
+                        >
+                          Properties in Greater Noida West
                         </Link>
                         <Link
                           href="/properties-in-yamuna-expressway"

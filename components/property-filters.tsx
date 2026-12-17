@@ -59,6 +59,7 @@ export function PropertyFilters({ onFilterChange }: PropertyFiltersProps) {
       // Remove "all" option since empty array means all
       { value: "noida", label: "Noida" },
       { value: "greater-noida", label: "Greater Noida" },
+      { value: "greater-noida-west", label: "Greater Noida West" },
       { value: "yamuna-expressway", label: "Yamuna Expressway" },
       { value: "ghaziabad", label: "Ghaziabad" },
       { value: "lucknow", label: "Lucknow" },

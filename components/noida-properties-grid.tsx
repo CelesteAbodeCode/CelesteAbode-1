@@ -95,8 +95,8 @@ export function NoidaPropertiesGrid({
         console.error("Error fetching filtered properties:", error);
         if (mode === "filter") {
           setProperties([]);
+          setTotalCount(0);
         }
-        setTotalCount(0);
       } finally {
         if (mode === "filter") {
           setIsLoading(false);

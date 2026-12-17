@@ -3,7 +3,6 @@ import { getSupabaseAdminClient } from "@/lib/supabase-server";
 import { supabaseV3ToProperty } from "@/lib/supabase-property-mapper";
 import { checkRateLimit, getRateLimitIdentifier, RATE_LIMITS } from "@/lib/rate-limit";
 import { addLocationSlugToProperties } from "@/lib/property-location-helper";
-import { slugToLocationCategory } from "@/lib/location-slug";
 import { PROPERTY_TYPES, PROJECT_STATUSES, CONFIGURATIONS, isValidPropertyType, isValidProjectStatus, isValidConfiguration } from "@/lib/property-enums";
 import { getPropertyIdsWithAnyConfigurationLabels } from "@/lib/property-inventory-configuration-filter";
 import { getFeaturedStaticPropertiesForLocation } from "@/lib/featured-static-properties";
@@ -91,14 +90,7 @@ export async function GET(request: NextRequest) {
       );
     }
 
-    // Convert location slug to enum value
-    const locationCategory = slugToLocationCategory(locationSlug.toLowerCase().trim());
-    if (!locationCategory) {
-      return NextResponse.json(
-        { error: "Invalid location category" },
-        { status: 400 }
-      );
-    }
+    // Any published locations_v2 slug is valid, including ones added from the admin panel.
 
     // First, get the location ID from locations_v2 by slug
     const { data: locationData } = await supabase
