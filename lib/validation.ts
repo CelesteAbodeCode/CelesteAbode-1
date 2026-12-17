@@ -13,6 +13,19 @@ export interface ValidationError {
   message: string;
 }
 
+/** Accept only absolute http(s) URLs. Empty and other schemes are not links. */
+export function publicHttpUrl(value: string | null | undefined): string | null {
+  const trimmed = typeof value === "string" ? value.trim() : "";
+  if (!trimmed) return null;
+  try {
+    const url = new URL(trimmed);
+    if (url.protocol !== "http:" && url.protocol !== "https:") return null;
+    return url.toString();
+  } catch {
+    return null;
+  }
+}
+
 // Maximum limits for JSONB fields
 const MAX_ARRAY_SIZE = 100;
 const MAX_STRING_LENGTH = 10000;
@@ -219,6 +232,11 @@ export function validatePropertyData(body: any): ValidationError[] {
   // Optional string fields
   if (body.reraId) {
     errors.push(...validateString(body.reraId, 'reraId', false, 100));
+  }
+  if (body.reraUrl != null && String(body.reraUrl).trim() !== "") {
+    if (!publicHttpUrl(String(body.reraUrl))) {
+      errors.push({ field: "reraUrl", message: "RERA link must be an http or https URL" });
+    }
   }
   if (body.heroImageAlt) {
     errors.push(...validateString(body.heroImageAlt, 'heroImageAlt', false, 255));

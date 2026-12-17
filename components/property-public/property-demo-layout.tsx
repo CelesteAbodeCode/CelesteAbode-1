@@ -177,6 +177,18 @@ function PropertyDemoHero({
   inventoryConfigurationLabels: string[];
 }) {
   const rera = property.reraId?.trim() || "N/A";
+  const reraHref = (() => {
+    if (rera === "N/A") return null;
+    const raw = property.reraUrl?.trim();
+    if (!raw) return null;
+    try {
+      const url = new URL(raw);
+      if (url.protocol !== "http:" && url.protocol !== "https:") return null;
+      return url.toString();
+    } catch {
+      return null;
+    }
+  })();
   const configurationSummary = summarizeConfigurationLabelsForHero(inventoryConfigurationLabels);
   const hasConfiguration = configurationSummary.length > 0;
 
@@ -235,9 +247,20 @@ function PropertyDemoHero({
               }`}
             >
               <SpecPill label="RERA" icon={<ShieldCheck className="h-4 w-4" aria-hidden />}>
-                <span className="block min-w-0 break-words text-[11px] leading-snug [overflow-wrap:anywhere] sm:text-xs">
-                  {rera}
-                </span>
+                {reraHref ? (
+                  <a
+                    href={reraHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block min-w-0 break-words text-[11px] leading-snug underline decoration-white/70 underline-offset-2 [overflow-wrap:anywhere] hover:text-[#CBB27A] sm:text-xs"
+                  >
+                    {rera}
+                  </a>
+                ) : (
+                  <span className="block min-w-0 break-words text-[11px] leading-snug [overflow-wrap:anywhere] sm:text-xs">
+                    {rera}
+                  </span>
+                )}
               </SpecPill>
               {hasConfiguration ? (
                 <SpecPill label="Configuration" icon={<Building2 className="h-4 w-4" aria-hidden />}>

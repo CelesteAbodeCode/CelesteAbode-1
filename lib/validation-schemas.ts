@@ -4,6 +4,7 @@
 import { z } from 'zod';
 import { PROPERTY_TYPES, PROJECT_STATUSES } from '@/lib/property-enums';
 import { normalizeMapLinkFromInput } from '@/lib/map-link-normalize';
+import { publicHttpUrl } from '@/lib/validation';
 
 // ============= Common Schemas =============
 
@@ -79,6 +80,12 @@ export const PropertyDataSchema = z.object({
   localityId: UUIDSchema.optional().nullable(),
   propertyType: z.enum(PROPERTY_TYPES).optional().nullable(),
   reraId: z.string().max(255).optional(),
+  reraUrl: z
+    .union([z.string().max(2048), z.literal(""), z.null()])
+    .optional()
+    .refine((value) => value == null || value === "" || publicHttpUrl(value) !== null, {
+      message: "RERA link must be an http or https URL",
+    }),
   projectStatus: z.enum(PROJECT_STATUSES).optional().nullable(),
   possessionDate: z.string().max(255).optional(),
   projectSnapshot: z.array(z.string().max(1000)).optional().default([]),

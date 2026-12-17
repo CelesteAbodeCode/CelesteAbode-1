@@ -105,6 +105,7 @@ export default function PropertyForm({ property, onSuccess }: PropertyFormProps)
     location: property?.location || "",
     propertyType: property?.propertyType || null,
     reraId: property?.reraId || "",
+    reraUrl: property?.reraUrl || "",
     projectStatus: property?.projectStatus || null,
     possessionDate: property?.possessionDate || "",
     description: property?.description || "",
@@ -1169,6 +1170,7 @@ export default function PropertyForm({ property, onSuccess }: PropertyFormProps)
           location: "",
           propertyType: null,
           reraId: "",
+          reraUrl: "",
           projectStatus: null,
           possessionDate: "",
           description: "",
@@ -1567,6 +1569,24 @@ export default function PropertyForm({ property, onSuccess }: PropertyFormProps)
                 className="h-11 border-2 border-gray-200 focus:border-[#CBB27A] focus:ring-[#CBB27A]/20 rounded-xl transition-all placeholder:text-gray-400"
                 style={{ fontFamily: "Poppins, sans-serif" }}
               />
+            </div>
+
+            <div>
+              <Label htmlFor="reraUrl" className="text-sm font-semibold text-gray-700 mb-2 block" style={{ fontFamily: "Poppins, sans-serif" }}>
+                RERA link
+              </Label>
+              <Input
+                id="reraUrl"
+                type="url"
+                value={formData.reraUrl || ""}
+                onChange={(e) => handleChange("reraUrl", e.target.value)}
+                placeholder="https://www.up-rera.in/..."
+                className="h-11 border-2 border-gray-200 focus:border-[#CBB27A] focus:ring-[#CBB27A]/20 rounded-xl transition-all placeholder:text-gray-400"
+                style={{ fontFamily: "Poppins, sans-serif" }}
+              />
+              <p className="mt-2 text-xs text-gray-500" style={{ fontFamily: "Poppins, sans-serif" }}>
+                Leave blank to show the RERA number as plain text.
+              </p>
             </div>
 
             <div>

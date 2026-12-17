@@ -35,6 +35,8 @@ export interface Property {
   localityId?: string | null; // FK to localities
   propertyType?: PropertyType | null; // Type of property (enum)
   reraId?: string;
+  /** properties_v3.rera_url — optional public page for this RERA number */
+  reraUrl?: string | null;
   projectStatus?: ProjectStatus | null; // Current project status (enum)
   possessionDate?: string;
   /** Legacy `properties_v2` only; optional for v3 (configurations come from inventory dashboard). */

@@ -368,6 +368,7 @@ export async function PATCH(
       localityId: pick(bodyForSupabase.localityId, existingProperty.localityId ?? null) ?? null,
       propertyType: pick(bodyForSupabase.propertyType, existingProperty.propertyType ?? null) ?? null,
       reraId: pick(bodyForSupabase.reraId, existingProperty.reraId) || undefined,
+      reraUrl: pick(bodyForSupabase.reraUrl, existingProperty.reraUrl) || null,
       projectStatus: pick(bodyForSupabase.projectStatus, existingProperty.projectStatus ?? null) ?? null,
       possessionDate: pick(bodyForSupabase.possessionDate, existingProperty.possessionDate) || undefined,
       configuration: null,

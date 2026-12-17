@@ -283,6 +283,7 @@ export async function POST(request: NextRequest) {
       localityId: validatedData.localityId || null,
       propertyType: validatedData.propertyType || null,
       reraId: validatedData.reraId?.trim() || undefined,
+      reraUrl: validatedData.reraUrl?.trim() || null,
       projectStatus: validatedData.projectStatus || null,
       possessionDate: validatedData.possessionDate?.trim() || undefined,
       configuration: null,

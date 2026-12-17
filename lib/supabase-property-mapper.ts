@@ -5,6 +5,7 @@ import type {
 } from "@/types/property";
 import { normalizeAmenities } from "@/lib/amenity-normalize";
 import { normalizeMapLinkFromInput } from "@/lib/map-link-normalize";
+import { publicHttpUrl } from "@/lib/validation";
 import type { PropertyType, LocationCategory, ProjectStatus, Configuration } from "@/lib/property-enums";
 
 // Supabase database schema (snake_case) - legacy `properties_v2` shape (admin migration helpers only)
@@ -141,6 +142,7 @@ export interface SupabasePropertyV3 {
   location_id?: string | null;
   location: string | null;
   rera_id?: string | null;
+  rera_url?: string | null;
   possession_date?: string | null;
   description: string;
   hero_image: string;
@@ -318,6 +320,7 @@ export function supabaseV3ToProperty(row: SupabasePropertyV3): Property {
     localityId: row.locality_id || undefined,
     propertyType: row.property_type || undefined,
     reraId: row.rera_id?.trim() || undefined,
+    reraUrl: row.rera_url?.trim() || null,
     projectStatus: row.project_status || undefined,
     possessionDate: row.possession_date || undefined,
     configuration: null,
@@ -386,6 +389,7 @@ export function propertyToSupabaseV3(
     location_id: property.locationId ?? null,
     locality_id: property.localityId ?? null,
     rera_id: property.reraId?.trim() || null,
+    rera_url: publicHttpUrl(property.reraUrl),
     possession_date: property.possessionDate?.trim() || null,
     description: property.description.trim(),
     hero_image: property.heroImage.trim(),
