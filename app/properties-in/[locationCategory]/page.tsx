@@ -222,7 +222,7 @@ export default async function LocationPropertiesPage({ params }: PageProps) {
                 sizes="100vw"
                 quality={90}
               />
-              <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/40" />
+              <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/65 to-black/55" />
             </div>
 
             <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
