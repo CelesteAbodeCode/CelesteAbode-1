@@ -48,7 +48,7 @@ const GN_3BHK_PROPERTY_BLOCKS: {
       "We help you read the actual price list, what each floor costs, and the full amount you pay before booking, in simple terms.",
   },
   {
-    href: "/properties-in-greater-noida/kviraaj-mayfair-residency",
+    href: "/properties-in-greater-noida-west/kviraaj-mayfair-residency",
     name: "Kviraaj Mayfair Residency",
     subtitle: "3 BHK · Techzone 4",
     heroImage:
@@ -71,7 +71,7 @@ const GN_3BHK_PROPERTY_BLOCKS: {
       "If Mayfair is on your mind, we fetch the latest price and availability and explain how it stacks up to neighbours you are already considering.",
   },
   {
-    href: "/properties-in-greater-noida/eternia-residences",
+    href: "/properties-in-greater-noida-west/eternia-residences",
     name: "Eternia Residences",
     subtitle: "3 & 4 BHK · Techzone 4",
     heroImage:
@@ -92,7 +92,7 @@ const GN_3BHK_PROPERTY_BLOCKS: {
       "We walk you through what makes Eternia different from smaller 3 BHK nearby, in size and total cost.",
   },
   {
-    href: "/properties-in-greater-noida/rg-pleiaddes",
+    href: "/properties-in-greater-noida-west/rg-pleiaddes",
     name: "RG Pleiaddes",
     subtitle: "3 & 4 BHK · Sector 1 · Greater Noida West · RG Group",
     heroImage:
@@ -116,7 +116,7 @@ const GN_3BHK_PROPERTY_BLOCKS: {
       "If Sector 1 is on your list, we line up Pleiaddes against Sobha Rivana and other peers on RERA, BSP, and total ticket before you shortlist.",
   },
   {
-    href: "/properties-in-greater-noida/crc-joyous",
+    href: "/properties-in-greater-noida-west/crc-joyous",
     name: "CRC Joyous",
     subtitle: "3 BHK · Greater Noida West",
     heroImage:
@@ -140,7 +140,7 @@ const GN_3BHK_PROPERTY_BLOCKS: {
       "Tell us your budget band; we show how CRC fits and what you actually get inside the flat.",
   },
   {
-    href: "/properties-in-greater-noida/renox-thrive",
+    href: "/properties-in-greater-noida-west/renox-thrive",
     name: "Renox Thrive",
     subtitle: "3 & 4 BHK · Sector 10",
     heroImage: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/renox-thrive/renox-thrive_hero.avif",
@@ -160,7 +160,7 @@ const GN_3BHK_PROPERTY_BLOCKS: {
       "We help you see if Renox matches your commute and budget before you spend time on site visits elsewhere.",
   },
   {
-    href: "/properties-in-greater-noida/vvip",
+    href: "/properties-in-greater-noida-west/vvip",
     name: "VVIP Sector 12",
     subtitle: "3 & 4 BHK",
     heroImage: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/vvip/vvip_hero.avif",
@@ -180,7 +180,7 @@ const GN_3BHK_PROPERTY_BLOCKS: {
       "If you like big-club projects, we break down VVIP’s full cost so there are no surprises after you like the sample flat.",
   },
   {
-    href: "/properties-in-greater-noida/irish-platinum",
+    href: "/properties-in-greater-noida-west/irish-platinum",
     name: "Irish Platinum",
     subtitle: "3 & 4 BHK · Sector 51",
     heroImage: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/irish-platium/irish-platium_hero.avif",

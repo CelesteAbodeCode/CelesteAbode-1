@@ -14,7 +14,7 @@ export const HOT_PROPERTY_ANNOUNCEMENTS = [
   "Prateek Sector 150 Noida · Pre-launch Art Deco 2.0 · BSP ₹16,500/sq ft* · EOI ₹10 Lakh*",
   "Irish ETA-1 Greater Noida · Pre-launch from ₹8,500/sq ft* · EOI 25% · 25:25:25:25 plan",
   "Ace Sector 150 Noida · Pre-launch ultra-luxury 3, 4 & 4.5 BHK · EOI open for early allotment",
-  "Karyan NH-24 Ghaziabad · Pre-launch from ₹6,400/sq ft* · EOI ₹5 Lakh · 25×4 payment plan",
+  "Karyan NH\u201124 Ghaziabad · Pre-launch from ₹6,400/sq ft* · EOI ₹5 Lakh · 25×4 payment plan",
   "Fusion Vasundhara · Pre-launch premium apartments in Sector 7, Vasundhara · Early pricing available",
 ] as const;
 
@@ -53,17 +53,17 @@ export const HOT_PROPERTY_PROJECT_LINKS: HotPropertyProjectLink[] = [
   },
   {
     label: "Sobha Rivana",
-    href: "/properties-in-greater-noida/sobha-rivana",
+    href: "/properties-in-greater-noida-west/sobha-rivana",
     location: "Greater Noida",
   },
   {
     label: "Kviraaj Mayfair Residency",
-    href: "/properties-in-greater-noida/kviraaj-mayfair-residency",
+    href: "/properties-in-greater-noida-west/kviraaj-mayfair-residency",
     location: "Greater Noida",
   },
   {
     label: "Nirala Trio",
-    href: "/properties-in-greater-noida/nirala-trio-sector-2-greater-noida-west",
+    href: "/properties-in-greater-noida-west/nirala-trio-sector-2-greater-noida-west",
     location: "Greater Noida",
   },
   {
@@ -97,7 +97,7 @@ export const HOT_PROPERTY_PROJECT_LINKS: HotPropertyProjectLink[] = [
     location: "Noida",
   },
   {
-    label: "Karyan NH-24 Ghaziabad",
+    label: "Karyan NH\u201124 Ghaziabad",
     href: "/properties-in-ghaziabad/karyan-nh24-ghaziabad",
     location: "Ghaziabad",
   },

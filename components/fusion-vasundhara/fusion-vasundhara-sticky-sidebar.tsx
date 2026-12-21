@@ -194,7 +194,7 @@ export function FusionVasundharaStickySidebar({
           <p className="text-xs font-semibold uppercase tracking-wider text-[#CBB27A]/90">Fusion Vasundhara</p>
           <h3 className="mt-1.5 text-base font-bold leading-snug text-white">We&apos;d be happy to call you</h3>
           <p className="mt-1.5 text-xs leading-relaxed text-gray-400">
-            Share your name and number below. An advisor will reach out with clear, honest guidance on this project — at your pace, without pressure.
+            Share your name and contact number below. Our advisor will connect with you to discuss the project and answer your queries, at your convenience.
           </p>
 
           {isDone ? (

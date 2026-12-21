@@ -9,7 +9,7 @@ const FLATS_GN = "/flats-for-sale-in-greater-noida";
 const PRELAUNCH = "/pre-launch-properties";
 const PROPERTIES_YE = "/properties-in-yamuna-expressway";
 const GBC = "/properties-in-greater-noida/godrej-global-business-city-greater-noida";
-const GODREJ_MAJESTY = "/properties-in-greater-noida/godrej-majesty";
+const GODREJ_MAJESTY = "/properties-in-greater-noida-west/godrej-majesty";
 const GODREJ_ARDEN = "/properties-in-greater-noida/godrej-arden-mu-1-greater-noida";
 
 const VISUAL_1 =

@@ -20,15 +20,15 @@ const PROPERTIES_YE = "/properties-in-yamuna-expressway";
 /** Listing paths on celesteabode.com (enquiry / inventory). */
 const P = {
   sobhaRivanaGuide: SOBHA_RIVANA_BLOG_PATH,
-  rgPleiaddes: "/properties-in-greater-noida/rg-pleiaddes",
-  eternia: "/properties-in-greater-noida/eternia-residences",
-  kviraajMayfair: "/properties-in-greater-noida/kviraaj-mayfair-residency",
-  crcJoyous: "/properties-in-greater-noida/crc-joyous",
-  renoxThrive: "/properties-in-greater-noida/renox-thrive",
-  vvipSector12: "/properties-in-greater-noida/vvip",
-  panchsheelIi: "/properties-in-greater-noida/panchsheel-greens-ii",
+  rgPleiaddes: "/properties-in-greater-noida-west/rg-pleiaddes",
+  eternia: "/properties-in-greater-noida-west/eternia-residences",
+  kviraajMayfair: "/properties-in-greater-noida-west/kviraaj-mayfair-residency",
+  crcJoyous: "/properties-in-greater-noida-west/crc-joyous",
+  renoxThrive: "/properties-in-greater-noida-west/renox-thrive",
+  vvipSector12: "/properties-in-greater-noida-west/vvip",
+  panchsheelIi: "/properties-in-greater-noida-west/panchsheel-greens-ii",
   vvipYamuna: "/properties-in-yamuna-expressway/vvip-yamuna",
-  irishPlatinum: "/properties-in-greater-noida/irish-platinum",
+  irishPlatinum: "/properties-in-greater-noida-west/irish-platinum",
 } as const;
 
 /** Location catalogues linked from this card (Noida, Greater Noida, Yamuna Expressway). */

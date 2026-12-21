@@ -20,8 +20,8 @@ const PURVANCHAL_SUNBLISS = "/properties-in-yamuna-expressway/purvanchal-sunblis
 const PROVINCE_OLYMPIA = "/properties-in-yamuna-expressway/province-d-olympia-sector-22d-yamuna-expressway";
 const AURUM_ALUMNI = "/properties-in-yamuna-expressway/aurum-alumni-bliss-sector-22d-yamuna-expressway";
 const VVIP_YAMUNA = "/properties-in-yamuna-expressway/vvip-yamuna";
-const GODREJ_MAJESTY = "/properties-in-greater-noida/godrej-majesty";
-const SOBHA_RIVANA = "/properties-in-greater-noida/sobha-rivana";
+const GODREJ_MAJESTY = "/properties-in-greater-noida-west/godrej-majesty";
+const SOBHA_RIVANA = "/properties-in-greater-noida-west/sobha-rivana";
 
 const AIRPORT_CORRIDOR_VISUAL =
   "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/How%20Noida%20International%20Airport%20is%20Boosting%20Property%20in%20Yamuna%20Expressway/How%20Noida%20International%20Airport%20is%20Boosting%20Property%20in%20Yamuna%20Expressway_1.webp";

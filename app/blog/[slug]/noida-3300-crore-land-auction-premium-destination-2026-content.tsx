@@ -19,11 +19,11 @@ const SMART_WORLD_ELIE = "/properties-in-noida/smart-world-elie-saab-residencies
 const TRUMP_TOWERS = "/properties-in-noida/trump-towers-noida";
 const IVORY_COUNTY = "/properties-in-noida/ivory-county";
 const JACOB_AND_CO = "/properties-in-noida/jacob-and-co";
-const GODREJ_MAJESTY = "/properties-in-greater-noida/godrej-majesty";
+const GODREJ_MAJESTY = "/properties-in-greater-noida-west/godrej-majesty";
 const GODREJ_ARDEN = "/properties-in-greater-noida/godrej-arden-mu-1-greater-noida";
-const SOBHA_RIVANA = "/properties-in-greater-noida/sobha-rivana";
+const SOBHA_RIVANA = "/properties-in-greater-noida-west/sobha-rivana";
 const IRISH_ETA = "/properties-in-greater-noida/irish-eta-1-greater-noida";
-const ACE_HANEI = "/properties-in-greater-noida/ace-hanei";
+const ACE_HANEI = "/properties-in-greater-noida-west/ace-hanei";
 const ELITE_X = "/properties-in-yamuna-expressway/elite-x";
 
 const AUCTION_VISUAL =

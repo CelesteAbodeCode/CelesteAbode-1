@@ -19,8 +19,8 @@ const JACOB_AND_CO = "/properties-in-noida/jacob-and-co";
 const ACE_VERDE = "/properties-in-yamuna-expressway/ace-verde-sector-22a-yamuna-expressway";
 const ELITE_X = "/properties-in-yamuna-expressway/elite-x";
 const VVIP_YAMUNA = "/properties-in-yamuna-expressway/vvip-yamuna";
-const GODREJ_MAJESTY = "/properties-in-greater-noida/godrej-majesty";
-const SOBHA_RIVANA = "/properties-in-greater-noida/sobha-rivana";
+const GODREJ_MAJESTY = "/properties-in-greater-noida-west/godrej-majesty";
+const SOBHA_RIVANA = "/properties-in-greater-noida-west/sobha-rivana";
 
 const AIRPORT_CORRIDOR_VISUAL =
   "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/How%20Noida%20International%20Airport%20Will%20Impact%20Property%20Prices%20on%20Noida%20Expressway/How%20Noida%20International%20Airport%20Will%20Impact%20Property%20Prices%20on%20Noida%20Expressway_4.webp";

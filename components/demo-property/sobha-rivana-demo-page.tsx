@@ -244,11 +244,11 @@ export function SobhaRivanaDemoPage() {
                     ))}
                   </ul>
                   <PropertyScrollSubtext className="mt-8 text-sm">
-                    Explore complementary projects in{" "}
+                    Explore other projects in{" "}
                     <Link href="/properties-in-greater-noida" className="font-semibold text-[#CBB27A] hover:underline">
                       Greater Noida
                     </Link>{" "}
-                    — we shortlist what actually fits your brief.
+                    and find options that match your budget and requirements.
                   </PropertyScrollSubtext>
                 </section>
 

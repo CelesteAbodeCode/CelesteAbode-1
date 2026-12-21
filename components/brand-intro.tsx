@@ -65,15 +65,15 @@ export function BrandIntro() {
             transition={{ duration: containerDuration, ease: [0.25, 0.1, 0.25, 1] }}
           >
             <p className="text-sm md:text-[0.95rem] lg:text-base leading-[1.85] text-[#4A4F55] font-normal font-poppins">
-              Buying property in NCR is not hard because of too few choices. It is hard because too many choices make it difficult to know what is actually worth your time and money.
+              Buying a property in NCR is not difficult because of a lack of options. The real challenge is finding a property that is worth your investment and meets your requirements.
             </p>
 
             <p className="text-sm md:text-[0.95rem] lg:text-base leading-[1.85] text-[#4A4F55] font-normal font-poppins">
-              <span className="text-[#CBB27A]">Celeste Abode</span> is built for buyers who want straight answers, not more noise. As a <span className="font-medium text-[#2B3035]">property consultant in Noida</span>, we do the groundwork before you see anything, legal checks, builder history, and delivery record. What reaches you has already been reviewed closely. Then we match it to your budget and timeline, and help you compare options honestly.
+              At <span className="text-[#CBB27A]">Celeste Abode</span>, we help you make informed property decisions. As a <span className="font-medium text-[#2B3035]">property consultant in Noida</span>, we review legal approvals, builder history and project records before helping you compare properties that match your budget, location preference and timeline.
             </p>
 
             <p className="text-sm md:text-[0.95rem] lg:text-base leading-[1.85] text-[#4A4F55] font-normal font-poppins">
-              <span className="font-semibold text-[#2B3035]">From first shortlist to final handover, we walk with you till the keys are in your hand.</span>
+              <span className="font-semibold text-[#2B3035]">From shortlisting the right property to final handover, we guide you at every step.</span>
             </p>
           </motion.div>
 

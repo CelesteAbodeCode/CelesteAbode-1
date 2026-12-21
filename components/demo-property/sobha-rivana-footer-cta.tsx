@@ -38,8 +38,8 @@ export function SobhaRivanaFooterCta() {
               className="mt-4 text-sm leading-relaxed text-white/80 sm:text-base md:text-lg"
               style={{ fontFamily: "Poppins, sans-serif" }}
             >
-              Download the brochure or book time with us — we coordinate site visits, decode the builder
-              sheet with you, and place Rivana in context against other NCR options that match your brief.
+              Download the brochure or speak with our team. We can arrange a site visit, help you understand the
+              builder&apos;s details and compare the project with other options that suit your requirements.
             </p>
             <div className="mt-8 mx-auto flex w-max max-w-full flex-col items-stretch gap-3">
               <button

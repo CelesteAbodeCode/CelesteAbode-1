@@ -1,7 +1,10 @@
 export const KARYAN_RESIDENCES_NH24_PLACEHOLDER = "/karyan-residences-nh24-placeholder.svg";
 
+/** Non-breaking hyphen keeps “NH-24” together when the name wraps. */
+const NBH = "\u2011";
+
 /** Public display name (pre-launch Karyan project; official name not used on site). */
-export const KARYAN_NH24_PROJECT_NAME = "Karyan NH-24 Ghaziabad";
+export const KARYAN_NH24_PROJECT_NAME = `Karyan NH${NBH}24 Ghaziabad`;
 export const KARYAN_NH24_SLUG = "karyan-nh24-ghaziabad";
 
 export const KARYAN_RESIDENCES_NH24_HERO_IMAGE =

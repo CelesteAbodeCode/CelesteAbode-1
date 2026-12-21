@@ -37,8 +37,6 @@ import { Button } from "@/components/ui/button";
 import { AmenityIcon } from "@/lib/amenity-icons";
 import type { Property } from "@/types/property";
 import { isValidPhone, isValidName, sanitizeInput } from "@/lib/security";
-import { formatProjectGalleryHeading } from "@/lib/project-gallery-heading";
-
 const NCR_LINKS = [
   { href: "/properties-in-greater-noida", title: "Greater Noida", sub: "Expressway belt & new launches" },
   { href: "/properties-in-noida", title: "Noida", sub: "Metro & office corridors" },
@@ -112,7 +110,7 @@ function SectionHeading({
   id,
 }: {
   icon: LucideIcon;
-  title: string;
+  title: ReactNode;
   subtitle?: string;
   id?: string;
 }) {
@@ -146,13 +144,17 @@ function SpecPill({
   icon,
   label,
   children,
+  href,
 }: {
   icon: ReactNode;
   label: string;
   children: ReactNode;
+  href?: string | null;
 }) {
-  return (
-    <div className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-white/20 bg-black/35 px-3 py-2.5 shadow-lg backdrop-blur-md sm:rounded-2xl sm:px-4 sm:py-3">
+  const cardClassName =
+    "flex min-w-0 flex-col overflow-hidden rounded-xl border border-white/20 bg-black/35 px-3 py-2.5 shadow-lg backdrop-blur-md sm:rounded-2xl sm:px-4 sm:py-3";
+  const content = (
+    <>
       <div className="mb-1.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#CBB27A]/25 text-[#CBB27A] ring-1 ring-[#CBB27A]/35 sm:h-9 sm:w-9">
         {icon}
       </div>
@@ -163,8 +165,28 @@ function SpecPill({
       >
         {children}
       </div>
-    </div>
+    </>
   );
+
+  if (href) {
+    return (
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={`${cardClassName} group relative cursor-pointer transition hover:border-[#CBB27A]/70`}
+      >
+        <ArrowUpRight
+          className="absolute right-2.5 top-2.5 h-4 w-4 text-[#CBB27A] transition-transform duration-300 ease-out group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:scale-125 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0 motion-reduce:group-hover:translate-y-0 motion-reduce:group-hover:scale-100 sm:right-3 sm:top-3 sm:h-[1.125rem] sm:w-[1.125rem]"
+          strokeWidth={2.25}
+          aria-hidden
+        />
+        {content}
+      </a>
+    );
+  }
+
+  return <div className={cardClassName}>{content}</div>;
 }
 
 function PropertyDemoHero({
@@ -246,21 +268,10 @@ function PropertyDemoHero({
                 hasConfiguration ? "sm:grid-cols-4" : "sm:max-w-xl sm:grid-cols-3"
               }`}
             >
-              <SpecPill label="RERA" icon={<ShieldCheck className="h-4 w-4" aria-hidden />}>
-                {reraHref ? (
-                  <a
-                    href={reraHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block min-w-0 break-words text-[11px] leading-snug underline decoration-white/70 underline-offset-2 [overflow-wrap:anywhere] hover:text-[#CBB27A] sm:text-xs"
-                  >
-                    {rera}
-                  </a>
-                ) : (
-                  <span className="block min-w-0 break-words text-[11px] leading-snug [overflow-wrap:anywhere] sm:text-xs">
-                    {rera}
-                  </span>
-                )}
+              <SpecPill label="RERA" icon={<ShieldCheck className="h-4 w-4" aria-hidden />} href={reraHref}>
+                <span className="block min-w-0 break-words text-[11px] leading-snug [overflow-wrap:anywhere] sm:text-xs">
+                  {rera}
+                </span>
               </SpecPill>
               {hasConfiguration ? (
                 <SpecPill label="Configuration" icon={<Building2 className="h-4 w-4" aria-hidden />}>
@@ -476,7 +487,7 @@ function PropertyDemoStickySidebar({
           <p className="text-xs font-semibold uppercase tracking-wider text-[#CBB27A]/90">{projectNamePlain}</p>
           <h3 className="mt-1.5 text-base font-bold leading-snug text-white">We&apos;d be happy to call you</h3>
           <p className="mt-1.5 text-xs leading-relaxed text-gray-400">
-            Share your name and number below. An advisor will reach out with clear, honest guidance on this project — at your pace, without pressure.
+            Share your name and contact number below. Our advisor will connect with you to discuss the project and answer your queries, at your convenience.
           </p>
 
           {isDone ? (
@@ -609,8 +620,8 @@ function PropertyDemoFooterCta({ property, projectNamePlain }: { property: Prope
               className="mt-4 text-sm leading-relaxed text-white/80 sm:text-base md:text-lg"
               style={{ fontFamily: "Poppins, sans-serif" }}
             >
-              Download the brochure or book time with us — we coordinate site visits, decode the builder sheet with you,
-              and place this project in context against other options that match your brief.
+              Download the brochure or speak with our team. We can arrange a site visit, help you understand the
+              builder&apos;s details and compare the project with other options that suit your requirements.
             </p>
             <div
               className={
@@ -679,6 +690,13 @@ export default function PropertyDemoLayout({
   }, [property.amenities]);
 
   const exploreHref = property.locationSlug ? `/properties-in-${property.locationSlug}` : "/properties";
+  const exploreLocationLabel = property.locationSlug
+    ? property.locationSlug
+        .split("-")
+        .filter(Boolean)
+        .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+        .join(" ")
+    : "this area";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -737,12 +755,21 @@ export default function PropertyDemoLayout({
               <div className="min-w-0 w-full">
                 {property.projectSnapshot && property.projectSnapshot.length > 0 ? (
                   <section className="mb-12 sm:mb-16 md:mb-24" aria-labelledby="snapshot-h2">
-                    <SectionHeading id="snapshot-h2" icon={Home} title="Project snapshot" />
+                    <SectionHeading
+                      id="snapshot-h2"
+                      icon={Home}
+                      title={
+                        <>
+                          <span className="block">{projectNamePlain}</span>
+                          <span className="block">Project Snapshot</span>
+                        </>
+                      }
+                    />
                     <ul className="grid w-full gap-3 sm:grid-cols-2" role="list">
                       {property.projectSnapshot.map((item, idx) => (
                         <li
                           key={`${idx}-${item.slice(0, 48)}`}
-                          className="flex gap-3 rounded-xl border border-gray-200 bg-white px-4 py-4 text-left text-sm font-semibold leading-snug text-gray-900 shadow-sm"
+                          className="flex gap-3 rounded-xl border border-gray-200 bg-white px-4 py-4 text-left text-sm font-normal leading-snug text-gray-900 shadow-sm"
                           style={{ fontFamily: "Poppins, sans-serif" }}
                         >
                           <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#CBB27A]" aria-hidden />
@@ -758,8 +785,13 @@ export default function PropertyDemoLayout({
                     <SectionHeading
                       id="project-gallery-h2"
                       icon={ImageIcon}
-                      title={formatProjectGalleryHeading(projectNamePlain)}
-                      subtitle="Elevation, interiors, and lifestyle views — explore the project before your site visit."
+                      title={
+                        <>
+                          <span className="block">{projectNamePlain}</span>
+                          <span className="block">Project Gallery</span>
+                        </>
+                      }
+                      subtitle="Explore the project's elevation, interiors and lifestyle features before planning your site visit."
                     />
                     <div className="w-full">
                       <SobhaRivanaGallery
@@ -788,7 +820,7 @@ export default function PropertyDemoLayout({
                       {whyPoints.map((line, idx) => (
                         <li
                           key={`${idx}-${line.slice(0, 48)}`}
-                          className="rounded-2xl border border-gray-200 bg-gray-50/80 px-5 py-4 text-left text-sm font-semibold leading-relaxed text-gray-900 sm:text-base"
+                          className="rounded-2xl border border-gray-200 bg-gray-50/80 px-5 py-4 text-left text-sm font-normal leading-relaxed text-gray-900"
                           style={{ fontFamily: "Poppins, sans-serif" }}
                         >
                           {line}
@@ -796,11 +828,11 @@ export default function PropertyDemoLayout({
                       ))}
                     </ul>
                     <p className="mt-8 max-w-3xl text-left text-sm text-gray-600">
-                      Explore complementary projects in{" "}
+                      Explore other projects in{" "}
                       <Link href={exploreHref} className="font-semibold text-[#CBB27A] hover:underline">
-                        this area
+                        {exploreLocationLabel}
                       </Link>{" "}
-                      — we shortlist what actually fits your brief.
+                      and find options that match your budget and requirements.
                     </p>
                   </section>
                 ) : null}
@@ -820,7 +852,12 @@ export default function PropertyDemoLayout({
                     <SectionHeading
                       id="floor-plans-h2"
                       icon={Layers}
-                      title="Floor Plan and Site Layouts"
+                      title={
+                        <>
+                          <span className="block">{projectNamePlain}</span>
+                          <span className="block">Floor Plan and Site Layouts</span>
+                        </>
+                      }
                     />
                     <div className="w-full">
                       <FloorPlansSection
@@ -834,7 +871,16 @@ export default function PropertyDemoLayout({
 
                 {amenitiesToShow.length > 0 ? (
                   <section className="mb-12 sm:mb-16 md:mb-24" aria-labelledby="amenities-h2">
-                    <SectionHeading id="amenities-h2" icon={Sparkles} title="Key amenities" />
+                    <SectionHeading
+                      id="amenities-h2"
+                      icon={Sparkles}
+                      title={
+                        <>
+                          <span className="block">{projectNamePlain}</span>
+                          <span className="block">Key Amenities</span>
+                        </>
+                      }
+                    />
                     <div className="grid w-full grid-cols-2 gap-4 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
                       {amenitiesToShow.map((label) => (
                         <div
@@ -865,7 +911,16 @@ export default function PropertyDemoLayout({
 
                 {property.locationAdvantage && property.locationAdvantage.length > 0 ? (
                   <section className="mb-12 sm:mb-16 md:mb-24" aria-labelledby="location-advantage-h2">
-                    <SectionHeading id="location-advantage-h2" icon={MapPin} title="Location advantage" />
+                    <SectionHeading
+                      id="location-advantage-h2"
+                      icon={MapPin}
+                      title={
+                        <>
+                          <span className="block">{projectNamePlain}</span>
+                          <span className="block">Location Advantage</span>
+                        </>
+                      }
+                    />
                     <ul
                       className="grid w-full grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
                       role="list"

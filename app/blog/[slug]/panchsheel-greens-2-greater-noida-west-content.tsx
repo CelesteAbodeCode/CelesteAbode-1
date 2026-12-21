@@ -19,8 +19,8 @@ import {
 import { SobhaRivanaFaqAccordion } from "./sobha-rivana-faq-accordion";
 import { PanchsheelGreens2PhotoGallery } from "./panchsheel-greens-2-photo-gallery";
 
-/** Canonical property page: celesteabode.com/properties-in-greater-noida/panchsheel-greens-ii */
-const PROJECT_PAGE = "/properties-in-greater-noida/panchsheel-greens-ii";
+/** Canonical property page: celesteabode.com/properties-in-greater-noida-west/panchsheel-greens-ii */
+const PROJECT_PAGE = "/properties-in-greater-noida-west/panchsheel-greens-ii";
 
 const LINK_CLASS = "text-[#CBB27A] font-semibold hover:underline underline-offset-2";
 

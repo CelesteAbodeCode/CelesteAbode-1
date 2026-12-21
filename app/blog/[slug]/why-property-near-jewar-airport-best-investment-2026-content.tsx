@@ -12,7 +12,7 @@ const ACE_VERDE = "/properties-in-yamuna-expressway/ace-verde-sector-22a-yamuna-
 const ACE_TERRA = "/properties-in-yamuna-expressway/ace-terra-sector-22d-yeida";
 const ELITE_X = "/properties-in-yamuna-expressway/elite-x";
 const GAUR_CHRYSALIS = "/properties-in-yamuna-expressway/gaur-chrysalis-sector-22d-yeida";
-const GODREJ_MAJESTY = "/properties-in-greater-noida/godrej-majesty";
+const GODREJ_MAJESTY = "/properties-in-greater-noida-west/godrej-majesty";
 const IRISH_ETA = "/properties-in-greater-noida/irish-eta-1-greater-noida";
 const ACE_SECTOR_150 = "/properties-in-noida/ace-sector-150-noida";
 

@@ -165,7 +165,7 @@ export function SobhaRivanaStickySidebar({ idPrefix = "demo" }: { idPrefix?: str
           <p className="text-xs font-semibold uppercase tracking-wider text-[#CBB27A]/90">Sobha Rivana</p>
           <h3 className="mt-2 text-lg font-bold leading-snug text-white">We&apos;d be happy to call you</h3>
           <p className="mt-2 text-sm leading-relaxed text-gray-400">
-            Share your name and number below. An advisor will reach out with clear, honest guidance on Rivana — at your pace, without pressure.
+            Share your name and contact number below. Our advisor will connect with you to discuss the project and answer your queries, at your convenience.
           </p>
 
           {isDone ? (

@@ -297,7 +297,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             </div>
             <p className="mb-4">
               <Link
-                href="/properties-in-greater-noida/eternia-residences"
+                href="/properties-in-greater-noida-west/eternia-residences"
                 className="text-[#CBB27A] font-semibold hover:underline"
               >
                 Eternia Residences
@@ -316,7 +316,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             <p>
               You can review{" "}
               <Link
-                href="/properties-in-greater-noida/eternia-residences"
+                href="/properties-in-greater-noida-west/eternia-residences"
                 className="text-[#CBB27A] font-semibold hover:underline"
               >
                 Eternia Residences
@@ -347,7 +347,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             </div>
             <p className="mb-4">
               <Link
-                href="/properties-in-greater-noida/crc-joyous"
+                href="/properties-in-greater-noida-west/crc-joyous"
                 className="text-[#CBB27A] font-semibold hover:underline"
               >
                 CRC Joyous
@@ -364,7 +364,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             </ul>
             <p>
               If you want to compare{" "}
-              <Link href="/properties-in-greater-noida/crc-joyous" className="text-[#CBB27A] font-semibold hover:underline">
+              <Link href="/properties-in-greater-noida-west/crc-joyous" className="text-[#CBB27A] font-semibold hover:underline">
                 CRC Joyous Greater Noida West
               </Link>{" "}
               with other similar communities, browsing{" "}
@@ -393,7 +393,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             </div>
             <p className="mb-4">
               <Link
-                href="/properties-in-greater-noida/renox-thrive"
+                href="/properties-in-greater-noida-west/renox-thrive"
                 className="text-[#CBB27A] font-semibold hover:underline"
               >
                 Renox Thrive
@@ -410,7 +410,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             </ul>
             <p>
               We usually suggest that buyers compare{" "}
-              <Link href="/properties-in-greater-noida/renox-thrive" className="text-[#CBB27A] font-semibold hover:underline">
+              <Link href="/properties-in-greater-noida-west/renox-thrive" className="text-[#CBB27A] font-semibold hover:underline">
                 Renox Thrive Sector 10
               </Link>{" "}
               against at least two or three other{" "}
@@ -440,7 +440,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             <p className="mb-4">
               Sector 12 Greater Noida West has become one of the better recognised addresses in the belt, thanks to new
               launches and improving infrastructure.{" "}
-              <Link href="/properties-in-greater-noida/vvip" className="text-[#CBB27A] font-semibold hover:underline">
+              <Link href="/properties-in-greater-noida-west/vvip" className="text-[#CBB27A] font-semibold hover:underline">
                 VVIP Sector 12
               </Link>{" "}
               is positioned as a premium choice for buyers
@@ -455,7 +455,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             </ul>
             <p>
               You can keep{" "}
-              <Link href="/properties-in-greater-noida/vvip" className="text-[#CBB27A] font-semibold hover:underline">
+              <Link href="/properties-in-greater-noida-west/vvip" className="text-[#CBB27A] font-semibold hover:underline">
                 VVIP Sector 12 Greater Noida West
               </Link>{" "}
               alongside other{" "}
@@ -538,7 +538,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             </div>
             <p className="mb-4">
               <Link
-                href="/properties-in-greater-noida/irish-platinum"
+                href="/properties-in-greater-noida-west/irish-platinum"
                 className="text-[#CBB27A] font-semibold hover:underline"
               >
                 Irish Platinum
@@ -556,7 +556,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             <p>
               You can compare this with similar launches through{" "}
               <Link
-                href="/properties-in-greater-noida/irish-platinum"
+                href="/properties-in-greater-noida-west/irish-platinum"
                 className="text-[#CBB27A] font-semibold hover:underline"
               >
                 Irish Platinum

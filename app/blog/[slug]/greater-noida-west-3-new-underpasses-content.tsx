@@ -5,12 +5,12 @@ import { SobhaRivanaFaqAccordion } from "./sobha-rivana-faq-accordion";
 
 const CONSULT = "/request-a-free-consultation";
 const PROPERTIES_GN = "/properties-in-greater-noida";
-const SOBHA_RIVANA = "/properties-in-greater-noida/sobha-rivana";
-const ATS_DESTINAIRE = "/properties-in-greater-noida/ats-destinaire-sector-1-greater-noida-west";
-const NIRALA_TRIO = "/properties-in-greater-noida/nirala-trio-sector-2-greater-noida-west";
-const ELDECO_LA_VIDA = "/properties-in-greater-noida/eldeco-la-vida-bella-sector-12-greater-noida-west";
-const NIRALA_ESTATE = "/properties-in-greater-noida/nirala-estate-techzone-4-greater-noida-west";
-const PANCHSHEEL_GREENS_2 = "/properties-in-greater-noida/panchsheel-greens-ii";
+const SOBHA_RIVANA = "/properties-in-greater-noida-west/sobha-rivana";
+const ATS_DESTINAIRE = "/properties-in-greater-noida-west/ats-destinaire-sector-1-greater-noida-west";
+const NIRALA_TRIO = "/properties-in-greater-noida-west/nirala-trio-sector-2-greater-noida-west";
+const ELDECO_LA_VIDA = "/properties-in-greater-noida-west/eldeco-la-vida-bella-sector-12-greater-noida-west";
+const NIRALA_ESTATE = "/properties-in-greater-noida-west/nirala-estate-techzone-4-greater-noida-west";
+const PANCHSHEEL_GREENS_2 = "/properties-in-greater-noida-west/panchsheel-greens-ii";
 
 const ARTICLE_FOLDER =
   "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/BLOG%3A%20Greater%20Noida%20West%20to%20Get%203%20New%20Underpasses";

@@ -18,7 +18,7 @@ const SMART_WORLD_ELIE_SAAB = "/properties-in-noida/smart-world-elie-saab-reside
 const SMART_WORLD_LE_COURTYARD = "/properties-in-noida/smart-world-le-courtyard";
 const JACOB_AND_CO = "/properties-in-noida/jacob-and-co";
 const ACE_VERDE_YE = "/properties-in-yamuna-expressway/ace-verde-sector-22a-yamuna-expressway";
-const GODREJ_MAJESTY = "/properties-in-greater-noida/godrej-majesty";
+const GODREJ_MAJESTY = "/properties-in-greater-noida-west/godrej-majesty";
 
 const NOIDA_EXPRESSWAY_INSTAGRAM_POST =
   "https://www.instagram.com/p/Dbqjbk7T238/?utm_source=ig_embed&utm_campaign=loading";

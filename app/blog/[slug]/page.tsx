@@ -1511,7 +1511,7 @@ export default async function BlogPostPage({
                       <div className="mb-6 flex w-full justify-end px-1 sm:px-2">
                         <div className="inline-grid w-max max-w-full grid-cols-1 justify-items-stretch gap-3 self-end sm:flex sm:w-auto sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-end">
                           <Link
-                            href="/properties-in-greater-noida/panchsheel-greens-ii"
+                            href="/properties-in-greater-noida-west/panchsheel-greens-ii"
                             className="inline-flex w-full min-w-0 items-center justify-center rounded-lg bg-[#CBB27A] px-5 py-2.5 text-center text-sm font-semibold text-[#0f1112] transition-colors hover:bg-[#b9a56f] font-poppins sm:inline-flex sm:w-auto"
                           >
                             View Panchsheel Greens-II

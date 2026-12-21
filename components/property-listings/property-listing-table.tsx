@@ -398,7 +398,7 @@ function PropertyInventoryCard({
                   >
                     <Link
                       href={href}
-                      className="hover:text-slate-700 hover:underline [overflow-wrap:anywhere]"
+                      className="hover:text-slate-700 hover:underline break-words"
                     >
                       {first.projectName}
                     </Link>
