@@ -101,7 +101,7 @@ function ConcealedFloorPlanCard({ label, variant }: { label: string; variant: nu
           {label} size
         </p>
         <p
-          className="text-sm font-semibold leading-snug text-black sm:text-base"
+          className="text-sm font-normal leading-snug text-black"
           style={{ fontFamily: "Poppins, sans-serif" }}
         >
           To be revealed after launch
@@ -203,7 +203,7 @@ export function PerigonVasundharaPage() {
                       ) : (
                         <li
                           key={item.text}
-                          className="flex gap-3 rounded-xl border border-gray-200 bg-white px-4 py-4 text-left text-sm font-semibold leading-snug text-gray-900 shadow-sm"
+                          className="flex gap-3 rounded-xl border border-gray-200 bg-white px-4 py-4 text-left text-sm font-normal leading-snug text-gray-900 shadow-sm"
                           style={{ fontFamily: "Poppins, sans-serif" }}
                         >
                           <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#CBB27A]" aria-hidden />

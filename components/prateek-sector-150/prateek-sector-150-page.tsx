@@ -125,7 +125,7 @@ function ConcealedFloorPlanCard({ label, variant }: { label: string; variant: nu
           {label} size
         </p>
         <p
-          className="text-sm font-semibold leading-snug text-black sm:text-base"
+          className="text-sm font-normal leading-snug text-black"
           style={{ fontFamily: "Poppins, sans-serif" }}
         >
           To be revealed after launch
@@ -227,7 +227,7 @@ export function PrateekSector150Page() {
                       ) : (
                         <li
                           key={item.text}
-                          className="flex gap-3 rounded-xl border border-gray-200 bg-white px-4 py-4 text-left text-sm font-semibold leading-snug text-gray-900 shadow-sm"
+                          className="flex gap-3 rounded-xl border border-gray-200 bg-white px-4 py-4 text-left text-sm font-normal leading-snug text-gray-900 shadow-sm"
                           style={{ fontFamily: "Poppins, sans-serif" }}
                         >
                           <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#CBB27A]" aria-hidden />
@@ -280,7 +280,7 @@ export function PrateekSector150Page() {
                     {PRATEEK_FACTS.map((line) => (
                       <li
                         key={line}
-                        className="rounded-2xl border border-gray-200 bg-gray-50/80 px-5 py-4 text-left text-sm font-semibold leading-relaxed text-gray-900 sm:text-base"
+                        className="rounded-2xl border border-gray-200 bg-gray-50/80 px-5 py-4 text-left text-sm font-normal leading-relaxed text-gray-900"
                         style={{ fontFamily: "Poppins, sans-serif" }}
                       >
                         {line}
