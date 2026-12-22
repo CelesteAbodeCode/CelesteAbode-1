@@ -14,9 +14,9 @@ const heroAbs = RAMYUG_SIDDHARTH_VIHAR_HERO_IMAGE.startsWith("http")
   : `${site}${RAMYUG_SIDDHARTH_VIHAR_HERO_IMAGE}`;
 
 export const metadata: Metadata = {
-  title: `${RAMYUG_SIDDHARTH_VIHAR_PROJECT_NAME} | 2 & 3 BHK Pre-Launch | Celeste Abode`,
+  title: "Ramyug Siddharth Vihar: 2 & 3 BHK From Rs 7,999/sq ft",
   description:
-    "Ramyug Builders pre-launch in Siddharth Vihar, Ghaziabad. 2 and 3 BHK. From Rs 7,999/sq ft. EOI from Rs 7 Lakh. RERA awaited.",
+    "EOI is open on Ramyug Siddharth Vihar. Pre-launch 2 and 3 BHK in Ghaziabad from Rs 7,999/sq ft. EOI from Rs 7 Lakh. See the brief before RERA.",
   keywords: [
     "Ramyug Siddharth Vihar",
     "Ramyug Builders Ghaziabad",
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${site}${path}` },
   openGraph: {
-    title: `${RAMYUG_SIDDHARTH_VIHAR_PROJECT_NAME} | 2 & 3 BHK in Siddharth Vihar`,
+    title: "Ramyug Siddharth Vihar: 2 & 3 BHK From Rs 7,999/sq ft",
     description:
-      "Ramyug Builders pre-launch in Siddharth Vihar, Ghaziabad. 2 and 3 BHK from Rs 7,999/sq ft. EOI open. RERA awaited.",
+      "EOI is open on Ramyug Siddharth Vihar. Pre-launch 2 and 3 BHK from Rs 7,999/sq ft. EOI from Rs 7 Lakh.",
     url: `${site}${path}`,
     siteName: "Celeste Abode",
     locale: "en_IN",
@@ -44,9 +44,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${RAMYUG_SIDDHARTH_VIHAR_PROJECT_NAME} | Siddharth Vihar, Ghaziabad`,
+    title: "Ramyug Siddharth Vihar: 2 & 3 BHK From Rs 7,999/sq ft",
     description:
-      "2 and 3 BHK pre-launch in Siddharth Vihar from Rs 7,999/sq ft. EOI from Rs 7 Lakh. RERA awaited.",
+      "2 and 3 BHK pre-launch in Siddharth Vihar from Rs 7,999/sq ft. EOI from Rs 7 Lakh.",
     images: [heroAbs],
   },
 };

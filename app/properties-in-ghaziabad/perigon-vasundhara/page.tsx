@@ -13,9 +13,9 @@ const heroAbs = PERIGON_VASUNDHARA_HERO_IMAGE.startsWith("http")
   : `${site}${PERIGON_VASUNDHARA_HERO_IMAGE}`;
 
 export const metadata: Metadata = {
-  title: `${PERIGON_VASUNDHARA_PROJECT_NAME} Ghaziabad - Pre-Launch 3 & 4 BHK | Celeste Abode`,
+  title: "Perigon Vasundhara: 3 & 4 BHK From Rs 8,999/sq ft",
   description:
-    "Perigon Vasundhara in Sector 4, Ghaziabad. Pre-launch 3 and 4 BHK from Rs 8,999/sq ft. EOI open. Official name and RERA awaited. Celeste Abode advisory.",
+    "Pre-launch 3 and 4 BHK in Sector 4, Vasundhara from Rs 8,999/sq ft. EOI open. See the Vasundhara brief, price and what is still pending RERA.",
   keywords: [
     "Perigon Vasundhara",
     "Perigon Vasundhara Ghaziabad",
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${site}${path}` },
   openGraph: {
-    title: `${PERIGON_VASUNDHARA_PROJECT_NAME} | Pre-Launch in Sector 4 Vasundhara`,
+    title: "Perigon Vasundhara: 3 & 4 BHK From Rs 8,999/sq ft",
     description:
-      "3 and 4 BHK high-rise in Vasundhara, Ghaziabad. Pre-launch BSP from Rs 8,999/sq ft. EOI open.",
+      "Pre-launch 3 and 4 BHK in Vasundhara from Rs 8,999/sq ft. EOI open.",
     url: `${site}${path}`,
     siteName: "Celeste Abode",
     locale: "en_IN",
@@ -44,8 +44,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${PERIGON_VASUNDHARA_PROJECT_NAME} | Pre-Launch`,
-    description: "Sector 4, Vasundhara, Ghaziabad. Pre-launch BSP Rs 8,999/sq ft. EOI open.",
+    title: "Perigon Vasundhara: 3 & 4 BHK From Rs 8,999/sq ft",
+    description: "Sector 4, Vasundhara. Pre-launch BSP Rs 8,999/sq ft. EOI open.",
     images: [heroAbs],
   },
 };

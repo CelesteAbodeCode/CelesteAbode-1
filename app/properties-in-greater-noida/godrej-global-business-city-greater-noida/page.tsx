@@ -13,9 +13,9 @@ const heroAbs = GODREJ_DMIC_HERO_IMAGE.startsWith("http")
   : `${site}${GODREJ_DMIC_HERO_IMAGE}`;
 
 export const metadata: Metadata = {
-  title: `${GODREJ_DMIC_PROJECT_NAME} - Pre-Launch 1, 2 & 3 BHK | Celeste Abode`,
+  title: "Godrej Global Business City: Pre-Launch From Rs 1.35 Cr",
   description:
-    "Godrej Global Business City. Pre-launch in DMIC Greater Noida. 1, 2 and 3 BHK from Rs 1.35 Cr. EOI registration open. Celeste Abode advisory.",
+    "Godrej pre-launch in DMIC Greater Noida. 1, 2 and 3 BHK from Rs 1.35 Cr. EOI registration open. See configurations, price and location before launch.",
   keywords: [
     "Godrej Global Business City",
     "Godrej Properties Greater Noida pre launch",
@@ -25,9 +25,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${site}${path}` },
   openGraph: {
-    title: `${GODREJ_DMIC_PROJECT_NAME} | Pre-Launch in DMIC Greater Noida`,
+    title: "Godrej Global Business City: Pre-Launch From Rs 1.35 Cr",
     description:
-      "23.2-acre Godrej Properties residential parcel in DMIC Greater Noida. 1, 2 and 3 BHK. EOI from Rs 1.35 Cr.",
+      "Godrej pre-launch in DMIC Greater Noida. 1, 2 and 3 BHK from Rs 1.35 Cr. EOI open.",
     url: `${site}${path}`,
     siteName: "Celeste Abode",
     locale: "en_IN",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${GODREJ_DMIC_PROJECT_NAME} | Pre-Launch`,
+    title: "Godrej Global Business City: Pre-Launch From Rs 1.35 Cr",
     description: "DMIC Greater Noida. 1, 2 and 3 BHK from Rs 1.35 Cr. EOI open.",
     images: [heroAbs],
   },

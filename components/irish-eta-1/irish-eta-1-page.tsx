@@ -31,7 +31,7 @@ import { IrishEta1MapEmbed, IrishEta1StickySidebar } from "./irish-eta-1-sticky-
 const PROJECT_NAME = IRISH_ETA_1_PROJECT_NAME;
 
 const IRISH_FACTS = [
-  "Irish Infrastructure Group — residential developer active in Greater Noida and Greater Noida West.",
+  "Irish Infrastructure Group, a residential developer active in Greater Noida and Greater Noida West.",
   "Known for Irish Pearls / Irish Platinum corridor projects in the Noida Extension belt.",
   `New pre-launch in ${IRISH_ETA_1_SECTOR_LABEL} with only 4 towers.`,
   "Early inventory priced for first movers before wider public booking.",
@@ -69,7 +69,7 @@ const HIGHLIGHTS = [
 const LOCATION_ADVANTAGE: { label: string; text: string; icon: LucideIcon }[] = [
   {
     label: IRISH_ETA_1_SECTOR_NAME,
-    text: `${IRISH_ETA_1_SECTOR_LABEL}, Greater Noida — planned residential belt (as marketed)`,
+    text: `${IRISH_ETA_1_SECTOR_LABEL}, Greater Noida, planned residential belt (as marketed)`,
     icon: MapPin,
   },
   {
@@ -224,7 +224,7 @@ export function IrishEta1Page() {
                       Limited early inventory. First 80–100 flats open at pre-launch BSP
                     </li>
                     <li className="rounded-2xl border border-gray-200 bg-white px-5 py-5 text-sm font-semibold leading-relaxed text-gray-900 shadow-sm">
-                      Next demand after about 2 years* — structured for staged payments
+                      Next demand after about 2 years*, structured for staged payments
                     </li>
                   </ul>
                 </section>
@@ -238,7 +238,7 @@ export function IrishEta1Page() {
                     id="why-irish-h2"
                     icon={Building2}
                     title="Why Irish Group?"
-                    subtitle={`Residential developer active across Greater Noida West — now launching in ${IRISH_ETA_1_SECTOR_LABEL}.`}
+                    subtitle={`Residential developer active across Greater Noida West, now launching in ${IRISH_ETA_1_SECTOR_LABEL}.`}
                   />
                   <ul className="grid w-full grid-cols-1 gap-4 sm:grid-cols-2" role="list">
                     {IRISH_FACTS.map((line) => (

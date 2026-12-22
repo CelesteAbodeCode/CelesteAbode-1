@@ -199,7 +199,7 @@ export function FusionVasundharaStickySidebar({
 
           {isDone ? (
             <div className="mt-5 rounded-xl border border-[#CBB27A]/30 bg-[#CBB27A]/10 px-4 py-4 text-center text-sm text-white">
-              Thank you — we&apos;ll be in touch soon.
+              Thank you. We&apos;ll be in touch soon.
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="mt-4 space-y-3">

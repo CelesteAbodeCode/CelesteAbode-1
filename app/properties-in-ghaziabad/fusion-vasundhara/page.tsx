@@ -5,14 +5,14 @@ import { FusionVasundharaPage } from "@/components/fusion-vasundhara/fusion-vasu
 const site = process.env.NEXT_PUBLIC_SITE_URL || "https://www.celesteabode.com";
 
 export const metadata: Metadata = {
-  title: "Fusion Vasundhara Ghaziabad - Pre-Launch 3/3.5/4 BHK | Celeste Abode",
+  title: "Fusion Vasundhara: 3, 3.5 & 4 BHK Pre-Launch Ghaziabad",
   description:
-    "Fusion Vasundhara in Sector 7, Vasundhara Ghaziabad - pre-launch premium apartments with 3, 3.5 and 4 BHK formats. Get brochure support, pricing guidance, and location insights from Celeste Abode.",
+    "Fusion Vasundhara pre-launch in Sector 7. 3, 3.5 and 4 BHK from about Rs 8,945/sq ft. 3 BHK from about Rs 1.48 Cr. See price, EOI and location.",
   alternates: { canonical: `${site}/properties-in-ghaziabad/fusion-vasundhara` },
   openGraph: {
-    title: "Fusion Vasundhara Ghaziabad - Pre-Launch Apartments",
+    title: "Fusion Vasundhara: 3, 3.5 & 4 BHK Pre-Launch Ghaziabad",
     description:
-      "Explore Fusion Vasundhara project snapshot, amenities, location advantage, and consultancy-led guidance for serious buyers in Ghaziabad.",
+      "Fusion Vasundhara pre-launch in Sector 7. 3, 3.5 and 4 BHK. See price, EOI and location.",
     url: `${site}/properties-in-ghaziabad/fusion-vasundhara`,
     siteName: "Celeste Abode",
     locale: "en_IN",
@@ -28,6 +28,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    title: "Fusion Vasundhara: 3, 3.5 & 4 BHK Pre-Launch Ghaziabad",
+    description: "Sector 7 pre-launch. 3, 3.5 and 4 BHK from about Rs 8,945/sq ft.",
     images: [FUSION_VASUNDHARA_HERO_IMAGE],
   },
 };

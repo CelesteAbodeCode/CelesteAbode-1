@@ -48,12 +48,12 @@ export function AvsNh24Hero() {
           priority
           unoptimized
         />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#141816]/80 via-[#141816]/20 to-black/10" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#141816]/90 via-[#141816]/40 to-black/25" />
       </div>
 
       <div className="pointer-events-none relative z-10 flex min-h-svh flex-col">
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-transparent" />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/65 via-black/20 to-transparent" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/15" />
 
         <div className="relative flex min-h-0 flex-1 flex-col px-4 pb-10 pt-[calc(var(--site-header-total,6rem)+0.75rem)] sm:px-6 sm:pb-12 sm:pt-[calc(7rem+var(--site-banner-h,0px))] md:px-10 lg:px-14">
           <div className="pointer-events-auto w-full text-left">

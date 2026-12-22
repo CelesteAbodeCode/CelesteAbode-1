@@ -14,9 +14,9 @@ const heroAbs = PRESTIGE_SECTOR_150_HERO_IMAGE.startsWith("http")
   : `${site}${PRESTIGE_SECTOR_150_HERO_IMAGE}`;
 
 export const metadata: Metadata = {
-  title: `${PRESTIGE_SECTOR_150_PROJECT_NAME} - Pre-Launch 2, 3 & 4 BHK | Celeste Abode`,
+  title: "Prestige Sector 150 Noida: Pre-Launch 2, 3 & 4 BHK",
   description:
-    "Prestige Group pre-launch in Sector 150, Noida, on the Noida Expressway. 2, 3 and 4 BHK from about 1,300 to 3,250 sq ft. Expected Rs 18,500/sq ft. Official name and RERA awaited. Celeste Abode advisory.",
+    "Prestige Group pre-launch on Noida Expressway. 2, 3 and 4 BHK in Sector 150. Expected Rs 18,500/sq ft. See sizes, price notes and what is still awaited.",
   keywords: [
     "Prestige Sector 150 Noida",
     "Prestige Group Noida",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${site}${path}` },
   openGraph: {
-    title: `${PRESTIGE_SECTOR_150_PROJECT_NAME} | Pre-Launch on Noida Expressway`,
+    title: "Prestige Sector 150 Noida: Pre-Launch 2, 3 & 4 BHK",
     description:
-      "2, 3 and 4 BHK in Sector 150. Expected Rs 18,500/sq ft. RERA and payment plan awaited.",
+      "Prestige pre-launch in Sector 150. 2, 3 and 4 BHK. Expected Rs 18,500/sq ft. See the current brief.",
     url: `${site}${path}`,
     siteName: "Celeste Abode",
     locale: "en_IN",
@@ -46,8 +46,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${PRESTIGE_SECTOR_150_PROJECT_NAME} | Pre-Launch`,
-    description: "Sector 150, Noida Expressway. 2, 3 and 4 BHK. Expected Rs 18,500/sq ft. RERA awaited.",
+    title: "Prestige Sector 150 Noida: Pre-Launch 2, 3 & 4 BHK",
+    description: "Sector 150 pre-launch. 2, 3 and 4 BHK. Expected Rs 18,500/sq ft.",
     images: [heroAbs],
   },
 };

@@ -14,9 +14,9 @@ const heroAbs = AVS_NH24_HERO_IMAGE.startsWith("http")
   : `${site}${AVS_NH24_HERO_IMAGE}`;
 
 export const metadata: Metadata = {
-  title: `${AVS_NH24_PROJECT_NAME} | 3 & 4 BHK in Ghaziabad | Celeste Abode`,
+  title: "AVS NH-24 Ghaziabad: 3 & 4 BHK From Rs 5,999/sq ft",
   description:
-    "3 and 4 BHK on NH-24, Ghaziabad. From Rs 5,999/sq ft. EOI from Rs 5 Lakh.",
+    "Pre-launch 3 and 4 BHK on NH-24, Ghaziabad from Rs 5,999/sq ft. EOI from Rs 5 Lakh. See the current price, EOI window and project brief.",
   keywords: [
     "AVS Group Pre Launch",
     "3 BHK NH-24 Ghaziabad",
@@ -25,9 +25,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${site}${path}` },
   openGraph: {
-    title: `${AVS_NH24_PROJECT_NAME} | 3 & 4 BHK on NH-24, Ghaziabad`,
+    title: "AVS NH-24 Ghaziabad: 3 & 4 BHK From Rs 5,999/sq ft",
     description:
-      "3 and 4 BHK on NH-24, Ghaziabad. From Rs 5,999/sq ft. EOI from Rs 5 Lakh.",
+      "Pre-launch 3 and 4 BHK on NH-24 from Rs 5,999/sq ft. EOI from Rs 5 Lakh.",
     url: `${site}${path}`,
     siteName: "Celeste Abode",
     locale: "en_IN",
@@ -43,8 +43,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${AVS_NH24_PROJECT_NAME} | NH-24, Ghaziabad`,
-    description: "Crossing Republik, NH-24, Ghaziabad. 3 and 4 BHK from Rs 5,999/sq ft. EOI from Rs 5 Lakh.",
+    title: "AVS NH-24 Ghaziabad: 3 & 4 BHK From Rs 5,999/sq ft",
+    description: "3 and 4 BHK on NH-24 from Rs 5,999/sq ft. EOI from Rs 5 Lakh.",
     images: [heroAbs],
   },
 };

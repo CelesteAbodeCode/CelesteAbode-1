@@ -5,14 +5,14 @@ import { AceParkway20Page } from "@/components/ace-parkway-2-0/ace-parkway-2-0-p
 const site = process.env.NEXT_PUBLIC_SITE_URL || "https://www.celesteabode.com";
 
 export const metadata: Metadata = {
-  title: `${ACE_SECTOR_150_PROJECT_NAME} - Pre-Launch Ultra-Luxury 3/4/4.5 BHK | Celeste Abode`,
+  title: "Ace Sector 150 Noida: Ultra-Luxury Pre-Launch From Rs 16,995",
   description:
-    `ACE Group pre-launch in Sector 150, Noida. Ultra-luxury 3, 4 and 4.5 BHK homes from Rs 16,995/sq ft. EOI open. Brochure and allotment guidance from Celeste Abode.`,
+    "ACE Group pre-launch in Sector 150. Ultra-luxury 3, 4 and 4.5 BHK from Rs 16,995/sq ft. EOI open. See towers, club and early allotment notes.",
   alternates: { canonical: `${site}/properties-in-noida/${ACE_SECTOR_150_SLUG}` },
   openGraph: {
-    title: `${ACE_SECTOR_150_PROJECT_NAME} | Pre-Launch Ultra-Luxury in Sector 150, Noida`,
+    title: "Ace Sector 150 Noida: Ultra-Luxury Pre-Launch From Rs 16,995",
     description:
-      "Approx 790 residences across 15 acres. 11 towers, central green, grand clubhouse, and pre-launch BSP from Rs 16,995/sq ft.",
+      "About 790 residences across 15 acres. Pre-launch BSP from Rs 16,995/sq ft. EOI open.",
     url: `${site}/properties-in-noida/${ACE_SECTOR_150_SLUG}`,
     siteName: "Celeste Abode",
     locale: "en_IN",
@@ -30,6 +30,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    title: "Ace Sector 150 Noida: Ultra-Luxury Pre-Launch From Rs 16,995",
+    description: "3, 4 and 4.5 BHK from Rs 16,995/sq ft. EOI open in Sector 150.",
     images: [
       ACE_PARKWAY_2_0_HERO_IMAGE.startsWith("http")
         ? ACE_PARKWAY_2_0_HERO_IMAGE

@@ -11,6 +11,7 @@ const STATIC_PROPERTY_ROUTE_EXCEPTIONS = new Set([
   '/properties-in-ghaziabad/karyan-nh24-ghaziabad',
   '/properties-in-ghaziabad/avs-nh24-ghaziabad',
   '/properties-in-ghaziabad/ramyug-siddharth-vihar-ghaziabad',
+  '/properties-in-ghaziabad/t-and-t-indirapuram-ghaziabad',
   '/properties-in-noida/ace-sector-150-noida',
   '/properties-in-noida/prateek-sector-150-noida',
   '/properties-in-noida/prestige-sector-150-noida',
@@ -24,6 +25,8 @@ const PROPERTY_SLUG_REDIRECTS: Record<string, string> = {
   '/properties-in-noida/ace-parkway-2-0': '/properties-in-noida/ace-sector-150-noida',
   '/properties-in-greater-noida/godrej-dmic-greater-noida-gbc':
     '/properties-in-greater-noida/godrej-global-business-city-greater-noida',
+  '/properties-in-ghaziabad/tt-indirapuram-ghaziabad':
+    '/properties-in-ghaziabad/t-and-t-indirapuram-ghaziabad',
 };
 
 async function getVerifiedEmail(token: string | undefined): Promise<string | null> {

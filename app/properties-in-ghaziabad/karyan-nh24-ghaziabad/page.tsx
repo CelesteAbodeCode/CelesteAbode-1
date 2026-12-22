@@ -5,14 +5,14 @@ import { KaryanResidencesNh24Page } from "@/components/karyan-residences-nh24/ka
 const site = process.env.NEXT_PUBLIC_SITE_URL || "https://www.celesteabode.com";
 
 export const metadata: Metadata = {
-  title: `${KARYAN_NH24_PROJECT_NAME} - Pre-Launch 2 & 3 BHK | Celeste Abode`,
+  title: "Karyan NH-24 Ghaziabad: 2 & 3 BHK From Rs 6,400/sq ft",
   description:
-    "Karyan Group pre-launch on NH-24, Ghaziabad. 2, 2+Study and 3 BHK apartments with Mivan construction from Rs 6,400/sq ft. EOI Rs 5 Lakh, 25x4 payment plan. Brochure and allotment guidance from Celeste Abode.",
+    "Karyan pre-launch on NH-24. 2, 2+Study and 3 BHK from Rs 6,400/sq ft. EOI Rs 5 Lakh and 25x4 plan. See Mivan homes, price and payment plan.",
   alternates: { canonical: `${site}/properties-in-ghaziabad/${KARYAN_NH24_SLUG}` },
   openGraph: {
-    title: `${KARYAN_NH24_PROJECT_NAME} | Pre-Launch on NH-24, Ghaziabad`,
+    title: "Karyan NH-24 Ghaziabad: 2 & 3 BHK From Rs 6,400/sq ft",
     description:
-      "Early-mover opportunity: 10 towers across 8.5 acres, Mivan-built homes, luxury clubhouse, and pre-launch BSP from Rs 6,400/sq ft.",
+      "10 towers across 8.5 acres. Pre-launch BSP from Rs 6,400/sq ft. EOI Rs 5 Lakh.",
     url: `${site}/properties-in-ghaziabad/${KARYAN_NH24_SLUG}`,
     siteName: "Celeste Abode",
     locale: "en_IN",
@@ -28,6 +28,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    title: "Karyan NH-24 Ghaziabad: 2 & 3 BHK From Rs 6,400/sq ft",
+    description: "2, 2+Study and 3 BHK from Rs 6,400/sq ft. EOI Rs 5 Lakh.",
     images: [KARYAN_RESIDENCES_NH24_HERO_IMAGE],
   },
 };

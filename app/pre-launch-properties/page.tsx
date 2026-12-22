@@ -18,16 +18,16 @@ const SITE_URL = "https://www.celesteabode.com";
 const PAGE_URL = `${SITE_URL}/pre-launch-properties`;
 
 export const metadata: Metadata = {
-  title: "Pre-Launch Properties in NCR | Celeste Abode",
+  title: "Pre-Launch Properties in NCR: EOI Prices Before Public Launch",
   description:
-    "Explore curated pre-launch residential projects across Noida, Greater Noida, Yamuna Expressway, and Ghaziabad. EOI-stage developments with early pricing — separate from new launch listings.",
+    "See pre-launch homes in Noida, Greater Noida, Ghaziabad and Yamuna Expressway. Early EOI pricing, project briefs and buyer guidance from Celeste Abode.",
   keywords:
     "pre launch properties, pre launch apartments noida, pre launch ghaziabad, eoi properties ncr, yamuna expressway pre launch",
   authors: [{ name: "Celeste Abode" }],
   openGraph: {
-    title: "Pre-Launch Properties | Celeste Abode",
+    title: "Pre-Launch Properties in NCR: EOI Prices Before Public Launch",
     description:
-      "Curated pre-launch projects across NCR — EOI-stage developments with early allotment guidance from Celeste Abode.",
+      "See pre-launch homes across NCR. Early EOI pricing and project briefs from Celeste Abode.",
     url: PAGE_URL,
     siteName: "Celeste Abode",
     images: [
@@ -43,9 +43,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pre-Launch Properties | Celeste Abode",
+    title: "Pre-Launch Properties in NCR: EOI Prices Before Public Launch",
     description:
-      "Curated pre-launch projects across NCR — EOI-stage developments with early allotment guidance from Celeste Abode.",
+      "See pre-launch homes across NCR. Early EOI pricing and project briefs from Celeste Abode.",
     images: [ACE_PARKWAY_2_0_HERO_IMAGE],
     creator: "@celesteabode",
   },
@@ -86,7 +86,7 @@ export default async function PreLaunchPropertiesPage() {
                 sizes="100vw"
                 quality={90}
               />
-              <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/55 to-black/75" />
+              <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/65 to-black/85" />
               <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(203,178,122,0.12),transparent_65%)]" />
             </div>
 
@@ -115,8 +115,8 @@ export default async function PreLaunchPropertiesPage() {
                   Explore Pre-Launch Projects
                 </h2>
                 <p className="text-lg text-gray-600 max-w-2xl mx-auto font-poppins">
-                  Filter by location, property type, and configuration. Only pre-launch projects appear here —
-                  not new launch or under-construction listings from our main catalog.
+                  Filter by location, property type, and configuration. Only pre-launch projects appear here.
+                  New launch and under-construction listings stay on the main catalog.
                 </p>
               </div>
 

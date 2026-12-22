@@ -55,6 +55,15 @@ import {
   RAMYUG_SIDDHARTH_VIHAR_PROJECT_NAME,
   RAMYUG_SIDDHARTH_VIHAR_SLUG,
 } from "@/lib/ramyug-siddharth-vihar-assets";
+import {
+  TT_INDIRAPURAM_BROCHURE_PDF,
+  TT_INDIRAPURAM_LAYOUT_PDF,
+  TT_INDIRAPURAM_DEVELOPER,
+  TT_INDIRAPURAM_HERO_ALT,
+  TT_INDIRAPURAM_HERO_IMAGE,
+  TT_INDIRAPURAM_PROJECT_NAME,
+  TT_INDIRAPURAM_SLUG,
+} from "@/lib/tt-indirapuram-assets";
 
 const FUSION_VASUNDHARA_FEATURED: Property & { locationSlug: string } = {
   id: "featured-fusion-vasundhara",
@@ -87,9 +96,9 @@ const FUSION_VASUNDHARA_FEATURED: Property & { locationSlug: string } = {
   priceMax: null,
   priceUnit: "From Rs 8,945/sq ft*",
   seo: {
-    title: "Fusion Vasundhara Ghaziabad - Pre-Launch 3/3.5/4 BHK",
+    title: "Fusion Vasundhara: 3, 3.5 & 4 BHK Pre-Launch Ghaziabad",
     description:
-      "Fusion Vasundhara in Sector 7, Ghaziabad with premium 3, 3.5 and 4 BHK homes.",
+      "Fusion Vasundhara pre-launch in Sector 7. 3, 3.5 and 4 BHK from about Rs 8,945/sq ft. 3 BHK from about Rs 1.48 Cr.",
     keywords: "fusion vasundhara, ghaziabad, pre launch apartments",
     canonical: "/properties-in-ghaziabad/fusion-vasundhara",
   },
@@ -133,9 +142,9 @@ const KARYAN_RESIDENCES_NH24_FEATURED: Property & { locationSlug: string } = {
   priceMax: null,
   priceUnit: "From Rs 6,400/sq ft*",
   seo: {
-    title: "Karyan NH-24 Ghaziabad - Pre-Launch 2 & 3 BHK",
+    title: "Karyan NH-24 Ghaziabad: 2 & 3 BHK From Rs 6,400/sq ft",
     description:
-      "Karyan Group pre-launch on NH-24, Ghaziabad with 2, 2+Study and 3 BHK Mivan-built homes.",
+      "Karyan pre-launch on NH-24. 2, 2+Study and 3 BHK from Rs 6,400/sq ft. EOI Rs 5 Lakh and 25x4 plan.",
     keywords: "karyan nh24 ghaziabad, karyan group ghaziabad, nh-24 pre launch, 2 bhk ghaziabad",
     canonical: `/properties-in-ghaziabad/${KARYAN_NH24_SLUG}`,
   },
@@ -179,9 +188,9 @@ const ACE_PARKWAY_2_0_FEATURED: Property & { locationSlug: string } = {
   priceMax: null,
   priceUnit: "From Rs 16,995/sq ft*",
   seo: {
-    title: "Ace Sector 150 Noida - Pre-Launch Ultra-Luxury 3/4/4.5 BHK",
+    title: "Ace Sector 150 Noida: Ultra-Luxury Pre-Launch From Rs 16,995",
     description:
-      "ACE Group pre-launch in Sector 150, Noida with ultra-luxury 3, 4 and 4.5 BHK homes.",
+      "ACE Group pre-launch in Sector 150. Ultra-luxury 3, 4 and 4.5 BHK from Rs 16,995/sq ft. EOI open.",
     keywords: "ace sector 150 noida, ace group pre launch, sector 150 noida, luxury apartments noida",
     canonical: `/properties-in-noida/${ACE_SECTOR_150_SLUG}`,
   },
@@ -223,9 +232,9 @@ const IRISH_ETA_1_FEATURED: Property & { locationSlug: string } = {
   priceMax: null,
   priceUnit: "From Rs 8,500/sq ft*",
   seo: {
-    title: "Irish ETA-1 Greater Noida - Pre-Launch 3 & 4 BHK",
+    title: "Irish ETA-1 Greater Noida: 3 & 4 BHK From Rs 8,500",
     description:
-      "Irish Group pre-launch in Sector ETA-1, Greater Noida. 1450–2450 sq ft. BSP from Rs 8,500/sq ft + GST.",
+      "Irish Group pre-launch in Sector ETA-1. 3 and 4 BHK from Rs 8,500/sq ft + GST. EOI 25% plan.",
     keywords:
       "irish eta 1 greater noida, irish group pre launch, eta 1 apartments, 3 bhk greater noida pre launch",
     canonical: `/properties-in-greater-noida/${IRISH_ETA_1_SLUG}`,
@@ -269,9 +278,9 @@ const PRATEEK_SECTOR_150_FEATURED: Property & { locationSlug: string } = {
   priceMax: null,
   priceUnit: "From Rs 16,500/sq ft*",
   seo: {
-    title: "Prateek Sector 150 Noida - Pre-Launch 3 & 4 BHK",
+    title: "Prateek Sector 150: Art Deco Pre-Launch From Rs 16,500",
     description:
-      "Prateek Group pre-launch in Sector 150, Noida. Art Deco 2.0. BSP from Rs 16,500/sq ft. EOI Rs 10 Lakh.",
+      "Prateek Group pre-launch in Sector 150. 3 and 4 BHK + servant from Rs 16,500/sq ft. EOI Rs 10 Lakh.",
     keywords:
       "prateek sector 150 noida, prateek group pre launch, sector 150 noida, art deco apartments noida",
     canonical: `/properties-in-noida/${PRATEEK_SECTOR_150_SLUG}`,
@@ -315,9 +324,9 @@ const PERIGON_VASUNDHARA_FEATURED: Property & { locationSlug: string } = {
   priceMax: null,
   priceUnit: "From Rs 8,999/sq ft*",
   seo: {
-    title: "Perigon Vasundhara Ghaziabad - Pre-Launch 3 & 4 BHK",
+    title: "Perigon Vasundhara: 3 & 4 BHK From Rs 8,999/sq ft",
     description:
-      "Perigon Vasundhara in Sector 4, Ghaziabad. Pre-launch 3 and 4 BHK from Rs 8,999/sq ft. EOI open.",
+      "Pre-launch 3 and 4 BHK in Sector 4, Vasundhara from Rs 8,999/sq ft. EOI open.",
     keywords:
       "perigon vasundhara, perigon vasundhara ghaziabad, sector 4 vasundhara pre launch, 3 bhk vasundhara",
     canonical: `/properties-in-ghaziabad/${PERIGON_VASUNDHARA_SLUG}`,
@@ -408,9 +417,9 @@ const GODREJ_DMIC_FEATURED: Property & { locationSlug: string } = {
   priceMax: null,
   priceUnit: "From Rs 1.35 Cr*",
   seo: {
-    title: "Godrej Global Business City - Pre-Launch 1, 2 & 3 BHK",
+    title: "Godrej Global Business City: Pre-Launch From Rs 1.35 Cr",
     description:
-      "Godrej Global Business City in DMIC Greater Noida. Pre-launch 1, 2 and 3 BHK from Rs 1.35 Cr. EOI open.",
+      "Godrej pre-launch in DMIC Greater Noida. 1, 2 and 3 BHK from Rs 1.35 Cr. EOI registration open.",
     keywords:
       "godrej dmic greater noida, godrej global business city, godrej properties greater noida pre launch, 1 bhk greater noida",
     canonical: `/properties-in-greater-noida/${GODREJ_DMIC_SLUG}`,
@@ -420,6 +429,52 @@ const GODREJ_DMIC_FEATURED: Property & { locationSlug: string } = {
   createdAt: "2026-09-22T19:28:31+05:30",
   updatedAt: new Date(0).toISOString(),
   locationSlug: "greater-noida",
+};
+
+const TT_INDIRAPURAM_FEATURED: Property & { locationSlug: string } = {
+  id: "featured-t-and-t-indirapuram-ghaziabad",
+  slug: TT_INDIRAPURAM_SLUG,
+  projectName: TT_INDIRAPURAM_PROJECT_NAME,
+  developer: TT_INDIRAPURAM_DEVELOPER,
+  location: "Indirapuram, Ghaziabad, Uttar Pradesh",
+  locationCategory: null,
+  locationId: null,
+  localityId: null,
+  propertyType: "Apartment/Flats",
+  reraId: "Awaited (Pre-Launch)",
+  projectStatus: "New Launch",
+  possessionDate: "To Be Announced",
+  configuration: ["3 BHK"],
+  sizes: "2,040 to 2,415 sq ft as marketed",
+  description:
+    "T&T Group pre-launch Phase 2 in Indirapuram, Ghaziabad. 3 BHK high-rise apartments. Starting Rs. 1.94 Cr. Pre-launch BSP Rs. 9,499 per sq ft. RERA awaited.",
+  heroImage: TT_INDIRAPURAM_HERO_IMAGE,
+  heroImageAlt: TT_INDIRAPURAM_HERO_ALT,
+  brochureUrl: TT_INDIRAPURAM_BROCHURE_PDF,
+  floorPlanUrl: TT_INDIRAPURAM_LAYOUT_PDF || null,
+  images: [TT_INDIRAPURAM_HERO_IMAGE],
+  amenities: [
+    "Biophilic, nature-led design",
+    "Swimming pool with landscaped deck",
+    "Clubhouse built in Phase 1",
+    "Large central park",
+  ],
+  priceMin: null,
+  priceMax: null,
+  priceUnit: "From Rs 1.94 Cr*",
+  seo: {
+    title: "T&T Indirapuram Pre-Launch: 3 BHK From Rs 1.94 Cr",
+    description:
+      "See T&T Indirapuram Phase 2 before public launch. 3 BHK from Rs 1.94 Cr. Pre-launch BSP Rs 9,499/sq ft.",
+    keywords:
+      "t&t indirapuram, t&t group ghaziabad, 3 bhk indirapuram, indirapuram ghaziabad pre launch",
+    canonical: `/properties-in-ghaziabad/${TT_INDIRAPURAM_SLUG}`,
+  },
+  featured: false,
+  isPublished: true,
+  createdAt: "2026-12-22T18:39:00+05:30",
+  updatedAt: new Date(0).toISOString(),
+  locationSlug: "ghaziabad",
 };
 
 const RAMYUG_SIDDHARTH_VIHAR_FEATURED: Property & { locationSlug: string } = {
@@ -453,9 +508,9 @@ const RAMYUG_SIDDHARTH_VIHAR_FEATURED: Property & { locationSlug: string } = {
   priceMax: null,
   priceUnit: "From Rs 7,999/sq ft*",
   seo: {
-    title: "Ramyug Siddharth Vihar - Pre-Launch 2 & 3 BHK",
+    title: "Ramyug Siddharth Vihar: 2 & 3 BHK From Rs 7,999/sq ft",
     description:
-      "Ramyug Builders pre-launch in Siddharth Vihar, Ghaziabad. 2 and 3 BHK from Rs 7,999/sq ft. EOI from Rs 7 Lakh. RERA awaited.",
+      "EOI is open on Ramyug Siddharth Vihar. Pre-launch 2 and 3 BHK from Rs 7,999/sq ft. EOI from Rs 7 Lakh.",
     keywords:
       "ramyug siddharth vihar, ramyug builders ghaziabad, 2 bhk siddharth vihar, 3 bhk siddharth vihar pre launch",
     canonical: `/properties-in-ghaziabad/${RAMYUG_SIDDHARTH_VIHAR_SLUG}`,
@@ -498,9 +553,9 @@ const PRESTIGE_SECTOR_150_FEATURED: Property & { locationSlug: string } = {
   priceMax: null,
   priceUnit: "From Rs 18,500/sq ft*",
   seo: {
-    title: "Prestige Sector 150 Noida - Pre-Launch 2, 3 & 4 BHK",
+    title: "Prestige Sector 150 Noida: Pre-Launch 2, 3 & 4 BHK",
     description:
-      "Prestige Group pre-launch in Sector 150, Noida. 2, 3 and 4 BHK from about 1,300 sq ft. Expected Rs 18,500/sq ft.",
+      "Prestige Group pre-launch on Noida Expressway. 2, 3 and 4 BHK in Sector 150. Expected Rs 18,500/sq ft.",
     keywords:
       "prestige sector 150 noida, prestige group noida, prestige bougainvillea gardens, sector 150 pre launch",
     canonical: `/properties-in-noida/${PRESTIGE_SECTOR_150_SLUG}`,
@@ -543,9 +598,9 @@ const AVS_NH24_FEATURED: Property & { locationSlug: string } = {
   priceMax: null,
   priceUnit: "From Rs 5,999/sq ft*",
   seo: {
-    title: "AVS Group Pre Launch | 3 & 4 BHK, Ghaziabad",
+    title: "AVS NH-24 Ghaziabad: 3 & 4 BHK From Rs 5,999/sq ft",
     description:
-      "3 and 4 BHK on NH-24, Ghaziabad. From Rs 5,999/sq ft. EOI from Rs 5 Lakh.",
+      "Pre-launch 3 and 4 BHK on NH-24, Ghaziabad from Rs 5,999/sq ft. EOI from Rs 5 Lakh.",
     keywords:
       "avs crossing republik, avs crossing republik ghaziabad, avs india infra pre launch, 3 bhk nh-24 ghaziabad",
     canonical: `/properties-in-ghaziabad/${AVS_NH24_SLUG}`,
@@ -604,6 +659,7 @@ const MODEL_TOWN_EXTENSION_FEATURED: Property & { locationSlug: string } = {
 
 /** Static property pages with dedicated routes (not only in properties_v2). Latest first. */
 export const FEATURED_STATIC_PROPERTY_PAGES: (Property & { locationSlug: string })[] = [
+  TT_INDIRAPURAM_FEATURED,
   RAMYUG_SIDDHARTH_VIHAR_FEATURED,
   PRESTIGE_SECTOR_150_FEATURED,
   AVS_NH24_FEATURED,
@@ -640,6 +696,7 @@ export function getPublishedFeaturedStaticPropertyPageCount(): number {
 
 /** Slugs on the dedicated pre-launch catalog (latest first, oldest last). */
 export const PRE_LAUNCH_PROPERTY_SLUGS = [
+  TT_INDIRAPURAM_SLUG,
   RAMYUG_SIDDHARTH_VIHAR_SLUG,
   PRESTIGE_SECTOR_150_SLUG,
   AVS_NH24_SLUG,
