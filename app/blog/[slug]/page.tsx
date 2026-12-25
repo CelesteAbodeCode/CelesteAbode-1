@@ -175,6 +175,16 @@ import {
   GreaterNoidaWest3NewUnderpassesCtaPair,
   greaterNoidaWest3NewUnderpassesFaqSchemaItems,
 } from "./greater-noida-west-3-new-underpasses-content";
+import {
+  YamunaPushtaRoadExtensionContent,
+  YamunaPushtaRoadExtensionCtaPair,
+  yamunaPushtaRoadExtensionFaqSchemaItems,
+} from "./yamuna-pushta-road-extension-noida-sector-150-content";
+import {
+  GreaterNoidaWestVsGreaterNoidaBuyersLookingContent,
+  GreaterNoidaWestVsGreaterNoidaCtaPair,
+  greaterNoidaWestVsGreaterNoidaFaqSchemaItems,
+} from "./greater-noida-west-vs-greater-noida-buyers-looking-content";
 import { Calendar, Clock, ArrowLeft, ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -236,6 +246,10 @@ const ARTICLE_CONTENT: Record<string, ComponentType> = {
     NoidaMetroAquaLineExtensionGreaterNoidaWestContent,
   "greater-noida-west-3-new-underpasses-traffic-relief":
     GreaterNoidaWest3NewUnderpassesContent,
+  "yamuna-pushta-road-extension-noida-sector-150":
+    YamunaPushtaRoadExtensionContent,
+  "greater-noida-west-vs-greater-noida-buyers-looking":
+    GreaterNoidaWestVsGreaterNoidaBuyersLookingContent,
 };
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.celesteabode.com";
@@ -293,7 +307,9 @@ export async function generateMetadata({
     post.slug === "best-residential-projects-sector-150-noida-buyers-guide" ||
     post.slug === "sector-150-noida-property-price-trends-2026" ||
     post.slug === "noida-metro-aqua-line-extension-greater-noida-west" ||
-    post.slug === "greater-noida-west-3-new-underpasses-traffic-relief"
+    post.slug === "greater-noida-west-3-new-underpasses-traffic-relief" ||
+    post.slug === "yamuna-pushta-road-extension-noida-sector-150" ||
+    post.slug === "greater-noida-west-vs-greater-noida-buyers-looking"
       ? post.title
       : `${post.title} - Blog`;
   const description = post.excerpt;
@@ -784,6 +800,31 @@ export async function generateMetadata({
       "Techzone 4 Greater Noida West",
       "Celeste Abode",
     ],
+    "yamuna-pushta-road-extension-noida-sector-150": [
+      "Yamuna Pushta Road extension",
+      "Yamuna Pushta Road Noida",
+      "Sector 150 Noida connectivity",
+      "Noida Yamuna Expressway connectivity",
+      "Yamuna Pushta Road project",
+      "Sector 135 Noida infrastructure",
+      "Noida infrastructure development",
+      "Sector 150 Noida",
+      "properties in Noida",
+      "Properties in Yamuna Expressway",
+      "Celeste Abode",
+    ],
+    "greater-noida-west-vs-greater-noida-buyers-looking": [
+      "Greater Noida West vs Greater Noida",
+      "Greater Noida West or Greater Noida",
+      "where buyers are looking Greater Noida",
+      "Greater Noida West buyer demand",
+      "Noida Extension vs Greater Noida",
+      "Greater Noida West connectivity",
+      "Sobha Rivana Greater Noida West",
+      "CRC Maesta Greater Noida West",
+      "Pari Chowk Greater Noida",
+      "Celeste Abode",
+    ],
     "ready-to-move-vs-under-construction-siddharth-vihar": [
       "ready to move vs under construction Siddharth Vihar",
       "ready to move flats in Siddharth Vihar",
@@ -1006,6 +1047,9 @@ export default async function BlogPostPage({
   const isSector150PriceTrends = slug === "sector-150-noida-property-price-trends-2026";
   const isAquaLineGnWest = slug === "noida-metro-aqua-line-extension-greater-noida-west";
   const isGnWestUnderpasses = slug === "greater-noida-west-3-new-underpasses-traffic-relief";
+  const isPushtaRoad = slug === "yamuna-pushta-road-extension-noida-sector-150";
+  const isGnWestVsGreaterNoida =
+    slug === "greater-noida-west-vs-greater-noida-buyers-looking";
   const isSiddharthGuideLayout =
     isSiddharthVsIndirapuram ||
     isSiddharthConnectivity ||
@@ -1021,8 +1065,10 @@ export default async function BlogPostPage({
     isSector150BuyersGuide ||
     isSector150PriceTrends ||
     isAquaLineGnWest ||
-    isGnWestUnderpasses;
-  const heroTitle = isSobhaRivana ? "Sobha Rivana, Greater Noida West" : post.title;
+    isGnWestUnderpasses ||
+    isPushtaRoad ||
+    isGnWestVsGreaterNoida;
+  const heroTitle = isSobhaRivana ? "Sobha Rivana Greater Noida West" : post.title;
   const heroEyebrow = isSobhaRivana
     ? "Project Spotlight | Sector 1, Greater Noida West"
     : isPanchsheelGreens2
@@ -1087,6 +1133,10 @@ export default async function BlogPostPage({
       ? "Market Intelligence | Aqua Line Greater Noida West 2026"
     : isGnWestUnderpasses
       ? "Market Intelligence | Greater Noida West Underpasses 2026"
+    : isPushtaRoad
+      ? "Market Intelligence | Yamuna Pushta Road Noida 2026"
+    : isGnWestVsGreaterNoida
+      ? "Location Guide | Greater Noida West vs Greater Noida"
     : isThreeBhkGreaterNoida
       ? "Greater Noida West & Noida Extension | 2026"
     : isNoidaVsGreaterNoida
@@ -1134,6 +1184,10 @@ export default async function BlogPostPage({
       ? "Cabinet approval on 11 November 2026: 8.449 km, five stations, ₹2,390 crore. Here is what that means if you are buying a property in Greater Noida West."
     : isGnWestUnderpasses
       ? "GNIDA has proposed underpasses at Rise Police Chowki, the Panchmukhi Hanuman Temple roundabout and Tilpata. They are still proposals, not approved construction."
+    : isPushtaRoad
+      ? "Noida has approved ₹280 crore for a 10 km Yamuna Pushta Road extension from Sector 135 to Yamuna Expressway, via Sector 150."
+    : isGnWestVsGreaterNoida
+      ? "Greater Noida West leads recent buyer searches. Planned Greater Noida still draws buyers who want metro access and a settled sector. Compare both belts before you shortlist a project."
     : post.excerpt;
 
   const breadcrumbItems = [
@@ -1255,6 +1309,12 @@ export default async function BlogPostPage({
       ) : null}
       {slug === "greater-noida-west-3-new-underpasses-traffic-relief" ? (
         <FAQPageSchema faqs={greaterNoidaWest3NewUnderpassesFaqSchemaItems} />
+      ) : null}
+      {slug === "yamuna-pushta-road-extension-noida-sector-150" ? (
+        <FAQPageSchema faqs={yamunaPushtaRoadExtensionFaqSchemaItems} />
+      ) : null}
+      {slug === "greater-noida-west-vs-greater-noida-buyers-looking" ? (
+        <FAQPageSchema faqs={greaterNoidaWestVsGreaterNoidaFaqSchemaItems} />
       ) : null}
         <main className="pt-0">
           {/* Hero – image starts from top (behind fixed header) */}
@@ -1486,6 +1546,14 @@ export default async function BlogPostPage({
                     ) : isGnWestUnderpasses ? (
                       <div className="mb-6 flex w-full justify-end px-1 sm:px-2">
                         <GreaterNoidaWest3NewUnderpassesCtaPair direction="row" hero />
+                      </div>
+                    ) : isPushtaRoad ? (
+                      <div className="mb-6 flex w-full justify-end px-1 sm:px-2">
+                        <YamunaPushtaRoadExtensionCtaPair direction="row" hero />
+                      </div>
+                    ) : isGnWestVsGreaterNoida ? (
+                      <div className="mb-6 flex w-full justify-end px-1 sm:px-2">
+                        <GreaterNoidaWestVsGreaterNoidaCtaPair direction="row" hero />
                       </div>
                     ) : isThreeBhkGreaterNoida || isBestLocationsGreaterNoida ? (
                       <div className="mb-6 flex w-full justify-end px-1 sm:px-2">

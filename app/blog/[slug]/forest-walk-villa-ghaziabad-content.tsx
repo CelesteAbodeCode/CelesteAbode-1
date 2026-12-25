@@ -24,37 +24,37 @@ export function ForestWalkVillaGhaziabadContent() {
         <ol className="space-y-3 text-sm text-gray-700">
           <li>
             <a href="#why-forest-walk" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              1. Why Forest Walk Villa is getting buyer attention in 2026
+              Why Forest Walk Villa Ghaziabad Draws Buyers in 2026
             </a>
           </li>
           <li>
             <a href="#project-overview" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              2. Project snapshot: scale, RERA, and villa formats
+              Forest Walk Villa Project Snapshot, RERA and Villa Formats
             </a>
           </li>
           <li>
             <a href="#location-connectivity" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              3. Location check: NH-24, metro reach, and daily commute
+              Forest Walk Villa Location on NH-24
             </a>
           </li>
           <li>
             <a href="#amenities-lifestyle" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              4. Forest Walk Villa amenities, lifestyle, and build quality
+              Forest Walk Villa Amenities and Build Quality
             </a>
           </li>
           <li>
             <a href="#pricing-rera" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              5. Pricing view, payment flow, and due diligence
+              Forest Walk Villa Price and Payment Plan
             </a>
           </li>
           <li>
             <a href="#who-its-for" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              6. Who should buy Forest Walk Villa in Ghaziabad
+              Who Should Buy Forest Walk Villa in Ghaziabad
             </a>
           </li>
           <li>
             <a href="#next-steps" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              7. Next steps to buy Forest Walk Villa safely
+              How to Buy Forest Walk Villa in Ghaziabad
             </a>
           </li>
         </ol>
@@ -82,7 +82,7 @@ export function ForestWalkVillaGhaziabadContent() {
       <section id="why-forest-walk" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          1. Why Forest Walk Villa is getting buyer attention in 2026
+          Why Forest Walk Villa Ghaziabad Draws Buyers in 2026
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -101,7 +101,7 @@ export function ForestWalkVillaGhaziabadContent() {
       <section id="project-overview" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          2. Project snapshot: scale, RERA, and villa formats
+          Forest Walk Villa Project Snapshot, RERA and Villa Formats
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -132,7 +132,7 @@ export function ForestWalkVillaGhaziabadContent() {
       <section id="location-connectivity" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          3. Location check: NH-24, metro reach, and daily commute
+          Forest Walk Villa Location on NH-24
         </h2>
         <div className="my-8 rounded-2xl overflow-hidden border border-gray-100 shadow-lg">
           <div className="relative aspect-[16/9] w-full">
@@ -176,7 +176,7 @@ export function ForestWalkVillaGhaziabadContent() {
       <section id="amenities-lifestyle" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          4. Forest Walk Villa amenities, lifestyle, and build quality
+          Forest Walk Villa Amenities and Build Quality
         </h2>
         <div className="my-8 rounded-2xl overflow-hidden border border-gray-100 shadow-lg">
           <div className="relative aspect-[16/9] w-full">
@@ -206,7 +206,7 @@ export function ForestWalkVillaGhaziabadContent() {
       <section id="pricing-rera" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          5. Pricing view, payment flow, and due diligence
+          Forest Walk Villa Price and Payment Plan
         </h2>
         <div className="my-8 rounded-2xl overflow-hidden border border-gray-100 shadow-lg">
           <div className="relative aspect-[16/9] w-full">
@@ -240,7 +240,7 @@ export function ForestWalkVillaGhaziabadContent() {
       <section id="who-its-for" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          6. Who should buy Forest Walk Villa in Ghaziabad
+          Who Should Buy Forest Walk Villa in Ghaziabad
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -261,7 +261,7 @@ export function ForestWalkVillaGhaziabadContent() {
       <section id="next-steps" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          7. Next steps to buy Forest Walk Villa safely
+          How to Buy Forest Walk Villa in Ghaziabad
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -301,7 +301,7 @@ export function ForestWalkVillaGhaziabadContent() {
         aria-label="Call to action"
       >
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-3 font-poppins">
-          Planning to buy at Forest Walk Villa?
+          Planning to Buy Forest Walk Villa Ghaziabad?
         </h2>
         <p className="text-gray-600 max-w-xl mx-auto mb-6 text-sm md:text-base leading-relaxed">
           Share your budget and move timeline. We will help you compare this project with suitable NCR options and give

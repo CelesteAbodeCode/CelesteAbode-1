@@ -52,7 +52,7 @@ export const whyPropertyNearJewarAirportFaqSchemaItems: { question: string; answ
   {
     question: "Why is property near Jewar Airport an investment story in 2026?",
     answer:
-      "Noida International Airport at Jewar started passenger flights in June 2026. That is a real demand driver, not a drawing. Property near Jewar Airport on Yamuna Expressway still often costs less per sq ft than premium Noida. Investors buy the gap plus a few years of wait. Returns are not guaranteed on every tower.",
+      "Noida International Airport at Jewar started passenger flights in June 2026. That is a real demand driver, not a drawing. Property Near Jewar Airport on Yamuna Expressway still often costs less per sq ft than premium Noida. Investors buy the gap plus a few years of wait. Returns are not guaranteed on every tower.",
   },
   {
     question: "Is property near Jewar Airport the best investment opportunity in 2026?",
@@ -146,32 +146,32 @@ export function WhyPropertyNearJewarAirportBestInvestment2026Content() {
           </li>
           <li>
             <a href="#why-near" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why property near Jewar Airport
+              Why Buy Property Near Jewar Airport
             </a>
           </li>
           <li>
             <a href="#where" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Property near Jewar Airport
+              Where to Buy Property Near Jewar Airport
             </a>
           </li>
           <li>
             <a href="#investment-2026" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why Property Near Jewar Airport is the Best Investment Opportunity in 2026
+              Property Near Jewar Airport Investment in 2026
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Where the ROI sits
+              Where Property Demand Sits Near Jewar Airport
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How we help
+              Buying Property Near Jewar Airport
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions people actually ask
+              Property Near Jewar Airport FAQs
             </a>
           </li>
         </ol>
@@ -179,7 +179,7 @@ export function WhyPropertyNearJewarAirportBestInvestment2026Content() {
 
       <header className="mb-12 scroll-mt-24" id="lead">
         <p className="text-lg leading-[1.75] text-gray-700 md:text-xl">
-          This page is for people who want return on money, not only a house to live in. Property near Jewar Airport
+          This page is for people who want return on money, not only a house to live in. Property Near Jewar Airport
           is on investor lists in 2026 because Noida International Airport is open and Yamuna Expressway tickets are
           still often cheaper than premium Noida. ROI comes from that gap plus time. It does not come from every
           launch. We use the same checks on site visits: full price, delivery, and whether the sector can actually
@@ -193,11 +193,11 @@ export function WhyPropertyNearJewarAirportBestInvestment2026Content() {
 
       <section id="why-near" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why property near Jewar Airport
+          Why Buy Property Near Jewar Airport
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Why property near Jewar Airport works as an investment in 2026 is two facts. One, passenger flights started
+            Why Property Near Jewar Airport works as an investment in 2026 is two facts. One, passenger flights started
             in June 2026. Phase one is built for about 12 million passengers a year. Demand around the airport is no
             longer a hope. Two, you still often pay less per sq ft on Yamuna Expressway than on premium Noida Expressway
             for a similar size. Investors buy that gap. Jobs, cargo, and more flights will take years. Your money needs
@@ -214,7 +214,7 @@ export function WhyPropertyNearJewarAirportBestInvestment2026Content() {
         <div className="relative aspect-[16/9] w-full">
           <Image
             src={VISUAL_1}
-            alt="Why property near Jewar Airport: Yamuna Expressway, terminal, and new homes"
+            alt="Why Property Near Jewar Airport: Yamuna Expressway, terminal, and new homes"
             fill
             className="object-cover object-center"
             sizes="(max-width: 768px) 100vw, min(896px, 100vw)"
@@ -228,11 +228,11 @@ export function WhyPropertyNearJewarAirportBestInvestment2026Content() {
 
       <section id="where" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Property near Jewar Airport
+          Where to Buy Property Near Jewar Airport
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Property near Jewar Airport, for most investors, means Yamuna Expressway sectors in YEIDA.{" "}
+            Property Near Jewar Airport, for most investors, means Yamuna Expressway sectors in YEIDA.{" "}
             <Link href={ACE_VERDE} className="font-medium text-[#CBB27A] hover:underline">
               Ace Verde
             </Link>{" "}
@@ -287,7 +287,7 @@ export function WhyPropertyNearJewarAirportBestInvestment2026Content() {
         <div className="relative aspect-[16/9] w-full">
           <Image
             src={VISUAL_2}
-            alt="Property near Jewar Airport on Yamuna Expressway: highway, metro, and new towers"
+            alt="Property Near Jewar Airport on Yamuna Expressway: highway, metro, and new towers"
             fill
             className="object-cover object-center"
             sizes="(max-width: 768px) 100vw, min(896px, 100vw)"
@@ -301,7 +301,7 @@ export function WhyPropertyNearJewarAirportBestInvestment2026Content() {
 
       <section id="investment-2026" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why Property Near Jewar Airport is the Best Investment Opportunity in 2026
+          Property Near Jewar Airport Investment in 2026
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -320,7 +320,7 @@ export function WhyPropertyNearJewarAirportBestInvestment2026Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Where the ROI sits
+          Where Property Demand Sits Near Jewar Airport
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           This is investment math, not a school-run map. Your exact return still depends on the unit you buy.
@@ -368,7 +368,7 @@ export function WhyPropertyNearJewarAirportBestInvestment2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How we help
+          Buying Property Near Jewar Airport
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -409,7 +409,7 @@ export function WhyPropertyNearJewarAirportBestInvestment2026Content() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Questions people actually ask
+          Property Near Jewar Airport FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={whyPropertyNearJewarAirportFaqSchemaItems} />
       </section>

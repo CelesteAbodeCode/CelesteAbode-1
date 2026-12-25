@@ -147,37 +147,37 @@ export function NoidaAirportImpactNoidaExpresswayPricesContent() {
           </li>
           <li>
             <a href="#why-airport" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why the airport moves Expressway prices
+              Why Jewar Airport Affects Noida Expressway Property Prices
             </a>
           </li>
           <li>
             <a href="#how-prices-move" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How prices actually move in 2026
+              Noida Expressway Property Prices in 2026
             </a>
           </li>
           <li>
             <a href="#which-pockets" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Which Expressway pockets feel it first
+              Noida Expressway Sectors Affected by Jewar Airport
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Priced in vs still room
+              Noida Expressway Prices Already Priced In
             </a>
           </li>
           <li>
             <a href="#before-buy" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What to verify before you book
+              What to Check Before Buying on Noida Expressway
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying Property on Noida Expressway
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Noida Expressway Property Price FAQs
             </a>
           </li>
         </ol>
@@ -200,7 +200,7 @@ export function NoidaAirportImpactNoidaExpresswayPricesContent() {
 
       <section id="why-airport" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why the airport moves Expressway prices
+          Why Jewar Airport Affects Noida Expressway Property Prices
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -252,7 +252,7 @@ export function NoidaAirportImpactNoidaExpresswayPricesContent() {
 
       <section id="how-prices-move" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How prices actually move in 2026
+          Noida Expressway Property Prices in 2026
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Three channels show up in almost every Expressway enquiry after the airport went live. Ignore any one of them
@@ -297,7 +297,7 @@ export function NoidaAirportImpactNoidaExpresswayPricesContent() {
 
       <section id="which-pockets" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Which Expressway pockets feel it first
+          Noida Expressway Sectors Affected by Jewar Airport
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -365,7 +365,7 @@ export function NoidaAirportImpactNoidaExpresswayPricesContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Priced in vs still room
+          Noida Expressway Prices Already Priced In
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this when someone says every Expressway flat will double because of Jewar, or that the story is over. Both
@@ -398,7 +398,7 @@ export function NoidaAirportImpactNoidaExpresswayPricesContent() {
 
       <section id="before-buy" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What to verify before you buy on the airport story
+          What to Check Before Buying on Noida Expressway
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -446,7 +446,7 @@ export function NoidaAirportImpactNoidaExpresswayPricesContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you buy on the Expressway after Jewar
+          Buying Property on Noida Expressway
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -495,7 +495,7 @@ export function NoidaAirportImpactNoidaExpresswayPricesContent() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Noida Expressway Property Price FAQs</h2>
         <SobhaRivanaFaqAccordion items={noidaAirportImpactExpresswayFaqSchemaItems} />
       </section>
     </div>

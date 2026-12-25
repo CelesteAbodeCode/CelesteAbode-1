@@ -57,9 +57,9 @@ export const topReasonsSector150FaqSchemaItems: { question: string; answer: stri
       "The top reasons to invest in Sector 150 Noida are the Noida Expressway pin, an operating Jewar airport, low-density Sports City planning, and a premium buyer mix. It is a hold, not a short flip. Check the full price on the unit you like, then see the morning drive from there.",
   },
   {
-    question: "Why look at Sector 150 Noida real estate in 2026?",
+    question: "Why look at Sector 150 Noida Real Estate in 2026?",
     answer:
-      "Sector 150 Noida real estate sits on the Noida-Greater Noida Expressway with Yamuna Expressway access toward Jewar. Registries and sports-city files have moved after years of freeze talk. That does not mean every tower is equal. Check delivery, all-in cost, and who already lives next door.",
+      "Sector 150 Noida Real Estate sits on the Noida-Greater Noida Expressway with Yamuna Expressway access toward Jewar. Registries and sports-city files have moved after years of freeze talk. That does not mean every tower is equal. Check delivery, all-in cost, and who already lives next door.",
   },
   {
     question: "How close is Sector 150 Noida to the Noida Expressway?",
@@ -153,12 +153,12 @@ export function TopReasonsInvestSector150NoidaExpresswayJewarAirportContent() {
           </li>
           <li>
             <a href="#reasons" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Top reasons to invest in Sector 150 Noida
+              Top Reasons to Invest in Sector 150 Noida
             </a>
           </li>
           <li>
             <a href="#real-estate" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Sector 150 Noida real estate
+              Sector 150 Noida Real Estate
             </a>
           </li>
           <li>
@@ -173,17 +173,17 @@ export function TopReasonsInvestSector150NoidaExpresswayJewarAirportContent() {
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Reasons at a glance
+              Sector 150 Noida Investment Reasons at a Glance
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How we help
+              Buying Property in Sector 150 Noida
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions people actually ask
+              Sector 150 Noida Investment FAQs
             </a>
           </li>
         </ol>
@@ -206,7 +206,7 @@ export function TopReasonsInvestSector150NoidaExpresswayJewarAirportContent() {
 
       <section id="reasons" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Top reasons to invest in Sector 150 Noida
+          Top Reasons to Invest in Sector 150 Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -236,7 +236,7 @@ export function TopReasonsInvestSector150NoidaExpresswayJewarAirportContent() {
         <div className="relative aspect-[16/9] w-full">
           <Image
             src={VISUAL_1}
-            alt="Top reasons to invest in Sector 150 Noida: expressway, metro corridor, and premium towers"
+            alt="Top Reasons to Invest in Sector 150 Noida: expressway, metro corridor, and premium towers"
             fill
             className="object-cover object-center"
             sizes="(max-width: 768px) 100vw, min(896px, 100vw)"
@@ -250,11 +250,11 @@ export function TopReasonsInvestSector150NoidaExpresswayJewarAirportContent() {
 
       <section id="real-estate" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Sector 150 Noida real estate
+          Sector 150 Noida Real Estate
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
-            Sector 150 Noida real estate is a premium belt, not the lowest ticket in Noida. Working 2026 asks often
+            Sector 150 Noida Real Estate is a premium belt, not the lowest ticket in Noida. Working 2026 asks often
             sit in a high four-figure to mid five-figure per sq ft range once you add floor, PLC, and parking.
             Website averages can mislead. Use the full price of the home you will actually own. Resale works
             when people already live in the society and the Expressway commute still works. Rent can be modest at
@@ -344,7 +344,7 @@ export function TopReasonsInvestSector150NoidaExpresswayJewarAirportContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Reasons at a glance
+          Sector 150 Noida Investment Reasons at a Glance
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Distances are locality ranges. Your tower gate can sit closer or farther. Off-peak is not peak hour.
@@ -392,7 +392,7 @@ export function TopReasonsInvestSector150NoidaExpresswayJewarAirportContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How we help
+          Buying Property in Sector 150 Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -433,7 +433,7 @@ export function TopReasonsInvestSector150NoidaExpresswayJewarAirportContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Questions people actually ask
+          Sector 150 Noida Investment FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={topReasonsSector150FaqSchemaItems} />
       </section>

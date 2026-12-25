@@ -179,22 +179,22 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What To Weigh Before You Book
+              What to Check Before Booking The Prestige City
             </a>
           </li>
           <li>
             <a href="#right-choice-2026" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Is The Prestige City The Right Choice In 2026
+              Is The Prestige City Siddharth Vihar Right in 2026
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              Buying at The Prestige City Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Frequently Asked Questions
+              The Prestige City Siddharth Vihar FAQs
             </a>
           </li>
         </ol>
@@ -323,7 +323,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What To Weigh Before You Book
+          What to Check Before Booking The Prestige City
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this as a 2026 homebuyer sheet. The wait is a construction timeline. Confirm it before you book.
@@ -352,7 +352,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
 
       <section id="right-choice-2026" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Is The Prestige City The Right Choice In 2026
+          Is The Prestige City Siddharth Vihar Right in 2026
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -394,7 +394,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          Buying at The Prestige City Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -426,7 +426,7 @@ export function PrestigeCitySiddharthViharHomebuyers2026Content() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Frequently Asked Questions
+          The Prestige City Siddharth Vihar FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={prestigeCitySiddharthViharHomebuyers2026FaqSchemaItems} />
       </section>

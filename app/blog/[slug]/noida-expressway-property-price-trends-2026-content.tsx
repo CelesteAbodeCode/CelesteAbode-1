@@ -142,37 +142,37 @@ export function NoidaExpresswayPropertyPriceTrends2026Content() {
           </li>
           <li>
             <a href="#working-bands" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Working price bands in mid-2026
+              Noida Expressway Property Price Bands in 2026
             </a>
           </li>
           <li>
             <a href="#what-moved" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What moved prices on the Expressway
+              What Moved Noida Expressway Property Prices
             </a>
           </li>
           <li>
             <a href="#belt-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Belt-wise price map for buyers
+              Noida Expressway Property Prices by Belt
             </a>
           </li>
           <li>
             <a href="#how-to-read" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How to read a rate card without getting trapped
+              How to Read a Noida Expressway Rate Card
             </a>
           </li>
           <li>
             <a href="#before-buy" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What to verify before you book
+              What to Check Before Buying at Current Expressway Prices
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying on Noida Expressway Price Trends
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Noida Expressway Property Price Trend FAQs
             </a>
           </li>
         </ol>
@@ -197,7 +197,7 @@ export function NoidaExpresswayPropertyPriceTrends2026Content() {
 
       <section id="working-bands" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Working price bands in mid-2026
+          Noida Expressway Property Price Bands in 2026
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -236,7 +236,7 @@ export function NoidaExpresswayPropertyPriceTrends2026Content() {
 
       <section id="what-moved" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What moved prices on the Expressway
+          What Moved Noida Expressway Property Prices
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Three forces show up in almost every buyer call we take. Ignore any one and the chart stops explaining the
@@ -298,7 +298,7 @@ export function NoidaExpresswayPropertyPriceTrends2026Content() {
 
       <section id="belt-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Belt-wise price map for buyers
+          Noida Expressway Property Prices by Belt
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this when a sales deck shows one Expressway average and calls it your market. It is not.
@@ -350,7 +350,7 @@ export function NoidaExpresswayPropertyPriceTrends2026Content() {
 
       <section id="how-to-read" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How to read a rate card without getting trapped
+          How to Read a Noida Expressway Rate Card
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -376,7 +376,7 @@ export function NoidaExpresswayPropertyPriceTrends2026Content() {
 
       <section id="before-buy" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What to verify before you buy on current Expressway prices
+          What to Check Before Buying at Current Expressway Prices
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -420,7 +420,7 @@ export function NoidaExpresswayPropertyPriceTrends2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you buy on Expressway price trends
+          Buying on Noida Expressway Price Trends
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -469,7 +469,7 @@ export function NoidaExpresswayPropertyPriceTrends2026Content() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Noida Expressway Property Price Trend FAQs</h2>
         <SobhaRivanaFaqAccordion items={noidaExpresswayPriceTrendsFaqSchemaItems} />
       </section>
     </div>

@@ -131,32 +131,32 @@ export function InfrastructurePropertyPricesGreaterNoidaContent() {
           </li>
           <li>
             <a href="#why-infra-moves-prices" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why infrastructure moves prices
+              How Infrastructure Affects Greater Noida Property Prices
             </a>
           </li>
           <li>
             <a href="#three-drivers" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Three drivers repricing Greater Noida
+              Infrastructure Projects Affecting Greater Noida Property
             </a>
           </li>
           <li>
             <a href="#belt-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Belt-by-belt: where the bump lands
+              Greater Noida Property Prices by Belt
             </a>
           </li>
           <li>
             <a href="#buy-smart" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How to buy flat in Greater Noida without overpaying the story
+              How to Buy a Flat in Greater Noida
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying Property in Greater Noida
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Greater Noida Infrastructure and Property FAQs
             </a>
           </li>
         </ol>
@@ -182,7 +182,7 @@ export function InfrastructurePropertyPricesGreaterNoidaContent() {
 
       <section id="why-infra-moves-prices" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why infrastructure moves property prices in Greater Noida
+          How Infrastructure Affects Greater Noida Property Prices
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -221,7 +221,7 @@ export function InfrastructurePropertyPricesGreaterNoidaContent() {
 
       <section id="three-drivers" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Three infrastructure drivers repricing Greater Noida
+          Infrastructure Projects Affecting Greater Noida Property
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           These are the triggers we see most often when buyers ask why a ticket moved. They are not interchangeable. Match
@@ -270,7 +270,7 @@ export function InfrastructurePropertyPricesGreaterNoidaContent() {
 
       <section id="belt-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Belt-by-belt: where the infrastructure bump lands
+          Greater Noida Property Prices by Belt
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Same city, different infra timelines. Use the table to sanity-check whether the story you are hearing matches
@@ -319,7 +319,7 @@ export function InfrastructurePropertyPricesGreaterNoidaContent() {
 
       <section id="buy-smart" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How to buy flat in Greater Noida without overpaying the infra story
+          How to Buy a Flat in Greater Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -353,7 +353,7 @@ export function InfrastructurePropertyPricesGreaterNoidaContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you buy property in Greater Noida
+          Buying Property in Greater Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -401,7 +401,7 @@ export function InfrastructurePropertyPricesGreaterNoidaContent() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Greater Noida Infrastructure and Property FAQs</h2>
         <SobhaRivanaFaqAccordion items={infrastructurePropertyPricesGreaterNoidaFaqSchemaItems} />
       </section>
     </div>

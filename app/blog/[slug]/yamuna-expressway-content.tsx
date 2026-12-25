@@ -15,27 +15,27 @@ export function YamunaExpresswayContent() {
         <ol className="space-y-3 text-sm text-gray-700">
           <li>
             <a href="#why-yamuna-expressway" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              1. Why the Yamuna Expressway is called the next growth corridor
+              Why Yamuna Expressway Is a Delhi NCR Growth Corridor
             </a>
           </li>
           <li>
             <a href="#connectivity-infrastructure" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              2. Connectivity and infrastructure: what is changing
+              Yamuna Expressway Connectivity and Infrastructure
             </a>
           </li>
           <li>
             <a href="#price-momentum" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              3. Yamuna Expressway property price trend and investment appeal
+              Yamuna Expressway Property Price Trend
             </a>
           </li>
           <li>
             <a href="#where-to-look" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              4. Best Yamuna Expressway sectors and projects to shortlist
+              Yamuna Expressway Sectors and Projects to Shortlist
             </a>
           </li>
           <li>
             <a href="#investing-wisely" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              5. Investing wisely on the Yamuna Expressway
+              How to Buy Property on Yamuna Expressway
             </a>
           </li>
         </ol>
@@ -52,7 +52,7 @@ export function YamunaExpresswayContent() {
       <section id="why-yamuna-expressway" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          1. Why the Yamuna Expressway is called the next growth corridor
+          Why Yamuna Expressway Is a Delhi NCR Growth Corridor
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -80,7 +80,7 @@ export function YamunaExpresswayContent() {
       <section id="connectivity-infrastructure" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          2. Connectivity and infrastructure: what is changing
+          Yamuna Expressway Connectivity and Infrastructure
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -114,7 +114,7 @@ export function YamunaExpresswayContent() {
       <section id="price-momentum" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          3. Yamuna Expressway property price trend and investment appeal
+          Yamuna Expressway Property Price Trend
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -142,7 +142,7 @@ export function YamunaExpresswayContent() {
       <section id="where-to-look" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          4. Best Yamuna Expressway sectors and projects to shortlist
+          Yamuna Expressway Sectors and Projects to Shortlist
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -175,7 +175,7 @@ export function YamunaExpresswayContent() {
       <section id="investing-wisely" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          5. Investing wisely on the Yamuna Expressway
+          How to Buy Property on Yamuna Expressway
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>

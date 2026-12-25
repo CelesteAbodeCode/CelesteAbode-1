@@ -201,18 +201,18 @@ function StatPill({ children }: { children: ReactNode }) {
 
 export function PanchsheelGreens2GreaterNoidaWestContent() {
   const toc = [
-    { href: "#pg2-lead", title: "Lead" },
+    { href: "#pg2-lead", title: "Panchsheel Greens 2 Overview" },
     { href: "#pg2-what", title: "What is Panchsheel Greens 2?" },
-    { href: "#pg2-overview", title: "Quick overview" },
-    { href: "#pg2-location", title: "Location & pin" },
-    { href: "#pg2-price", title: "Price list" },
-    { href: "#pg2-floor", title: "Floor plans" },
-    { href: "#pg2-photos", title: "Photos" },
-    { href: "#pg2-flats", title: "Flats for sale" },
-    { href: "#pg2-review", title: "Review" },
-    { href: "#pg2-invest", title: "Why invest" },
-    { href: "#faq-pg2", title: "FAQs" },
-    { href: "#pg2-next", title: "Next step" },
+    { href: "#pg2-overview", title: "Panchsheel Greens 2 Quick Overview" },
+    { href: "#pg2-location", title: "Panchsheel Greens 2 Location and Pin Code" },
+    { href: "#pg2-price", title: "Panchsheel Greens 2 Price List" },
+    { href: "#pg2-floor", title: "Panchsheel Greens 2 Floor Plans" },
+    { href: "#pg2-photos", title: "Panchsheel Greens 2 Photos" },
+    { href: "#pg2-flats", title: "Panchsheel Greens 2 Flats for Sale" },
+    { href: "#pg2-review", title: "Panchsheel Greens 2 Review" },
+    { href: "#pg2-invest", title: "Why Invest in Panchsheel Greens 2" },
+    { href: "#faq-pg2", title: "Panchsheel Greens 2 FAQs" },
+    { href: "#pg2-next", title: "Enquire About Panchsheel Greens 2" },
   ];
 
   const overviewRows: [string, ReactNode][] = [
@@ -330,7 +330,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
 
       <section id="pg2-overview" className="scroll-mt-28 mb-10">
         <SectionH2 id="pg2-overview-h" icon={Layers}>
-          Panchsheel Greens 2: quick overview
+          Panchsheel Greens 2 Quick Overview
         </SectionH2>
         <DataTable rows={overviewRows} caption="Detail vs info" />
         <p className="m-0 text-sm text-gray-600">
@@ -344,7 +344,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
 
       <section id="pg2-location" className="scroll-mt-28 mb-10">
         <SectionH2 id="pg2-location-h" icon={MapPin}>
-          Panchsheel Greens 2 location and pin code
+          Panchsheel Greens 2 Location and Pin Code
         </SectionH2>
         <div className="mb-4 rounded-lg border border-gray-200 bg-gray-50/90 p-4 text-sm text-gray-800">
           <p className="m-0 mb-2 font-semibold text-gray-900">Address</p>
@@ -383,7 +383,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
 
       <section id="pg2-price" className="scroll-mt-28 mb-10">
         <SectionH2 id="pg2-price-h" icon={IndianRupee}>
-          Panchsheel Greens 2 price list (2026)
+          Panchsheel Greens 2 Price List
         </SectionH2>
         <p className="mb-4 text-sm text-gray-700">
           Prices are tower and floor specific. The bands below are a reference. For exact current pricing by tower and floor,{" "}
@@ -409,7 +409,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
 
       <section id="pg2-floor" className="scroll-mt-28 mb-10">
         <SectionH2 id="pg2-floor-h" icon={Layers}>
-          Panchsheel Greens 2 floor plans
+          Panchsheel Greens 2 Floor Plans
         </SectionH2>
         <p className="mb-3 text-sm text-gray-800">The project offers three main layouts:</p>
         <ul className="mb-4 list-none space-y-2.5 m-0 p-0">
@@ -438,7 +438,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
             property page
           </Link>
           . Tower-wise layouts differ slightly, so always check the specific tower before shortlisting. Compare with{" "}
-          <Link href="/blog/sobha-rivana-greater-noida-west" className={LINK_CLASS}>
+          <Link href="/properties-in-greater-noida-west/sobha-rivana" className={LINK_CLASS}>
             Sobha Rivana
           </Link>{" "}
           if you want another Greater Noida West benchmark.
@@ -447,7 +447,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
 
       <section id="pg2-photos" className="scroll-mt-28 mb-10">
         <SectionH2 id="pg2-photos-h" icon={Images}>
-          Panchsheel Greens 2 photos
+          Panchsheel Greens 2 Photos
         </SectionH2>
         <p className="mb-4 text-sm leading-relaxed text-gray-700">
           The campus photos show finished towers, landscaped walkways, the clubhouse, and the central plaza. A large portion of
@@ -463,7 +463,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
 
       <section id="pg2-flats" className="scroll-mt-28 mb-10">
         <SectionH2 id="pg2-flats-h" icon={Home}>
-          Panchsheel Greens 2 flats for sale
+          Panchsheel Greens 2 Flats for Sale
         </SectionH2>
         <p className="mb-3 text-sm font-semibold text-gray-900">Available inventory here includes:</p>
         <ul className="mb-4 list-disc space-y-1.5 pl-5 text-sm text-gray-800">
@@ -489,10 +489,10 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
             Brochure &amp; details
           </Link>
           <Link
-            href="/properties-in-greater-noida"
+            href="/properties-in-greater-noida-west"
             className="inline-flex items-center justify-center rounded-lg border border-gray-300 bg-white px-5 py-2.5 text-sm font-semibold text-gray-800 hover:border-[#CBB27A]"
           >
-            Greater Noida properties
+            Greater Noida West properties
           </Link>
           <Link
             href="/blog/3bhk-flats-in-greater-noida"
@@ -505,7 +505,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
 
       <section id="pg2-review" className="scroll-mt-28 mb-10">
         <SectionH2 id="pg2-review-h" icon={ThumbsUp}>
-          Panchsheel Greens 2 review
+          Panchsheel Greens 2 Review
         </SectionH2>
         <p className="mb-4 text-sm text-gray-600">An honest read for buyers doing real research.</p>
         <div className="grid gap-4 md:grid-cols-2">
@@ -565,7 +565,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
 
       <section id="pg2-invest" className="scroll-mt-28 mb-10">
         <SectionH2 id="pg2-invest-h" icon={TrendingUp}>
-          Why invest in Panchsheel Greens 2?
+          Why Invest in Panchsheel Greens 2
         </SectionH2>
         <p className="mb-4 text-sm text-gray-800">Three reasons buyers return to this project:</p>
         <ol className="m-0 list-none space-y-4 p-0">
@@ -611,7 +611,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
 
       <section id="faq-pg2" className="scroll-mt-28 mb-8">
         <SectionH2 id="faq-pg2-h" icon={CheckCircle2}>
-          Frequently asked questions
+          Panchsheel Greens 2 FAQs
         </SectionH2>
         <p className="mb-4 text-sm text-gray-600">Tap a question to expand.</p>
         <SobhaRivanaFaqAccordion items={panchsheelGreens2FaqSchemaItems} />
@@ -622,7 +622,7 @@ export function PanchsheelGreens2GreaterNoidaWestContent() {
         className="scroll-mt-28 rounded-xl border border-[#CBB27A]/25 bg-gradient-to-br from-[#CBB27A]/10 to-white p-6 text-center md:p-8"
         aria-label="Call to action"
       >
-        <h2 className="mb-3 font-poppins text-lg font-bold text-foreground md:text-xl">Next step</h2>
+        <h2 className="mb-3 font-poppins text-lg font-bold text-foreground md:text-xl">Enquire About Panchsheel Greens 2</h2>
         <p className="mx-auto mb-5 max-w-xl text-sm leading-relaxed text-gray-700">
           Floor plans, photos, brochure, price sheet, and flats for sale are on the{" "}
           <Link href={PROJECT_PAGE} className={LINK_CLASS}>

@@ -145,37 +145,37 @@ export function GdaDevelopmentImpactGhaziabadProperty2026Content() {
           </li>
           <li>
             <a href="#what-gda-pushing" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What GDA is pushing in 2026
+              GDA Development Projects in Ghaziabad in 2026
             </a>
           </li>
           <li>
             <a href="#four-projects" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Four projects buyers should track
+              GDA Projects Ghaziabad Buyers Should Track
             </a>
           </li>
           <li>
             <a href="#impact-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Price impact at a glance
+              How GDA Projects Could Affect Ghaziabad Property Prices
             </a>
           </li>
           <li>
             <a href="#where-prices-move" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Where prices may move first
+              Where Ghaziabad Property Prices May Move First
             </a>
           </li>
           <li>
             <a href="#buyer-checks" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What to verify before you book
+              What to Check Before Buying After a GDA Announcement
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying Property in Ghaziabad After GDA Plans
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              GDA and Ghaziabad Property Price FAQs
             </a>
           </li>
         </ol>
@@ -200,7 +200,7 @@ export function GdaDevelopmentImpactGhaziabadProperty2026Content() {
 
       <section id="what-gda-pushing" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What GDA is pushing in 2026
+          GDA Development Projects in Ghaziabad in 2026
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -236,7 +236,7 @@ export function GdaDevelopmentImpactGhaziabadProperty2026Content() {
 
       <section id="four-projects" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Four GDA projects buyers should track
+          GDA Projects Ghaziabad Buyers Should Track
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           These four show up in almost every serious Ghaziabad market note we read in 2026. Read them as direction, not
@@ -288,7 +288,7 @@ export function GdaDevelopmentImpactGhaziabadProperty2026Content() {
 
       <section id="impact-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How GDA projects could hit prices
+          How GDA Projects Could Affect Ghaziabad Property Prices
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this table to test a broker&apos;s pitch against the project that actually touches your pin.
@@ -340,7 +340,7 @@ export function GdaDevelopmentImpactGhaziabadProperty2026Content() {
 
       <section id="where-prices-move" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Where Ghaziabad prices may move first
+          Where Ghaziabad Property Prices May Move First
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -445,7 +445,7 @@ export function GdaDevelopmentImpactGhaziabadProperty2026Content() {
 
       <section id="buyer-checks" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What to verify before you book on a GDA headline
+          What to Check Before Buying After a GDA Announcement
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -483,7 +483,7 @@ export function GdaDevelopmentImpactGhaziabadProperty2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you buy after GDA announcements
+          Buying Property in Ghaziabad After GDA Plans
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -527,7 +527,7 @@ export function GdaDevelopmentImpactGhaziabadProperty2026Content() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">GDA and Ghaziabad Property Price FAQs</h2>
         <SobhaRivanaFaqAccordion items={gdaDevelopmentImpactGhaziabadFaqSchemaItems} />
       </section>
     </div>

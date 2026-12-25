@@ -97,14 +97,14 @@ function ArticleFigure({
 }
 
 const PAGE_TOC: { href: string; title: string }[] = [
-  { href: "#sobha-rivana-project-table", title: "Snapshot (Quick Facts)" },
-  { href: "#sobha-rivana-project-overview", title: "Sobha Rivana Project Overview" },
-  { href: "#sobha-rivana-developer", title: "Sobha Rivana Developer Background" },
-  { href: "#sobha-rivana-rera", title: "Sobha Rivana RERA Status" },
-  { href: "#sobha-rivana-location", title: "Sobha Rivana Location Review" },
-  { href: "#sobha-rivana-floor-plans", title: "Sobha Rivana Layouts and Sizes" },
-  { href: "#sobha-rivana-amenities", title: "Sobha Rivana Amenities and Open Spaces" },
-  { href: "#sobha-rivana-price", title: "Sobha Rivana Pricing and Payment Plans" },
+  { href: "#sobha-rivana-project-table", title: "Sobha Rivana Greater Noida West at a Glance" },
+  { href: "#sobha-rivana-project-overview", title: "Sobha Rivana Project Overview in Greater Noida West" },
+  { href: "#sobha-rivana-developer", title: "Sobha Limited: Developer of Sobha Rivana" },
+  { href: "#sobha-rivana-rera", title: "Sobha Rivana UP RERA Registration and Status" },
+  { href: "#sobha-rivana-location", title: "Sobha Rivana Location: Sector 1, Greater Noida West" },
+  { href: "#sobha-rivana-floor-plans", title: "Sobha Rivana Floor Plans: 2 BHK, 3 BHK and 4 BHK" },
+  { href: "#sobha-rivana-amenities", title: "Sobha Rivana Amenities, Clubhouse and Open Spaces" },
+  { href: "#sobha-rivana-price", title: "Sobha Rivana Price and Payment Plans" },
 ];
 
 const FAQ_ITEMS: { question: string; answer: string }[] = [
@@ -193,7 +193,7 @@ function SpecTable() {
     <div className="my-10 rounded-2xl border border-gray-200 overflow-hidden shadow-sm bg-white">
       <div className="bg-[#0f1112] px-5 py-4 border-b border-gray-800">
         <h2 className="text-sm font-bold uppercase tracking-[0.12em] text-[#CBB27A] font-poppins">
-          Sobha Rivana: project at a glance
+          Sobha Rivana Greater Noida West at a Glance
         </h2>
       </div>
       <div className="overflow-x-auto">
@@ -258,10 +258,13 @@ export function SobhaRivanaGreaterNoidaWestContent() {
       <section id="sobha-rivana-project-overview" className="scroll-mt-28 mb-14">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-5 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Sobha Rivana project overview in Greater Noida West
+          Sobha Rivana Project Overview in Greater Noida West
         </h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          Sobha Rivana is a premium residential project by Sobha in Sector 1, Greater Noida West, planned across a significant
+          <Link href="/properties-in-greater-noida-west/sobha-rivana" className="text-[#CBB27A] font-semibold hover:underline">
+            Sobha Rivana
+          </Link>{" "}
+          is a premium residential project by Sobha in Sector 1, Greater Noida West, planned across a significant
           land parcel with multiple towers and a full set of lifestyle amenities. The development focuses on efficient
           layouts, open spaces, and a structured community setup suited for end users looking to upgrade within the micro
           market.
@@ -271,7 +274,7 @@ export function SobhaRivanaGreaterNoidaWestContent() {
       <section id="sobha-rivana-developer" className="scroll-mt-28 mb-14">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-5 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Sobha Limited: The developer behind Sobha Rivana
+          Sobha Limited: Developer of Sobha Rivana
         </h2>
         <p className="text-gray-700 leading-relaxed mb-5">
           Sobha Limited is a publicly listed real estate developer with over 25 years of experience. Founded in 1995, it
@@ -284,8 +287,8 @@ export function SobhaRivanaGreaterNoidaWestContent() {
         </p>
         <p className="text-gray-700 leading-relaxed">
           When you work with Celeste Abode, we place Sobha Rivana next to other credible names on our{" "}
-          <Link href="/properties-in-greater-noida" className="text-[#CBB27A] font-semibold hover:underline">
-            properties in Greater Noida
+          <Link href="/properties-in-greater-noida-west" className="text-[#CBB27A] font-semibold hover:underline">
+            properties in Greater Noida West
           </Link>{" "}
           page and help you see where it wins for your budget and where another project might fit better.
         </p>
@@ -300,7 +303,7 @@ export function SobhaRivanaGreaterNoidaWestContent() {
       <section id="sobha-rivana-rera" className="scroll-mt-28 mb-14">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-5 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Sobha Rivana UP RERA registration and status
+          Sobha Rivana UP RERA Registration and Status
         </h2>
         <p className="text-gray-700 leading-relaxed mb-5">
           Sobha Rivana is registered on UP RERA as <strong>{SOBHA_RIVANA_RERA_FULL}</strong>, with a registration date of{" "}
@@ -323,7 +326,7 @@ export function SobhaRivanaGreaterNoidaWestContent() {
       <section id="sobha-rivana-location" className="scroll-mt-28 mb-14">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-5 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Sobha Rivana location: Sector 1, Greater Noida West
+          Sobha Rivana Location: Sector 1, Greater Noida West
         </h2>
         <p className="text-gray-700 leading-relaxed mb-5">
           Sector 1 sits inside Greater Noida West, the belt most people still call Noida Extension. It is a dense
@@ -353,7 +356,7 @@ export function SobhaRivanaGreaterNoidaWestContent() {
         />
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-5 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Floor plans and unit mix: 2 BHK, 3 BHK, 4 BHK
+          Sobha Rivana Floor Plans: 2 BHK, 3 BHK and 4 BHK
         </h2>
         <p className="text-gray-700 leading-relaxed mb-5">
           Sobha Rivana is pitched as a full-size Sobha offering in NCR: two-, three-, and four-bedroom apartments with generous
@@ -382,7 +385,7 @@ export function SobhaRivanaGreaterNoidaWestContent() {
       <section id="sobha-rivana-amenities" className="scroll-mt-28 mb-14">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-4 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Sobha Rivana amenities, clubhouse, and open spaces
+          Sobha Rivana Amenities, Clubhouse and Open Spaces
         </h2>
         <p className="text-gray-700 leading-relaxed mb-2 text-sm md:text-base">
           The marketing story for Sobha Rivana includes a large clubhouse, river-themed landscaping, sports and wellness spaces,
@@ -405,7 +408,7 @@ export function SobhaRivanaGreaterNoidaWestContent() {
       <section id="sobha-rivana-price" className="scroll-mt-28 mb-14">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-5 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Sobha Rivana price, payment plans, and bank eligibility view
+          Sobha Rivana Price and Payment Plans
         </h2>
         <p className="text-gray-700 leading-relaxed mb-4">
           Early conversations often open near <strong>₹2.25 crore</strong> for select two- and three-bedroom formats,
@@ -436,7 +439,7 @@ export function SobhaRivanaGreaterNoidaWestContent() {
       <section id="faq-sobha-rivana" className="scroll-mt-28 mb-6">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-2 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Sobha Rivana FAQs for buyers in 2026
+          Sobha Rivana Greater Noida West FAQs
         </h2>
         <p className="text-sm text-gray-600 mb-6 max-w-2xl">Tap a question to read the answer.</p>
         <SobhaRivanaFaqAccordion items={FAQ_ITEMS} />
@@ -447,7 +450,7 @@ export function SobhaRivanaGreaterNoidaWestContent() {
         aria-label="Call to action"
       >
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-3 font-poppins">
-          Talk to Celeste Abode about Sobha Rivana
+          Enquire About Sobha Rivana Greater Noida West
         </h2>
         <p className="text-gray-600 max-w-lg mx-auto mb-6 text-sm md:text-base leading-relaxed">
           Share what you are looking for: budget, configuration, and whether Sobha Rivana is one of several names on your list.

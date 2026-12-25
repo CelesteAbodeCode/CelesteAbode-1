@@ -172,32 +172,32 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
           </li>
           <li>
             <a href="#siddharth-vihar-ghaziabad" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Where Siddharth Vihar Sits
+              Where Siddharth Vihar Sits in Ghaziabad
             </a>
           </li>
           <li>
             <a href="#siddharth-real-estate" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How The Market Compares
+              Siddharth Vihar Property Market Compared
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How It Compares
+              Siddharth Vihar vs Other Ghaziabad Areas
             </a>
           </li>
           <li>
             <a href="#property-siddharth" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What You Can Buy Here
+              Property Options in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              Buying Property in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Frequently Asked Questions
+              Siddharth Vihar Ghaziabad FAQs
             </a>
           </li>
         </ol>
@@ -225,7 +225,7 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
 
       <section id="siddharth-vihar-ghaziabad" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Where Siddharth Vihar Sits
+          Where Siddharth Vihar Sits in Ghaziabad
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -276,7 +276,7 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
 
       <section id="siddharth-real-estate" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How The Market Compares
+          Siddharth Vihar Property Market Compared
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -331,7 +331,7 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How It Compares
+          Siddharth Vihar vs Other Ghaziabad Areas
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Other Ghaziabad areas are not the problem. They suit a different buyer. Read the row that matches how you
@@ -361,7 +361,7 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
 
       <section id="property-siddharth" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What You Can Buy Here
+          Property Options in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -404,7 +404,7 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          Buying Property in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -437,7 +437,7 @@ export function WhatMakesSiddharthViharDifferentGhaziabadContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Frequently Asked Questions
+          Siddharth Vihar Ghaziabad FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={whatMakesSiddharthViharDifferentGhaziabadFaqSchemaItems} />
       </section>

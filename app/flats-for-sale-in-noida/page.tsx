@@ -360,7 +360,7 @@ export default async function FlatsForSaleInNoidaPage() {
                 Ready to Buy a Flat in Noida?
               </h2>
               <p className="text-white/85 leading-relaxed font-poppins mb-8">
-                Get a shortlist of verified flats, site visit support, and documentation review. No hard sell—just clarity.
+                Find the right property with verified options, guided site visits, and expert assistance at every step. No pressure, just honest advice.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a

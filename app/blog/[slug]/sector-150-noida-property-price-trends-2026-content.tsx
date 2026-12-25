@@ -183,27 +183,27 @@ export function Sector150NoidaPropertyPriceTrends2026Content() {
           </li>
           <li>
             <a href="#investment-opportunities" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Investment Opportunities
+              Sector 150 Noida Investment Opportunities
             </a>
           </li>
           <li>
             <a href="#future-growth" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Future Growth
+              Sector 150 Noida Future Growth
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How The Quotes Compare
+              Sector 150 Noida Project Prices Compared
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              Buying Property in Sector 150 Noida
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Common Questions
+              Sector 150 Noida Property Price FAQs
             </a>
           </li>
         </ol>
@@ -325,7 +325,7 @@ export function Sector150NoidaPropertyPriceTrends2026Content() {
 
       <section id="investment-opportunities" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Investment Opportunities
+          Sector 150 Noida Investment Opportunities
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -440,7 +440,7 @@ export function Sector150NoidaPropertyPriceTrends2026Content() {
 
       <section id="future-growth" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Future Growth
+          Sector 150 Noida Future Growth
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -486,7 +486,7 @@ export function Sector150NoidaPropertyPriceTrends2026Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How The Quotes Compare
+          Sector 150 Noida Project Prices Compared
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this table as a starting point. Prices and project details are indicative and subject to change.
@@ -523,7 +523,7 @@ export function Sector150NoidaPropertyPriceTrends2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          Buying Property in Sector 150 Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -562,7 +562,7 @@ export function Sector150NoidaPropertyPriceTrends2026Content() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Common Questions
+          Sector 150 Noida Property Price FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={sector150NoidaPropertyPriceTrends2026FaqSchemaItems} />
       </section>

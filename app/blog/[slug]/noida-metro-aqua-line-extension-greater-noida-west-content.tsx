@@ -4,7 +4,7 @@ import { Building2 } from "lucide-react";
 import { SobhaRivanaFaqAccordion } from "./sobha-rivana-faq-accordion";
 
 const CONSULT = "/request-a-free-consultation";
-const PROPERTIES_GN = "/properties-in-greater-noida";
+const PROPERTIES_GN = "/properties-in-greater-noida-west";
 const PROPERTIES_NOIDA = "/properties-in-noida";
 const PROPERTIES_YE = "/properties-in-yamuna-expressway";
 const SOBHA_RIVANA = "/properties-in-greater-noida-west/sobha-rivana";
@@ -110,7 +110,7 @@ export const noidaMetroAquaLineExtensionGreaterNoidaWestFaqSchemaItems: {
   },
 ];
 
-const CTA_SIZER_LABELS = ["Properties in Greater Noida", "Book a free consultation"] as const;
+const CTA_SIZER_LABELS = ["Properties in Greater Noida West", "Book a free consultation"] as const;
 
 const CTA_SIZER =
   "invisible col-start-1 row-start-1 block h-0 max-h-0 overflow-hidden whitespace-nowrap px-5 py-2.5 text-sm font-medium font-poppins";
@@ -153,7 +153,7 @@ export function NoidaMetroAquaLineExtensionGreaterNoidaWestCtaPair({
           : "grid w-max max-w-full grid-cols-1 gap-3"
       }
     >
-      {renderCell(PROPERTIES_GN, "Properties in Greater Noida", "primary")}
+      {renderCell(PROPERTIES_GN, "Properties in Greater Noida West", "primary")}
       {renderCell(CONSULT, "Book a free consultation", "secondary")}
     </div>
   );
@@ -180,27 +180,27 @@ export function NoidaMetroAquaLineExtensionGreaterNoidaWestContent() {
           </li>
           <li>
             <a href="#five-stations" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Route, Five Stations and Blue Line Interchange
+              Aqua Line Extension Route, Stations and Blue Line Interchange
             </a>
           </li>
           <li>
             <a href="#property-greater-noida-west" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Property in Greater Noida West: What Buyers Should Know
+              Greater Noida West Property and the Aqua Line Extension
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Aqua Line Extension: Station-wise Details
+              Aqua Line Extension Station Details
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Finding a Property Near the Proposed Metro Route
+              Property Near the Aqua Line Extension Route
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Frequently Asked Questions
+              Aqua Line Extension Greater Noida West FAQs
             </a>
           </li>
         </ol>
@@ -269,7 +269,7 @@ export function NoidaMetroAquaLineExtensionGreaterNoidaWestContent() {
 
       <section id="five-stations" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Route, Five Stations and Blue Line Interchange
+          Aqua Line Extension Route, Stations and Blue Line Interchange
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -313,7 +313,7 @@ export function NoidaMetroAquaLineExtensionGreaterNoidaWestContent() {
 
       <section id="property-greater-noida-west" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Property in Greater Noida West: What Buyers Should Know
+          Greater Noida West Property and the Aqua Line Extension
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -325,7 +325,7 @@ export function NoidaMetroAquaLineExtensionGreaterNoidaWestContent() {
           <p>
             Browse{" "}
             <Link href={PROPERTIES_GN} className={LINK}>
-              properties in Greater Noida
+              properties in Greater Noida West
             </Link>{" "}
             to see current options on this side of the Expressway.
           </p>
@@ -390,7 +390,7 @@ export function NoidaMetroAquaLineExtensionGreaterNoidaWestContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Aqua Line Extension: Station-wise Details
+          Aqua Line Extension Station Details
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           These are the five stations named for the ₹2,390 crore Aqua Line extension. Exact platform locations can
@@ -421,7 +421,7 @@ export function NoidaMetroAquaLineExtensionGreaterNoidaWestContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Finding a Property Near the Proposed Metro Route
+          Property Near the Aqua Line Extension Route
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -458,7 +458,7 @@ export function NoidaMetroAquaLineExtensionGreaterNoidaWestContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Frequently Asked Questions
+          Aqua Line Extension Greater Noida West FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={noidaMetroAquaLineExtensionGreaterNoidaWestFaqSchemaItems} />
       </section>

@@ -151,37 +151,37 @@ export function YamunaExpresswaySmartestInvestment2026Content() {
           </li>
           <li>
             <a href="#why-smart" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why Yamuna Expressway looks smart in 2026
+              Why Yamuna Expressway Property Stands Out in 2026
             </a>
           </li>
           <li>
             <a href="#three-reasons" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Three reasons the investment thesis holds
+              Reasons to Consider Yamuna Expressway Property
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Yamuna Expressway vs other NCR belts
+              Yamuna Expressway vs Other NCR Property Belts
             </a>
           </li>
           <li>
             <a href="#what-to-buy" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What to shortlist, not just where
+              Yamuna Expressway Projects to Shortlist
             </a>
           </li>
           <li>
             <a href="#before-buy" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What to verify before you invest
+              What to Check Before Buying on Yamuna Expressway
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying Property on Yamuna Expressway
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Yamuna Expressway Property Investment FAQs
             </a>
           </li>
         </ol>
@@ -205,7 +205,7 @@ export function YamunaExpresswaySmartestInvestment2026Content() {
 
       <section id="why-smart" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why Yamuna Expressway looks smart in 2026
+          Why Yamuna Expressway Property Stands Out in 2026
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -247,7 +247,7 @@ export function YamunaExpresswaySmartestInvestment2026Content() {
 
       <section id="three-reasons" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Three reasons the investment thesis holds
+          Reasons to Consider Yamuna Expressway Property
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           These show up in almost every Yamuna Expressway enquiry we handle. Skip any one and the &quot;smartest&quot;
@@ -311,7 +311,7 @@ export function YamunaExpresswaySmartestInvestment2026Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Yamuna Expressway vs other NCR belts
+          Yamuna Expressway vs Other NCR Property Belts
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this when someone says Yamuna is always cheaper, or always riskier. Both can be true depending on the
@@ -344,7 +344,7 @@ export function YamunaExpresswaySmartestInvestment2026Content() {
 
       <section id="what-to-buy" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What to shortlist, not just where
+          Yamuna Expressway Projects to Shortlist
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -407,7 +407,7 @@ export function YamunaExpresswaySmartestInvestment2026Content() {
 
       <section id="before-buy" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What to verify before you invest on Yamuna Expressway
+          What to Check Before Buying on Yamuna Expressway
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -451,7 +451,7 @@ export function YamunaExpresswaySmartestInvestment2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you invest on Yamuna Expressway
+          Buying Property on Yamuna Expressway
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -500,7 +500,7 @@ export function YamunaExpresswaySmartestInvestment2026Content() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Yamuna Expressway Property Investment FAQs</h2>
         <SobhaRivanaFaqAccordion items={yamunaExpresswaySmartestInvestmentFaqSchemaItems} />
       </section>
     </div>

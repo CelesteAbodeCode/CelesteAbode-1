@@ -155,32 +155,32 @@ export function GdaDevelopmentPlansGhaziabadLocationsGrowth2026Content() {
           </li>
           <li>
             <a href="#gda-2026-plan" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What GDA is planning in 2026
+              GDA Development Plans for Ghaziabad in 2026
             </a>
           </li>
           <li>
             <a href="#growth-locations" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Ghaziabad locations poised for growth
+              Ghaziabad Locations for Property Growth
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Location comparison table
+              GDA Growth Locations in Ghaziabad
             </a>
           </li>
           <li>
             <a href="#match-brief" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Match the location to your brief
+              Matching a Ghaziabad Growth Belt to Your Brief
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Choosing a Ghaziabad Property Location
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              GDA Development Plans Ghaziabad FAQs
             </a>
           </li>
         </ol>
@@ -205,7 +205,7 @@ export function GdaDevelopmentPlansGhaziabadLocationsGrowth2026Content() {
 
       <section id="gda-2026-plan" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What GDA is planning in 2026
+          GDA Development Plans for Ghaziabad in 2026
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -240,7 +240,7 @@ export function GdaDevelopmentPlansGhaziabadLocationsGrowth2026Content() {
 
       <section id="growth-locations" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Ghaziabad locations poised for real estate growth
+          Ghaziabad Locations for Property Growth
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Five belts show up most often when buyers ask where GDA plans could lift values. Read each block against your
@@ -365,7 +365,7 @@ export function GdaDevelopmentPlansGhaziabadLocationsGrowth2026Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          GDA growth locations at a glance
+          GDA Growth Locations in Ghaziabad
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this table to sanity-check a pitch against the belt you actually need.
@@ -419,7 +419,7 @@ export function GdaDevelopmentPlansGhaziabadLocationsGrowth2026Content() {
 
       <section id="match-brief" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Match the GDA growth belt to your brief
+          Matching a Ghaziabad Growth Belt to Your Brief
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -460,7 +460,7 @@ export function GdaDevelopmentPlansGhaziabadLocationsGrowth2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you pick a growth belt
+          Choosing a Ghaziabad Property Location
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -504,7 +504,7 @@ export function GdaDevelopmentPlansGhaziabadLocationsGrowth2026Content() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">GDA Development Plans Ghaziabad FAQs</h2>
         <SobhaRivanaFaqAccordion items={gdaDevelopmentPlansGhaziabadFaqSchemaItems} />
       </section>
     </div>

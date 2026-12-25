@@ -1,6 +1,5 @@
 import Link from "next/link";
 import Image from "next/image";
-import { SOBHA_RIVANA_BLOG_PATH } from "@/lib/blog-data";
 
 export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
   return (
@@ -16,22 +15,22 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
         <ol className="space-y-3 text-sm text-gray-700">
           <li>
             <a href="#why-upcoming-luxury-matters" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              1. Why upcoming luxury projects in Noida and Greater Noida matter now
+              Why Upcoming Luxury Projects in Noida and Greater Noida Matter
             </a>
           </li>
           <li>
             <a href="#noida-luxury-projects" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              2. Upcoming luxury projects in Noida
+              Upcoming Luxury Projects in Noida
             </a>
           </li>
           <li>
             <a href="#greater-noida-luxury-projects" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              3. Upcoming luxury projects in Greater Noida and Noida Extension
+              Upcoming Luxury Projects in Greater Noida and Noida Extension
             </a>
           </li>
           <li>
             <a href="#how-to-shortlist" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              4. How to shortlist luxury projects in Noida and Greater Noida
+              How to Shortlist Luxury Projects in Noida and Greater Noida
             </a>
           </li>
         </ol>
@@ -47,7 +46,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
       <section id="why-upcoming-luxury-matters" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          1. Why upcoming luxury projects in Noida and Greater Noida matter
+          Why Upcoming Luxury Projects in Noida and Greater Noida Matter
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -72,7 +71,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
       <section id="noida-luxury-projects" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          2. Upcoming luxury projects in Noida
+          Upcoming Luxury Projects in Noida
         </h2>
 
         <div className="space-y-12 text-gray-700 leading-relaxed">
@@ -238,7 +237,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
       <section id="greater-noida-luxury-projects" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          3. Upcoming luxury projects in Greater Noida and Noida Extension
+          Upcoming Luxury Projects in Greater Noida and Noida Extension
         </h2>
 
         <div className="space-y-12 text-gray-700 leading-relaxed">
@@ -260,7 +259,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             </div>
             <p className="mb-4">
               <Link
-                href={SOBHA_RIVANA_BLOG_PATH}
+                href="/properties-in-greater-noida-west/sobha-rivana"
                 className="text-[#CBB27A] font-semibold hover:underline"
               >
                 Sobha Rivana
@@ -272,8 +271,8 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
             <p>
               For many NCR buyers, Sobha Rivana sits in the same shortlist as other premium Greater Noida West options
               under{" "}
-              <Link href="/properties-in-greater-noida" className="text-[#CBB27A] font-semibold hover:underline">
-                premium properties in Greater Noida
+              <Link href="/properties-in-greater-noida-west" className="text-[#CBB27A] font-semibold hover:underline">
+                premium properties in Greater Noida West
               </Link>
               , especially when they want strong brand comfort with better space value than central Noida.
             </p>
@@ -322,8 +321,8 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
                 Eternia Residences
               </Link>{" "}
               and compare it with other{" "}
-              <Link href="/properties-in-greater-noida" className="text-[#CBB27A] font-semibold hover:underline">
-                premium properties in Greater Noida
+              <Link href="/properties-in-greater-noida-west" className="text-[#CBB27A] font-semibold hover:underline">
+                premium properties in Greater Noida West
               </Link>{" "}
               in the same budget band.
             </p>
@@ -368,8 +367,8 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
                 CRC Joyous Greater Noida West
               </Link>{" "}
               with other similar communities, browsing{" "}
-              <Link href="/properties-in-greater-noida" className="text-[#CBB27A] font-semibold hover:underline">
-                apartments in Greater Noida
+              <Link href="/properties-in-greater-noida-west" className="text-[#CBB27A] font-semibold hover:underline">
+                apartments in Greater Noida West
               </Link>{" "}
               can help you understand how pricing and layout sizes stack up.
             </p>
@@ -414,8 +413,8 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
                 Renox Thrive Sector 10
               </Link>{" "}
               against at least two or three other{" "}
-              <Link href="/properties-in-greater-noida" className="text-[#CBB27A] font-semibold hover:underline">
-                premium properties in Greater Noida
+              <Link href="/properties-in-greater-noida-west" className="text-[#CBB27A] font-semibold hover:underline">
+                premium properties in Greater Noida West
               </Link>{" "}
               so that the differences in density, tower placements and amenity design are clear.
             </p>
@@ -459,8 +458,8 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
                 VVIP Sector 12 Greater Noida West
               </Link>{" "}
               alongside other{" "}
-              <Link href="/properties-in-greater-noida" className="text-[#CBB27A] font-semibold hover:underline">
-                premium properties in Greater Noida
+              <Link href="/properties-in-greater-noida-west" className="text-[#CBB27A] font-semibold hover:underline">
+                premium properties in Greater Noida West
               </Link>{" "}
               when you do a final shortlist, so that builder strength and location all line up.
             </p>
@@ -562,8 +561,8 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
                 Irish Platinum
               </Link>{" "}
               and neighbouring{" "}
-              <Link href="/properties-in-greater-noida" className="text-[#CBB27A] font-semibold hover:underline">
-                Greater Noida properties
+              <Link href="/properties-in-greater-noida-west" className="text-[#CBB27A] font-semibold hover:underline">
+                Greater Noida West properties
               </Link>
               .
             </p>
@@ -575,7 +574,7 @@ export function UpcomingLuxuryProjectsNoidaGreaterNoidaContent() {
       <section id="how-to-shortlist" className="scroll-mt-24 mb-4 md:mb-8">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          5. How to shortlist luxury projects in Noida and Greater Noida
+          How to Shortlist Luxury Projects in Noida and Greater Noida
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>

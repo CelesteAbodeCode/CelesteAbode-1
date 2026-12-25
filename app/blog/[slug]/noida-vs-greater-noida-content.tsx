@@ -16,27 +16,27 @@ export function NoidaVsGreaterNoidaContent() {
         <ol className="space-y-3 text-sm text-gray-700">
           <li>
             <a href="#why-compare" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              1. Noida vs Greater Noida property comparison in 2026
+              Noida vs Greater Noida Property Comparison in 2026
             </a>
           </li>
           <li>
             <a href="#prices" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              2. Price reality in Noida and Greater Noida
+              Property Prices in Noida and Greater Noida
             </a>
           </li>
           <li>
             <a href="#connectivity" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              3. Connectivity for property in Noida vs Greater Noida
+              Noida vs Greater Noida Property Connectivity
             </a>
           </li>
           <li>
             <a href="#who-for-whom" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              4. Who should pick Noida, who should pick Greater Noida
+              Who Should Buy in Noida or Greater Noida
             </a>
           </li>
           <li>
             <a href="#how-to-decide" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              5. How to shortlist property in Noida or Greater Noida
+              How to Shortlist Property in Noida or Greater Noida
             </a>
           </li>
         </ol>
@@ -54,7 +54,7 @@ export function NoidaVsGreaterNoidaContent() {
       <section id="why-compare" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          1. Noida vs Greater Noida property comparison in 2026
+          Noida vs Greater Noida Property Comparison in 2026
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -101,7 +101,7 @@ export function NoidaVsGreaterNoidaContent() {
       <section id="prices" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          2. Price reality in Noida and Greater Noida
+          Property Prices in Noida and Greater Noida
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -131,7 +131,7 @@ export function NoidaVsGreaterNoidaContent() {
       <section id="connectivity" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          3. Connectivity for property in Noida vs Greater Noida
+          Noida vs Greater Noida Property Connectivity
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -168,7 +168,7 @@ export function NoidaVsGreaterNoidaContent() {
       <section id="who-for-whom" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          4. Who should pick Noida, who should pick Greater Noida
+          Who Should Buy in Noida or Greater Noida
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -205,7 +205,7 @@ export function NoidaVsGreaterNoidaContent() {
       <section id="how-to-decide" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          5. How to shortlist property in Noida or Greater Noida
+          How to Shortlist Property in Noida or Greater Noida
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -247,7 +247,7 @@ export function NoidaVsGreaterNoidaContent() {
         aria-label="Call to action"
       >
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-3 font-poppins">
-          Let Celeste Abode help you choose between Noida and Greater Noida
+          Choosing Property in Noida or Greater Noida
         </h2>
         <p className="text-gray-600 max-w-xl mx-auto mb-6 text-sm md:text-base leading-relaxed">
           Share your budget, timeline, and preference. Our real estate consultants will prepare a focused shortlist with

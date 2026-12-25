@@ -163,32 +163,32 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
           </li>
           <li>
             <a href="#ready" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Ready To Move
+              Ready-to-Move Flats in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#under-construction" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Under Construction
+              Under-Construction Flats in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Side By Side Table
+              Ready-to-Move vs Under-Construction in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#property-pin" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How The Pin Works
+              Siddharth Vihar Location and Daily Travel
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              Choosing a Flat in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Frequently Asked Questions
+              Ready-to-Move vs Under-Construction Siddharth Vihar FAQs
             </a>
           </li>
         </ol>
@@ -210,7 +210,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="ready" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Ready To Move
+          Ready-to-Move Flats in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -257,7 +257,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="under-construction" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Under Construction
+          Under-Construction Flats in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -294,7 +294,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Side By Side Table
+          Ready-to-Move vs Under-Construction in Siddharth Vihar
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Keep this when someone sells both as the same Siddharth Vihar deal.
@@ -342,7 +342,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="property-pin" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How The Pin Works
+          Siddharth Vihar Location and Daily Travel
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -393,7 +393,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          Choosing a Flat in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -426,7 +426,7 @@ export function ReadyVsUnderConstructionSiddharthViharContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Frequently Asked Questions
+          Ready-to-Move vs Under-Construction Siddharth Vihar FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={readyVsUnderConstructionSiddharthViharFaqSchemaItems} />
       </section>

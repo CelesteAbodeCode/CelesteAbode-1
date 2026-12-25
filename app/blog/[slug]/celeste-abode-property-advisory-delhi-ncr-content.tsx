@@ -119,32 +119,32 @@ export function CelesteAbodePropertyAdvisoryDelhiNcrContent() {
           </li>
           <li>
             <a href="#why-advisory" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why expert advisory matters in Delhi NCR
+              Why Property Advisory Matters in Delhi NCR
             </a>
           </li>
           <li>
             <a href="#why-celeste" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why choose Celeste Abode
+              Why Choose Celeste Abode for Property Advisory
             </a>
           </li>
           <li>
             <a href="#coverage" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Where we advise across NCR
+              Property Advisory Across Delhi NCR
             </a>
           </li>
           <li>
             <a href="#who-we-help" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Who we work with
+              Who Uses Celeste Abode Property Advisory
             </a>
           </li>
           <li>
             <a href="#how-it-works" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How advisory works with us
+              How Celeste Abode Property Advisory Works
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Delhi NCR Property Advisory FAQs
             </a>
           </li>
         </ol>
@@ -166,7 +166,7 @@ export function CelesteAbodePropertyAdvisoryDelhiNcrContent() {
 
       <section id="why-advisory" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why expert property advisory matters in Delhi NCR
+          Why Property Advisory Matters in Delhi NCR
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -208,7 +208,7 @@ export function CelesteAbodePropertyAdvisoryDelhiNcrContent() {
 
       <section id="why-celeste" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why choose Celeste Abode for property advisory
+          Why Choose Celeste Abode for Property Advisory
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Three things show up in every engagement we take on. They are simple, but they change how the buying month
@@ -258,7 +258,7 @@ export function CelesteAbodePropertyAdvisoryDelhiNcrContent() {
 
       <section id="coverage" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Where we advise across Delhi NCR
+          Property Advisory Across Delhi NCR
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Coverage is belt-specific. The table below is a quick map; your brief might sit in one row or span two.
@@ -316,7 +316,7 @@ export function CelesteAbodePropertyAdvisoryDelhiNcrContent() {
 
       <section id="who-we-help" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Who Celeste Abode works with
+          Who Uses Celeste Abode Property Advisory
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -335,7 +335,7 @@ export function CelesteAbodePropertyAdvisoryDelhiNcrContent() {
 
       <section id="how-it-works" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How property advisory works with Celeste Abode
+          How Celeste Abode Property Advisory Works
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -376,7 +376,7 @@ export function CelesteAbodePropertyAdvisoryDelhiNcrContent() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Delhi NCR Property Advisory FAQs</h2>
         <SobhaRivanaFaqAccordion items={celesteAbodeAdvisoryDelhiNcrFaqSchemaItems} />
       </section>
     </div>

@@ -123,32 +123,32 @@ export function ValuingResidentialPropertyNoidaContent() {
           </li>
           <li>
             <a href="#why-overpay" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why buyers overpay for property in Noida
+              Why Buyers Overpay for Property in Noida
             </a>
           </li>
           <li>
             <a href="#three-layers" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Three layers that decide what a flat is worth
+              What Decides the Value of a Flat in Noida
             </a>
           </li>
           <li>
             <a href="#checklist" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Ten questions before you make an offer
+              Questions to Ask Before Buying Property in Noida
             </a>
           </li>
           <li>
             <a href="#configurations" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How to value 2 BHK and 3 BHK flats in Noida
+              How to Value 2 BHK and 3 BHK Flats in Noida
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying Property in Noida
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Valuing Residential Property in Noida FAQs
             </a>
           </li>
         </ol>
@@ -171,7 +171,7 @@ export function ValuingResidentialPropertyNoidaContent() {
 
       <section id="why-overpay" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why buyers overpay for property in Noida
+          Why Buyers Overpay for Property in Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -214,7 +214,7 @@ export function ValuingResidentialPropertyNoidaContent() {
 
       <section id="three-layers" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Three layers that decide what a flat is worth
+          What Decides the Value of a Flat in Noida
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Think of valuation in layers instead of a single lucky number. The tips below are the ten checks we use most
@@ -280,7 +280,7 @@ export function ValuingResidentialPropertyNoidaContent() {
 
       <section id="checklist" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Ten questions to ask before you make an offer
+          Questions to Ask Before Buying Property in Noida
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Print this table or keep it on your phone during the second site visit. It is the same logic as the three
@@ -334,7 +334,7 @@ export function ValuingResidentialPropertyNoidaContent() {
 
       <section id="configurations" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How to value 2 BHK and 3 BHK flats in Noida
+          How to Value 2 BHK and 3 BHK Flats in Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -362,7 +362,7 @@ export function ValuingResidentialPropertyNoidaContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you buy in Noida
+          Buying Property in Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -408,7 +408,7 @@ export function ValuingResidentialPropertyNoidaContent() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Valuing Residential Property in Noida FAQs</h2>
         <SobhaRivanaFaqAccordion items={valuingResidentialPropertyNoidaFaqSchemaItems} />
       </section>
     </div>

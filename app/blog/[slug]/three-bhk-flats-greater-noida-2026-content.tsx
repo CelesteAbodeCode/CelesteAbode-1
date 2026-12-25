@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Phone, CalendarClock } from "lucide-react";
-import { SOBHA_RIVANA_BLOG_PATH, SOBHA_RIVANA_HERO_IMAGE } from "@/lib/blog-data";
+import { SOBHA_RIVANA_HERO_IMAGE } from "@/lib/blog-data";
 import { ThreeBhkGreaterNoidaFaqAccordion } from "./three-bhk-greater-noida-faq-accordion";
 import { ThreeBhkDetailCardsCarousel } from "./three-bhk-detail-cards-carousel";
 
@@ -25,11 +25,11 @@ const GN_3BHK_PROPERTY_BLOCKS: {
   projectCtaLine: string;
 }[] = [
   {
-    href: SOBHA_RIVANA_BLOG_PATH,
+    href: "/properties-in-greater-noida-west/sobha-rivana",
     name: "Sobha Rivana",
     subtitle: "2–4 BHK · Sector 1 · Greater Noida West",
     heroImage: SOBHA_RIVANA_HERO_IMAGE,
-    carouselCta: "See pricing & full guide",
+    carouselCta: "Open Sobha Rivana",
     reraId: "UPRERAPRJ313638",
     priceRange: [
       "~₹13,000–15,000/sq ft before parking and GST",
@@ -290,7 +290,7 @@ export function ThreeBhkFlatsGreaterNoida2026Content() {
       <section className="mb-10 scroll-mt-24" id="quick-snapshot" aria-labelledby="quick-snapshot-heading">
         <h2 id="quick-snapshot-heading" className="text-xl md:text-2xl font-bold text-foreground mb-4 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Quick snapshot: 3 BHK apartments in Greater Noida (2026)
+          3 BHK Apartments in Greater Noida in 2026
         </h2>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-6">
           <div className="rounded-xl border-l-[2px] border-[#C5A059] bg-white px-8 py-10 shadow-sm transition-transform duration-300 ease-out hover:-translate-y-1 hover:shadow-md md:col-span-2 md:py-12 font-sans">
@@ -353,7 +353,7 @@ export function ThreeBhkFlatsGreaterNoida2026Content() {
       <section className="mb-14 scroll-mt-24" id="best-locations-3bhk" aria-labelledby="locations-heading">
         <h2 id="locations-heading" className="text-xl md:text-2xl font-bold text-foreground mb-4 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Best locations for 3 BHK flats in Greater Noida
+          Best Locations for 3 BHK Flats in Greater Noida
         </h2>
         <p className="text-gray-700 leading-relaxed mb-6 text-sm md:text-base">
           Match each belt to how you commute and where your family spends the week. If you want 3 bhk flats in greater noida with office access to
@@ -411,7 +411,7 @@ export function ThreeBhkFlatsGreaterNoida2026Content() {
       <section className="mb-14 scroll-mt-24" id="price-trends-2022-2026" aria-labelledby="price-trends-heading">
         <h2 id="price-trends-heading" className="text-xl md:text-2xl font-bold text-foreground mb-4 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Price trends of 3 BHK flats in Greater Noida (2022–2026)
+          3 BHK Flat Price Trends in Greater Noida
         </h2>
         <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
           <p>
@@ -440,7 +440,7 @@ export function ThreeBhkFlatsGreaterNoida2026Content() {
       <section className="mb-14 scroll-mt-24" id="3bhk-vs-2bhk" aria-labelledby="compare-heading">
         <h2 id="compare-heading" className="text-xl md:text-2xl font-bold text-foreground mb-4 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          2 BHK vs 3 BHK in Greater Noida
+          2 BHK vs 3 BHK Flats in Greater Noida
         </h2>
         <p className="text-gray-700 mb-6 text-sm md:text-base leading-relaxed">
           Use this when your EMI allows both. 3 BHK flats in Greater Noida West usually win on room-per-rupee versus
@@ -479,7 +479,7 @@ export function ThreeBhkFlatsGreaterNoida2026Content() {
       <section className="mb-14 scroll-mt-24" id="mistakes">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-4 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          Mistakes that kill deals in Noida Extension
+          Mistakes When Buying 3 BHK Flats in Greater Noida
         </h2>
         <ul className="space-y-2 pl-5 list-disc text-gray-700 text-sm md:text-base leading-relaxed">
           <li>Buying only for Jewar distance without a rush-hour commute test.</li>
@@ -494,7 +494,7 @@ export function ThreeBhkFlatsGreaterNoida2026Content() {
       <section className="mb-14 scroll-mt-24" id="faqs" aria-labelledby="faq-heading">
         <h2 id="faq-heading" className="text-xl md:text-2xl font-bold text-foreground mb-4 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          FAQs
+          3 BHK Flats in Greater Noida FAQs
         </h2>
         <p className="text-sm text-gray-600 mb-4">Tap a question to expand the answer.</p>
         <ThreeBhkGreaterNoidaFaqAccordion items={threeBhkGreaterNoidaWestFaqSchemaItems} />
@@ -506,7 +506,7 @@ export function ThreeBhkFlatsGreaterNoida2026Content() {
       >
         <div className="mx-auto max-w-xl text-center">
           <h2 id="ready-forward-heading" className="text-xl md:text-2xl font-bold text-foreground mb-4 font-poppins">
-            Ready to Move Forward?
+            Find 3 BHK Flats in Greater Noida
           </h2>
           <p className="text-gray-600 mb-8 text-sm md:text-base leading-relaxed">
             Share your budget, preferred locations, and timeline. Get a curated shortlist of high-potential 3 BHK flats in

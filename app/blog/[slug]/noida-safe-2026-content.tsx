@@ -23,27 +23,27 @@ export function NoidaSafe2026Content() {
         <ol className="space-y-3 text-sm text-gray-700">
           <li>
             <a href="#why-the-question-matters" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              1. Is investing in Noida property safe in 2026
+              Is Buying Property in Noida Safe in 2026
             </a>
           </li>
           <li>
             <a href="#market-reality" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              2. Noida property market reality: demand, prices, and sentiment
+              Noida Property Market: Demand and Prices
             </a>
           </li>
           <li>
             <a href="#infrastructure-safety" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              3. Noida infrastructure and legal safety checks
+              Noida Property Infrastructure and Legal Checks
             </a>
           </li>
           <li>
             <a href="#where-to-buy-safely" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              4. Best Noida micro-markets for safer property buying
+              Noida Areas for Buying Property
             </a>
           </li>
           <li>
             <a href="#practical-steps" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              5. Property buying checklist before investing in Noida
+              Noida Property Buying Checklist
             </a>
           </li>
         </ol>
@@ -59,7 +59,7 @@ export function NoidaSafe2026Content() {
       <section id="why-the-question-matters" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          1. Is investing in Noida property safe in 2026
+          Is Buying Property in Noida Safe in 2026
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -78,7 +78,7 @@ export function NoidaSafe2026Content() {
       <section id="market-reality" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          2. Noida property market reality: demand, prices, and sentiment
+          Noida Property Market: Demand and Prices
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -118,7 +118,7 @@ export function NoidaSafe2026Content() {
       <section id="infrastructure-safety" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          3. Noida infrastructure and legal safety checks
+          Noida Property Infrastructure and Legal Checks
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -155,7 +155,7 @@ export function NoidaSafe2026Content() {
       <section id="where-to-buy-safely" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          4. Best Noida micro-markets for safer property buying
+          Noida Areas for Buying Property
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -194,7 +194,7 @@ export function NoidaSafe2026Content() {
       <section id="practical-steps" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          5. Property buying checklist before investing in Noida
+          Noida Property Buying Checklist
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>

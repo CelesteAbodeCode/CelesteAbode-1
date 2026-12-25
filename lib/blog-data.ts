@@ -31,7 +31,7 @@ export const SOBHA_RIVANA_RERA_FULL = "UPRERAPRJ313638" as const;
 export const blogPosts: BlogPost[] = [
   {
     id: 1,
-    title: "Is Investing in Noida Property a Smart Choice in 2026? Expert Guide",
+    title: "Buying Property in Noida in 2026: Safety, Prices and Buyer Checks",
     slug: "is-noida-safe-to-buy-property-2026",
     excerpt:
       "A clear-eyed look at Noida's real estate in 2026: market strength, infrastructure, RERA safety, and how to invest with confidence.",
@@ -41,14 +41,14 @@ export const blogPosts: BlogPost[] = [
     image: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/blogs_hero_image/is_noida_still_a_safe_place.png",
     featured: true,
     views: "1.2K",
-    metaTitle: "Is Investing in Noida Property a Smart Choice in 2026? Expert Guide",
+    metaTitle: "Buying Property in Noida in 2026: Safety, Prices and Checks",
     metaDescription: "Planning to buy property in Noida in 2026? Explore safety, infrastructure growth, and market trends to make a smart investment. Connect with experts today.",
     ogImage: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/blogs_hero_image/is_noida_still_a_safe_place.png",
-    ogImageAlt: "Is Investing in Noida Property a Smart Choice in 2026",
+    ogImageAlt: "Buying Property in Noida in 2026: Safety, Prices and Buyer Checks",
   },
   {
     id: 2,
-    title: "Why Yamuna Expressway is NCR's Next Real Estate Investment Hotspot",
+    title: "Yamuna Expressway Property: Delhi NCR Growth Corridor Guide",
     slug: "yamuna-expressway-growth-corridor-delhi-ncr",
     excerpt:
       "Explore why Yamuna Expressway is emerging as Delhi NCR's fastest-growing real estate corridor. Discover investment potential and connect with property experts today.",
@@ -58,14 +58,14 @@ export const blogPosts: BlogPost[] = [
     image: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/blogs_hero_image/yamuna_expressway.png",
     featured: true,
     views: "980",
-    metaTitle: "Why Yamuna Expressway is NCR's Next Real Estate Investment Hotspot",
+    metaTitle: "Yamuna Expressway Property: Delhi NCR Growth Corridor Guide",
     metaDescription: "Explore why Yamuna Expressway is emerging as Delhi NCR's fastest-growing real estate corridor. Discover investment potential and connect with property experts today.",
     ogImage: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/blogs_hero_image/yamuna_expressway.png",
-    ogImageAlt: "Why Yamuna Expressway is NCR's Next Real Estate Investment Hotspot",
+    ogImageAlt: "Yamuna Expressway Property: Delhi NCR Growth Corridor Guide",
   },
   {
     id: 3,
-    title: "Noida or Greater Noida: Which is Better for Property Investment in 2026?",
+    title: "Noida vs Greater Noida Property Investment in 2026",
     slug: "noida-vs-greater-noida-investment-2026",
     excerpt:
       "A clear comparison of Noida and Greater Noida: prices, connectivity, infrastructure, and where to invest for the next 3–5 years.",
@@ -76,10 +76,10 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "1.1K",
     heroFullscreen: true,
-    metaTitle: "Noida or Greater Noida: Which is Better for Property Investment in 2026?",
+    metaTitle: "Noida vs Greater Noida Property Investment in 2026",
     metaDescription: "Compare Noida and Greater Noida property investment opportunities in 2026. Discover prices, infrastructure growth, and ROI potential before buying property.",
     ogImage: "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/blogs_hero_image/noida_vs_greater_noida.png",
-    ogImageAlt: "Noida or Greater Noida: Which is Better for Property Investment in 2026?",
+    ogImageAlt: "Noida vs Greater Noida Property Investment in 2026",
   },
   {
     id: 4,
@@ -156,7 +156,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 8,
-    title: "3 BHK Flats in Greater Noida – Top Projects, Best Prices & Smart Investment Picks",
+    title: "3 BHK Flats in Greater Noida: Projects, Prices and Locations",
     slug: "3bhk-flats-in-greater-noida",
     excerpt:
       "Discover handpicked 3 BHK apartments across Greater Noida's best locations. Compare pricing, builders, and availability before booking your site visit.",
@@ -168,7 +168,7 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "0",
     heroFullscreen: true,
-    metaTitle: "3BHK Flats in Greater Noida | Price, Projects & Investment Guide",
+    metaTitle: "3 BHK Flats in Greater Noida: Price, Projects and Locations",
     metaDescription:
       "Explore 3BHK flats in Greater Noida West with price trends, top projects, best sectors, investment guide, and availability in Noida Extension & Greater Noida West.",
     ogImage:
@@ -178,7 +178,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 9,
-    title: "Panchsheel Greens 2 Greater Noida West Price & Location Info",
+    title: "Panchsheel Greens 2 Greater Noida West: Price, Floor Plans and Location",
     slug: "panchsheel-greens-2-greater-noida-west",
     excerpt:
       "Explore Panchsheel Greens 2 Greater Noida West price, floor plan, photos, resale flats, location map, nearest metro, pin code and units in Noida Extension area.",
@@ -190,7 +190,7 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "0",
     heroFullscreen: true,
-    metaTitle: "Panchsheel Greens 2 Greater Noida West Price & Location Info",
+    metaTitle: "Panchsheel Greens 2 Greater Noida West: Price, Floor Plans and Location",
     metaDescription:
       "Explore Panchsheel Greens 2 Greater Noida West price, floor plan, photos, resale flats, location map, nearest metro, pin code and units in Noida Extension area.",
     ogImage:
@@ -221,7 +221,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 11,
-    title: "Top 10 Tips for Valuing Residential Real Estate Investments in Noida",
+    title: "Valuing Residential Property in Noida: 10 Tips for Buyers",
     slug: "top-10-tips-valuing-residential-property-noida",
     excerpt:
       "Ten checks to value flats in Noida: location, all-in cost, and exit, before you book.",
@@ -233,7 +233,7 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "0",
     heroFullscreen: true,
-    metaTitle: "Top 10 Tips for Valuing Residential Real Estate in Noida (2026)",
+    metaTitle: "Valuing Residential Property in Noida: 10 Buyer Tips",
     metaDescription:
       "Learn how to value property in Noida before you buy. Ten tips on pricing, RERA, 2 and 3 BHK flats, plus how a real estate agency can help you shortlist flats for sale in Noida.",
     ogImage:
@@ -305,7 +305,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 15,
-    title: "Why Property in Sector 150 Noida is the Best Investment Destination in 2026",
+    title: "Sector 150 Noida Property Investment in 2026",
     slug: "sector-150-noida-best-investment-destination-2026",
     excerpt:
       "Low-density planning, Expressway access, and premium end-user demand: why Sector 150 Noida stands apart, and what to verify before you book.",
@@ -317,7 +317,7 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "0",
     heroFullscreen: true,
-    metaTitle: "Why Property in Sector 150 Noida is the Best Investment Destination (2026)",
+    metaTitle: "Sector 150 Noida Property Investment in 2026",
     metaDescription:
       "Sector 150 Noida in 2026: low-density planning, Noida Expressway access, and premium flats. Compare belts, verify RERA, and see how Celeste Abode helps you buy smart.",
     ogImage:
@@ -326,7 +326,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 16,
-    title: "Why Noida Expressway is the Best Place to Buy Property in 2026",
+    title: "Buying Property on Noida Expressway in 2026",
     slug: "noida-expressway-best-place-buy-property-2026",
     excerpt:
       "Cross-NCR connectivity, sector choice from Sector 150 to Greater Noida West, and what to verify before you book on the Noida Expressway belt in 2026.",
@@ -338,7 +338,7 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "0",
     heroFullscreen: true,
-    metaTitle: "Why Noida Expressway is the Best Place to Buy Property (2026)",
+    metaTitle: "Buying Property on Noida Expressway in 2026",
     metaDescription:
       "Noida Expressway property in 2026: corridor connectivity, Sector 150 to Greater Noida West, buyer checks, and how Celeste Abode helps you shortlist smart.",
     ogImage:
@@ -392,7 +392,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 19,
-    title: "Why Property in Yamuna Expressway is the Smartest Real Estate Investment in 2026",
+    title: "Yamuna Expressway Property Investment in 2026",
     slug: "yamuna-expressway-smartest-real-estate-investment-2026",
     excerpt:
       "Why Yamuna Expressway still looks smart in 2026: Jewar Airport, entry tickets, project depth in 22A and 22D, and what to verify before you invest.",
@@ -404,7 +404,7 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "0",
     heroFullscreen: true,
-    metaTitle: "Why Yamuna Expressway is the Smartest Real Estate Investment (2026)",
+    metaTitle: "Yamuna Expressway Property Investment in 2026",
     metaDescription:
       "Yamuna Expressway property investment in 2026: Jewar Airport, entry vs NCR belts, Sector 22A and 22D projects, and how Celeste Abode helps you shortlist smart.",
     ogImage:
@@ -414,7 +414,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 20,
-    title: "Noida Expressway Property Price Trends: What Buyers Need to Know",
+    title: "Noida Expressway Property Price Trends in 2026",
     slug: "noida-expressway-property-price-trends-2026",
     excerpt:
       "Mid-2026 Noida Expressway price bands by sector, what Jewar already priced in, and how to read all-in tickets before you book.",
@@ -426,7 +426,7 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "0",
     heroFullscreen: true,
-    metaTitle: "Noida Expressway Property Price Trends 2026 | Buyer Guide",
+    metaTitle: "Noida Expressway Property Price Trends in 2026",
     metaDescription:
       "Noida Expressway property prices in 2026: Sector 150, 137, and mid-belt bands, Jewar impact, all-in ticket checks, and how Celeste Abode helps buyers.",
     ogImage:
@@ -591,7 +591,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 28,
-    title: "Why Property Near Jewar Airport is the Best Investment Opportunity in 2026",
+    title: "Property Near Jewar Airport: Investment Guide for 2026",
     slug: "why-property-near-jewar-airport-best-investment-2026",
     excerpt:
       "Property near Jewar Airport for ROI in 2026: lower entry than premium Noida, an open airport, and what can help or hurt your return.",
@@ -603,7 +603,7 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "0",
     heroFullscreen: true,
-    metaTitle: "Why Property Near Jewar Airport is the Best Investment Opportunity in 2026",
+    metaTitle: "Property Near Jewar Airport: Investment Guide for 2026",
     metaDescription:
       "Property near Jewar Airport as a 2026 investment: ROI from Yamuna Expressway entry prices, an open Noida International Airport, and what to check before you put money down.",
     ogImage:
@@ -700,7 +700,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 33,
-    title: "What Makes Siddharth Vihar Different from Other Ghaziabad Residential Areas?",
+    title: "Siddharth Vihar vs Other Ghaziabad Residential Areas",
     slug: "what-makes-siddharth-vihar-different-ghaziabad",
     excerpt:
       "Siddharth Vihar Ghaziabad vs other residential areas: expressway, new 3 and 4 BHK, and why Siddharth Vihar real estate is the 2026 highway address.",
@@ -712,7 +712,7 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "0",
     heroFullscreen: true,
-    metaTitle: "What Makes Siddharth Vihar Different from Other Ghaziabad Residential Areas?",
+    metaTitle: "Siddharth Vihar vs Other Ghaziabad Residential Areas",
     metaDescription:
       "What makes Siddharth Vihar Ghaziabad different: Siddharth Vihar real estate and property in Siddharth Vihar Ghaziabad vs Indirapuram, Vaishali, and Vasundhara.",
     ogImage:
@@ -830,7 +830,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 39,
-    title: "Greater Noida West to Get 3 New Underpasses: Traffic Relief on the Way",
+    title: "3 Proposed Underpasses in Greater Noida West: Locations and Status",
     slug: "greater-noida-west-3-new-underpasses-traffic-relief",
     excerpt:
       "GNIDA has proposed underpasses at Rise Police Chowki, the Panchmukhi Hanuman Temple roundabout and Tilpata. They are still proposals, not approved construction.",
@@ -842,12 +842,54 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     views: "0",
     heroFullscreen: true,
-    metaTitle: "Greater Noida West to Get 3 New Underpasses: Traffic Relief on the Way",
+    metaTitle: "3 Proposed Underpasses in Greater Noida West: Locations and Status",
     metaDescription:
       "GNIDA has proposed three Greater Noida West underpasses at Rise Police Chowki, Panchmukhi Hanuman Temple roundabout and Tilpata. Status, locations, and what buyers should know.",
     ogImage:
       "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/BLOG%3A%20Greater%20Noida%20West%20to%20Get%203%20New%20Underpasses/Greater%20Noida%20West%20to%20Get%203%20New%20Underpasses_0.webp",
     ogImageAlt: "Greater Noida West roads and junctions where three underpasses are proposed",
+  },
+  {
+    id: 40,
+    title: "Yamuna Pushta Road Extension: ₹280 Crore Road Project to Boost Noida Connectivity",
+    slug: "yamuna-pushta-road-extension-noida-sector-150",
+    excerpt:
+      "Noida has approved ₹280 crore for a 10 km Yamuna Pushta Road extension from Sector 135 to Yamuna Expressway, via Sector 150.",
+    category: "Market Intelligence",
+    readTime: "7 min read",
+    date: "December 8, 2026",
+    image:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Why%20Noida%20Expressway%20is%20the%20Best%20Place%20to%20Buy%20Property%20in%202026/Why%20Noida%20Expressway%20is%20the%20Best%20Place%20to%20Buy%20Property%20in%202026_1.webp",
+    featured: true,
+    views: "0",
+    heroFullscreen: true,
+    metaTitle: "Yamuna Pushta Road Extension: ₹280 Crore Road Project to Boost Noida Connectivity",
+    metaDescription:
+      "Noida approves a ₹280 crore plan for a 10 km Yamuna Pushta Road extension. Explore the proposed route, Sector 150 connectivity and nearby projects.",
+    ogImage:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/Why%20Noida%20Expressway%20is%20the%20Best%20Place%20to%20Buy%20Property%20in%202026/Why%20Noida%20Expressway%20is%20the%20Best%20Place%20to%20Buy%20Property%20in%202026_1.webp",
+    ogImageAlt: "Noida Expressway corridor near Sector 150 and the planned Yamuna Pushta Road extension",
+  },
+  {
+    id: 41,
+    title: "Greater Noida West vs Greater Noida: Where Are Buyers Looking?",
+    slug: "greater-noida-west-vs-greater-noida-buyers-looking",
+    excerpt:
+      "Greater Noida West vs Greater Noida in 2026. See where buyers are looking, how the two belts differ, and which projects to compare before you visit.",
+    category: "Market Analysis",
+    readTime: "8 min read",
+    date: "December 14, 2026",
+    image:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/BLOG%3A%20Greater%20Noida%20West%20vs%20Greater%20Noida%3A%20Where%20Are%20Buyers%20Looking%3F/Greater%20Noida%20West%20vs%20Greater%20Noida_2.webp",
+    featured: true,
+    views: "0",
+    heroFullscreen: true,
+    metaTitle: "Greater Noida West vs Greater Noida: Where Are Buyers Looking?",
+    metaDescription:
+      "Greater Noida West vs Greater Noida in 2026. See where buyers are looking, how metro and roads differ, and which Sector 1 projects to compare.",
+    ogImage:
+      "https://pub-8b549a102c1947ddb8ca422febdbc1dd.r2.dev/BLOG%3A%20Greater%20Noida%20West%20vs%20Greater%20Noida%3A%20Where%20Are%20Buyers%20Looking%3F/Greater%20Noida%20West%20vs%20Greater%20Noida_2.webp",
+    ogImageAlt: "Map of Greater Noida West beside Noida and Greater Noida around Pari Chowk",
   },
 ];
 
@@ -1430,6 +1472,40 @@ export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
       "sobha-rivana-greater-noida-west",
       "noida-vs-greater-noida-investment-2026",
       "panchsheel-greens-2-greater-noida-west",
+    ];
+    const picked: BlogPost[] = [];
+    for (const s of prioritySlugs) {
+      const post = others.find((p) => p.slug === s);
+      if (post) picked.push(post);
+    }
+    const rest = others.filter((p) => !prioritySlugs.includes(p.slug));
+    return [...picked, ...rest].slice(0, limit);
+  }
+  if (currentSlug === "greater-noida-west-vs-greater-noida-buyers-looking") {
+    const prioritySlugs = [
+      "noida-vs-greater-noida-investment-2026",
+      "best-locations-buy-flats-greater-noida-2026",
+      "noida-metro-aqua-line-extension-greater-noida-west",
+      "greater-noida-west-3-new-underpasses-traffic-relief",
+      "sobha-rivana-greater-noida-west",
+      "3bhk-flats-in-greater-noida",
+    ];
+    const picked: BlogPost[] = [];
+    for (const s of prioritySlugs) {
+      const post = others.find((p) => p.slug === s);
+      if (post) picked.push(post);
+    }
+    const rest = others.filter((p) => !prioritySlugs.includes(p.slug));
+    return [...picked, ...rest].slice(0, limit);
+  }
+  if (currentSlug === "yamuna-pushta-road-extension-noida-sector-150") {
+    const prioritySlugs = [
+      "sector-150-noida-property-price-trends-2026",
+      "best-residential-projects-sector-150-noida-buyers-guide",
+      "noida-expressway-best-place-buy-property-2026",
+      "best-sectors-yamuna-expressway-property-2026",
+      "top-reasons-invest-sector-150-noida-expressway-jewar-airport",
+      "noida-international-airport-impact-property-prices-noida-expressway",
     ];
     const picked: BlogPost[] = [];
     for (const s of prioritySlugs) {

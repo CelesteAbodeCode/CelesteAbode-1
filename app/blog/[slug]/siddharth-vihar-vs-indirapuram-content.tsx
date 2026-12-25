@@ -179,32 +179,32 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
           </li>
           <li>
             <a href="#prices-product" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Prices And What You Get
+              Siddharth Vihar vs Indirapuram Property Prices
             </a>
           </li>
           <li>
             <a href="#daily-commute" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Office, School And Weekends
+              Siddharth Vihar and Indirapuram for Office and School
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Side By Side Table
+              Siddharth Vihar vs Indirapuram Comparison
             </a>
           </li>
           <li>
             <a href="#who-fits" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Which Area Fits You
+              Siddharth Vihar or Indirapuram: Which Area Fits You
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              Choosing Between Siddharth Vihar and Indirapuram
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Frequently Asked Questions
+              Siddharth Vihar vs Indirapuram FAQs
             </a>
           </li>
         </ol>
@@ -275,7 +275,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="prices-product" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Prices And What You Get
+          Siddharth Vihar vs Indirapuram Property Prices
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -335,7 +335,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="daily-commute" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Office, School And Weekends
+          Siddharth Vihar and Indirapuram for Office and School
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -369,7 +369,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Side By Side Table
+          Siddharth Vihar vs Indirapuram Comparison
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Keep this when someone tries to sell both as one east Ghaziabad story.
@@ -417,7 +417,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="who-fits" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Which Area Fits You
+          Siddharth Vihar or Indirapuram: Which Area Fits You
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -443,7 +443,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          Choosing Between Siddharth Vihar and Indirapuram
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -475,7 +475,7 @@ export function SiddharthViharVsIndirapuramPropertyRequirementsContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Frequently Asked Questions
+          Siddharth Vihar vs Indirapuram FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={siddharthViharVsIndirapuramFaqSchemaItems} />
       </section>

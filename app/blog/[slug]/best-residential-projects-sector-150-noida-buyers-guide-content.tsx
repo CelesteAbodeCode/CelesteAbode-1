@@ -198,12 +198,12 @@ export function BestResidentialProjectsSector150Content() {
           </li>
           <li>
             <a href="#flats-noida" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Flats in Noida
+              Flats in Noida Near Sector 150
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How The Projects Compare
+              Sector 150 Noida Projects Compared
             </a>
           </li>
           <li>
@@ -213,12 +213,12 @@ export function BestResidentialProjectsSector150Content() {
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              Choosing a Sector 150 Noida Project
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Common Questions
+              Sector 150 Noida Projects FAQs
             </a>
           </li>
         </ol>
@@ -307,7 +307,7 @@ export function BestResidentialProjectsSector150Content() {
 
       <section id="flats-noida" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Flats in Noida
+          Flats in Noida Near Sector 150
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -374,7 +374,7 @@ export function BestResidentialProjectsSector150Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How The Projects Compare
+          Sector 150 Noida Projects Compared
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           The first four rows are Sector 150. The rest are other Noida Expressway projects we take buyers to see. Rates
@@ -476,7 +476,7 @@ export function BestResidentialProjectsSector150Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          Choosing a Sector 150 Noida Project
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -509,7 +509,7 @@ export function BestResidentialProjectsSector150Content() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Common Questions
+          Sector 150 Noida Projects FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={bestResidentialProjectsSector150FaqSchemaItems} />
       </section>

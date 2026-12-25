@@ -184,12 +184,12 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              First-Time Homebuying in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Frequently Asked Questions
+              Siddharth Vihar Homebuyer Checklist FAQs
             </a>
           </li>
         </ol>
@@ -387,7 +387,7 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          First-Time Homebuying in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -421,7 +421,7 @@ export function PropertyBuyingChecklistSiddharthViharContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Frequently Asked Questions
+          Siddharth Vihar Homebuyer Checklist FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={propertyBuyingChecklistSiddharthViharFaqSchemaItems} />
       </section>

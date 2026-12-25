@@ -152,37 +152,37 @@ export function BestSectorsYamunaExpresswayProperty2026Content() {
           </li>
           <li>
             <a href="#why-sectors" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why sector choice matters on the Yamuna Expressway
+              Why Sector Choice Matters on Yamuna Expressway
             </a>
           </li>
           <li>
             <a href="#top-sectors" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Best sectors for returns and luxury living
+              Best Sectors to Buy Property on Yamuna Expressway
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Sector 22A vs 22D vs mid-corridor
+              Yamuna Expressway Sector 22A vs Sector 22D
             </a>
           </li>
           <li>
             <a href="#active-projects" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Active projects to shortlist
+              Yamuna Expressway Projects to Shortlist
             </a>
           </li>
           <li>
             <a href="#before-buy" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What to verify before you book
+              What to Check Before Buying on Yamuna Expressway
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying Property on Yamuna Expressway
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Yamuna Expressway Property FAQs
             </a>
           </li>
         </ol>
@@ -208,7 +208,7 @@ export function BestSectorsYamunaExpresswayProperty2026Content() {
 
       <section id="why-sectors" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why sector choice matters on the Yamuna Expressway
+          Why Sector Choice Matters on Yamuna Expressway
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -251,7 +251,7 @@ export function BestSectorsYamunaExpresswayProperty2026Content() {
 
       <section id="top-sectors" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Best sectors for high returns and luxury living
+          Best Sectors to Buy Property on Yamuna Expressway
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           These three belts show up in almost every Yamuna Expressway enquiry we handle. None is a blanket buy. Each
@@ -317,7 +317,7 @@ export function BestSectorsYamunaExpresswayProperty2026Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Sector 22A vs 22D vs mid-corridor
+          Yamuna Expressway Sector 22A vs Sector 22D
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this when someone says the whole Yamuna Expressway is &quot;cheap&quot; or &quot;already peaked.&quot; Both can be true in
@@ -352,7 +352,7 @@ export function BestSectorsYamunaExpresswayProperty2026Content() {
 
       <section id="active-projects" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Active projects to shortlist on Yamuna Expressway
+          Yamuna Expressway Projects to Shortlist
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -427,7 +427,7 @@ export function BestSectorsYamunaExpresswayProperty2026Content() {
 
       <section id="before-buy" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What to verify before you buy on Yamuna Expressway
+          What to Check Before Buying on Yamuna Expressway
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -469,7 +469,7 @@ export function BestSectorsYamunaExpresswayProperty2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you buy on Yamuna Expressway
+          Buying Property on Yamuna Expressway
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -518,7 +518,7 @@ export function BestSectorsYamunaExpresswayProperty2026Content() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Yamuna Expressway Property FAQs</h2>
         <SobhaRivanaFaqAccordion items={bestSectorsYamunaExpresswayFaqSchemaItems} />
       </section>
     </div>

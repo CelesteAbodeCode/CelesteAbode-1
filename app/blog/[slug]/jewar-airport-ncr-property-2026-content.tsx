@@ -20,27 +20,27 @@ export function JewarAirportNcrProperty2026Content() {
         <ol className="space-y-3 text-sm text-gray-700">
           <li>
             <a href="#why-jewar-matters" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              1. Why Jewar Airport is a game-changer for NCR property
+              Why Jewar Airport Matters for NCR Property
             </a>
           </li>
           <li>
             <a href="#who-benefits-most" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              2. Jewar airport impact on Noida and Greater Noida micro-markets
+              Jewar Airport Impact on Noida and Greater Noida
             </a>
           </li>
           <li>
             <a href="#price-reality" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              3. Jewar airport property price trend in 2026
+              Jewar Airport Property Price Trend in 2026
             </a>
           </li>
           <li>
             <a href="#avoiding-hype" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              4. How to invest without overpaying for &quot;airport proximity&quot;
+              How to Buy Property Near Jewar Airport Without Overpaying
             </a>
           </li>
           <li>
             <a href="#next-steps" className="hover:text-[#CBB27A] transition-colors block py-0.5">
-              5. How to buy property near Jewar airport safely
+              How to Buy Property Near Jewar Airport
             </a>
           </li>
         </ol>
@@ -55,7 +55,7 @@ export function JewarAirportNcrProperty2026Content() {
       <section id="why-jewar-matters" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          1. Why Jewar Airport is a game-changer for NCR property
+          Why Jewar Airport Matters for NCR Property
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -87,7 +87,7 @@ export function JewarAirportNcrProperty2026Content() {
       <section id="who-benefits-most" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          2. Jewar airport impact on Noida and Greater Noida micro-markets
+          Jewar Airport Impact on Noida and Greater Noida
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -118,7 +118,7 @@ export function JewarAirportNcrProperty2026Content() {
       <section id="price-reality" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          3. Jewar airport property price trend in 2026
+          Jewar Airport Property Price Trend in 2026
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -156,7 +156,7 @@ export function JewarAirportNcrProperty2026Content() {
       <section id="avoiding-hype" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          4. How to invest without overpaying for &quot;airport proximity&quot;
+          How to Buy Property Near Jewar Airport Without Overpaying
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -177,7 +177,7 @@ export function JewarAirportNcrProperty2026Content() {
       <section id="next-steps" className="scroll-mt-24 mb-16">
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
           <span className="w-1 h-7 bg-[#CBB27A] rounded-full shrink-0" />
-          5. How to buy property near Jewar airport safely
+          How to Buy Property Near Jewar Airport
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>

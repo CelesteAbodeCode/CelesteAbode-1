@@ -4,7 +4,7 @@ import { Building2 } from "lucide-react";
 import { SobhaRivanaFaqAccordion } from "./sobha-rivana-faq-accordion";
 
 const CONSULT = "/request-a-free-consultation";
-const PROPERTIES_GN = "/properties-in-greater-noida";
+const PROPERTIES_GN = "/properties-in-greater-noida-west";
 const SOBHA_RIVANA = "/properties-in-greater-noida-west/sobha-rivana";
 const ATS_DESTINAIRE = "/properties-in-greater-noida-west/ats-destinaire-sector-1-greater-noida-west";
 const NIRALA_TRIO = "/properties-in-greater-noida-west/nirala-trio-sector-2-greater-noida-west";
@@ -92,7 +92,7 @@ export const greaterNoidaWest3NewUnderpassesFaqSchemaItems: {
   },
 ];
 
-const CTA_SIZER_LABELS = ["Properties in Greater Noida", "Book a free consultation"] as const;
+const CTA_SIZER_LABELS = ["Properties in Greater Noida West", "Book a free consultation"] as const;
 
 const CTA_SIZER =
   "invisible col-start-1 row-start-1 block h-0 max-h-0 overflow-hidden whitespace-nowrap px-5 py-2.5 text-sm font-medium font-poppins";
@@ -135,7 +135,7 @@ export function GreaterNoidaWest3NewUnderpassesCtaPair({
           : "grid w-max max-w-full grid-cols-1 gap-3"
       }
     >
-      {renderCell(PROPERTIES_GN, "Properties in Greater Noida", "primary")}
+      {renderCell(PROPERTIES_GN, "Properties in Greater Noida West", "primary")}
       {renderCell(CONSULT, "Book a free consultation", "secondary")}
     </div>
   );
@@ -157,32 +157,32 @@ export function GreaterNoidaWest3NewUnderpassesContent() {
           </li>
           <li>
             <a href="#three-underpasses" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Three Proposed Underpasses in Greater Noida West
+              Greater Noida West Underpasses: Three Proposed Locations
             </a>
           </li>
           <li>
             <a href="#locations" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Proposed Locations
+              Greater Noida West Underpass Locations
             </a>
           </li>
           <li>
             <a href="#gaur-chowk" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How This Differs from the Gaur Chowk Underpass
+              Greater Noida West Underpasses and Gaur Chowk
             </a>
           </li>
           <li>
             <a href="#property" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Property in Greater Noida West: What Buyers Should Know
+              Greater Noida West Property and the Proposed Underpasses
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Finding a Property in Greater Noida West
+              Finding Property in Greater Noida West
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Frequently Asked Questions
+              Greater Noida West Underpass FAQs
             </a>
           </li>
         </ol>
@@ -202,7 +202,7 @@ export function GreaterNoidaWest3NewUnderpassesContent() {
 
       <section id="three-underpasses" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Three Proposed Underpasses in Greater Noida West
+          Greater Noida West Underpasses: Three Proposed Locations
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -236,7 +236,7 @@ export function GreaterNoidaWest3NewUnderpassesContent() {
 
       <section id="locations" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Proposed Locations
+          Greater Noida West Underpass Locations
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Nearby areas listed here are those discussed with the proposals. They are not confirmed walking distances
@@ -287,7 +287,7 @@ export function GreaterNoidaWest3NewUnderpassesContent() {
 
       <section id="gaur-chowk" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How This Differs from the Gaur Chowk Underpass
+          Greater Noida West Underpasses and Gaur Chowk
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -300,7 +300,7 @@ export function GreaterNoidaWest3NewUnderpassesContent() {
 
       <section id="property" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Property in Greater Noida West: What Buyers Should Know
+          Greater Noida West Property and the Proposed Underpasses
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -312,7 +312,7 @@ export function GreaterNoidaWest3NewUnderpassesContent() {
           <p>
             Buyers comparing homes in this belt can start with{" "}
             <Link href={PROPERTIES_GN} className={LINK}>
-              properties in Greater Noida
+              properties in Greater Noida West
             </Link>
             . Location, possession status and the current drive to work remain the practical checks.
           </p>
@@ -335,7 +335,7 @@ export function GreaterNoidaWest3NewUnderpassesContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Finding a Property in Greater Noida West
+          Finding Property in Greater Noida West
         </h2>
         <div
           id="next-step"
@@ -363,7 +363,7 @@ export function GreaterNoidaWest3NewUnderpassesContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Frequently Asked Questions
+          Greater Noida West Underpass FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={greaterNoidaWest3NewUnderpassesFaqSchemaItems} />
       </section>

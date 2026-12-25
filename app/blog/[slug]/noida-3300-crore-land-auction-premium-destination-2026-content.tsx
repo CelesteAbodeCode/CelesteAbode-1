@@ -151,42 +151,42 @@ export function Noida3300CroreLandAuctionPremiumDestination2026Content() {
         <ol className="space-y-2.5 text-sm text-gray-700">
           <li>
             <a href="#lead" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              The night Noida land went nuclear
+              Introduction
             </a>
           </li>
           <li>
             <a href="#what-sold" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What ₹3,300 crore actually bought
+              What the ₹3,300 Crore Noida Land Auction Bought
             </a>
           </li>
           <li>
             <a href="#why-premium" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why builders fought so hard
+              Why Builders Bid in the Noida Land Auction
             </a>
           </li>
           <li>
             <a href="#auction-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Five plots, five different stories
+              Five Plots in the Noida Land Auction
             </a>
           </li>
           <li>
             <a href="#where-premium-shows" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Where homebuyers feel it first
+              Where Noida Homebuyers See the Land Auction First
             </a>
           </li>
           <li>
             <a href="#before-buy" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode keeps you safe
+              Buying Property in Noida After the Land Auction
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What happens when you call us
+              Property Search in Noida and Greater Noida
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Noida Land Auction and Property FAQs
             </a>
           </li>
         </ol>
@@ -216,7 +216,7 @@ export function Noida3300CroreLandAuctionPremiumDestination2026Content() {
 
       <section id="what-sold" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What ₹3,300 crore actually bought
+          What the ₹3,300 Crore Noida Land Auction Bought
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -257,7 +257,7 @@ export function Noida3300CroreLandAuctionPremiumDestination2026Content() {
 
       <section id="why-premium" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why builders fought so hard
+          Why Builders Bid in the Noida Land Auction
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Nobody pays double reserve for fun. Behind that Sector 108 number sit three reasons every serious buyer should
@@ -317,7 +317,7 @@ export function Noida3300CroreLandAuctionPremiumDestination2026Content() {
 
       <section id="auction-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Five plots, five different stories
+          Five Plots in the Noida Land Auction
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           The next time a sales pitch says “the auction proves every pin will double,” open this table. Five plots went
@@ -371,7 +371,7 @@ export function Noida3300CroreLandAuctionPremiumDestination2026Content() {
 
       <section id="where-premium-shows" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Where homebuyers feel it first
+          Where Noida Homebuyers See the Land Auction First
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -438,7 +438,7 @@ export function Noida3300CroreLandAuctionPremiumDestination2026Content() {
 
       <section id="before-buy" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode keeps you safe after the headline
+          Buying Property in Noida After the Land Auction
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -484,7 +484,7 @@ export function Noida3300CroreLandAuctionPremiumDestination2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What happens when you call Celeste Abode
+          Property Search in Noida and Greater Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -522,7 +522,7 @@ export function Noida3300CroreLandAuctionPremiumDestination2026Content() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Noida Land Auction and Property FAQs</h2>
         <SobhaRivanaFaqAccordion items={noida3300CroreLandAuctionFaqSchemaItems} />
       </section>
     </div>

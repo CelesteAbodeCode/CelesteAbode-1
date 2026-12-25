@@ -161,32 +161,32 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
           </li>
           <li>
             <a href="#two-bhk" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Choosing A 2 BHK
+              2 BHK Flats in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#three-bhk" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Choosing A 3 BHK
+              3 BHK Flats in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Side By Side Table
+              2 BHK vs 3 BHK in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#flats-ghz" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How These Flats Sit
+              Siddharth Vihar Flat Size and Layout
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              Buying a Flat in Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Frequently Asked Questions
+              2 BHK vs 3 BHK Siddharth Vihar FAQs
             </a>
           </li>
         </ol>
@@ -207,7 +207,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="two-bhk" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Choosing A 2 BHK
+          2 BHK Flats in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -259,7 +259,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="three-bhk" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Choosing A 3 BHK
+          3 BHK Flats in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -295,7 +295,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Side By Side Table
+          2 BHK vs 3 BHK in Siddharth Vihar
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Keep this when a salesperson treats both sizes as the same Siddharth Vihar story.
@@ -343,7 +343,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="flats-ghz" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How These Flats Sit
+          Siddharth Vihar Flat Size and Layout
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -402,7 +402,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          Buying a Flat in Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -435,7 +435,7 @@ export function TwoVsThreeBhkFlatsSiddharthViharContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Frequently Asked Questions
+          2 BHK vs 3 BHK Siddharth Vihar FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={twoVsThreeBhkSiddharthViharFaqSchemaItems} />
       </section>

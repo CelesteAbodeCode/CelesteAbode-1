@@ -9,7 +9,6 @@ import {
   TrendingUp,
   AlertTriangle,
 } from "lucide-react";
-import { SOBHA_RIVANA_BLOG_PATH } from "@/lib/blog-data";
 import { SobhaRivanaFaqAccordion } from "./sobha-rivana-faq-accordion";
 
 const CONSULT = "/request-a-free-consultation";
@@ -19,7 +18,7 @@ const PROPERTIES_YE = "/properties-in-yamuna-expressway";
 
 /** Listing paths on celesteabode.com (enquiry / inventory). */
 const P = {
-  sobhaRivanaGuide: SOBHA_RIVANA_BLOG_PATH,
+  sobhaRivanaGuide: "/properties-in-greater-noida-west/sobha-rivana",
   rgPleiaddes: "/properties-in-greater-noida-west/rg-pleiaddes",
   eternia: "/properties-in-greater-noida-west/eternia-residences",
   kviraajMayfair: "/properties-in-greater-noida-west/kviraaj-mayfair-residency",
@@ -155,32 +154,32 @@ export function BestLocationsFlatsGreaterNoida2026Content() {
         <ol className="space-y-2.5 text-sm text-gray-700">
           <li>
             <a href="#why-2026" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why Greater Noida in 2026?
+              Why Buy Flats in Greater Noida in 2026
             </a>
           </li>
           <li>
             <a href="#locations" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Best locations to buy flats
+              Best Locations to Buy Flats in Greater Noida
             </a>
           </li>
           <li>
             <a href="#before-buy" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What to look for before you buy
+              What to Check Before You Buy Flats in Greater Noida
             </a>
           </li>
           <li>
             <a href="#3bhk" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              3 BHK: what to expect
+              3 BHK Flats in Greater Noida: What to Expect
             </a>
           </li>
           <li>
             <a href="#price-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Price range by zone
+              Apartment Prices in Greater Noida by Zone in 2026
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              FAQ
+              Flats in Greater Noida FAQs
             </a>
           </li>
         </ol>
@@ -245,7 +244,7 @@ export function BestLocationsFlatsGreaterNoida2026Content() {
       <section id="why-2026" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 flex items-center gap-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
           <span className="h-7 w-1 shrink-0 rounded-full bg-[#CBB27A]" />
-          Why Greater Noida in 2026?
+          Why Buy Flats in Greater Noida in 2026
         </h2>
         <div className="space-y-5 text-gray-700 leading-relaxed">
           <p>
@@ -282,7 +281,7 @@ export function BestLocationsFlatsGreaterNoida2026Content() {
       <section id="locations" className="scroll-mt-24 mb-14">
         <h2 className="mb-2 flex items-center gap-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
           <span className="h-7 w-1 shrink-0 rounded-full bg-[#CBB27A]" />
-          Best locations to buy flats in Greater Noida
+          Best Locations to Buy Flats in Greater Noida
         </h2>
         <p className="mb-8 text-gray-600 leading-relaxed">
           Below is a zone-by-zone read: who each belt suits, what is driving prices, and the honest trade-off.
@@ -492,7 +491,7 @@ export function BestLocationsFlatsGreaterNoida2026Content() {
       <section id="before-buy" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 flex items-center gap-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
           <span className="h-7 w-1 shrink-0 rounded-full bg-[#CBB27A]" />
-          What to look for before you buy flats in Greater Noida
+          What to Check Before You Buy Flats in Greater Noida
         </h2>
         <ul className="space-y-4">
           {[
@@ -535,7 +534,7 @@ export function BestLocationsFlatsGreaterNoida2026Content() {
       <section id="3bhk" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 flex items-center gap-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
           <span className="h-7 w-1 shrink-0 rounded-full bg-[#CBB27A]" />
-          3 BHK flats in Greater Noida: what to expect
+          3 BHK Flats in Greater Noida: What to Expect
         </h2>
         <div className="space-y-4 text-gray-700 leading-relaxed">
           <p>
@@ -571,7 +570,7 @@ export function BestLocationsFlatsGreaterNoida2026Content() {
       <section id="price-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 flex items-center gap-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
           <span className="h-7 w-1 shrink-0 rounded-full bg-[#CBB27A]" />
-          Apartments in Greater Noida: price range by zone (2026)
+          Apartment Prices in Greater Noida by Zone in 2026
         </h2>
         <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
           <table className="w-full min-w-[520px] border-collapse text-left text-sm">
@@ -626,17 +625,17 @@ export function BestLocationsFlatsGreaterNoida2026Content() {
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 flex items-center gap-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
           <span className="h-7 w-1 shrink-0 rounded-full bg-[#CBB27A]" />
-          Frequently asked questions
+          Flats in Greater Noida FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={bestLocationsGreaterNoidaFaqSchemaItems} />
       </section>
 
-      {/* Next step */}
+      {/* Find Flats in Greater Noida */}
       <section
         className="scroll-mt-24 rounded-2xl border border-[#CBB27A]/35 bg-gradient-to-br from-[#0f1112] to-[#1a1d22] px-6 py-10 text-center text-white shadow-lg"
         id="next-step"
       >
-        <h2 className="mb-3 text-xl font-semibold tracking-tight text-white font-poppins md:text-2xl">Next step</h2>
+        <h2 className="mb-3 text-xl font-semibold tracking-tight text-white font-poppins md:text-2xl">Find Flats in Greater Noida</h2>
         <p className="mx-auto mb-8 max-w-xl text-sm leading-relaxed text-white md:text-base">
           Shortlist by belt and budget on our hubs, or book a consultation. We map suitable properties and flats to your commute, school
           needs, and hold period without the hard sell.

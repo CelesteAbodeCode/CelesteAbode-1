@@ -139,32 +139,32 @@ export function BestNeighborhoodsGhaziabadValueGrowth2026Content() {
           </li>
           <li>
             <a href="#why-belts" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why Ghaziabad is several markets in one city
+              Ghaziabad Property Markets in One City
             </a>
           </li>
           <li>
             <a href="#top-neighborhoods" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Best neighborhoods for value and growth
+              Best Neighbourhoods in Ghaziabad for Property
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Quick comparison table
+              Ghaziabad Neighbourhoods at a Glance
             </a>
           </li>
           <li>
             <a href="#pick-belt" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How to pick your belt in 2026
+              How to Choose a Ghaziabad Property Belt in 2026
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying Property in Ghaziabad
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Ghaziabad Property FAQs
             </a>
           </li>
         </ol>
@@ -188,7 +188,7 @@ export function BestNeighborhoodsGhaziabadValueGrowth2026Content() {
 
       <section id="why-belts" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why Ghaziabad is several markets in one city
+          Ghaziabad Property Markets in One City
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -211,7 +211,7 @@ export function BestNeighborhoodsGhaziabadValueGrowth2026Content() {
         <div className="relative aspect-[16/9] w-full">
           <Image
             src={GHAZIABAD_VISUAL}
-            alt="Best neighborhoods in Ghaziabad for value and growth: residential belts across east NCR"
+            alt="Best Neighbourhoods in Ghaziabad for Property: residential belts across east NCR"
             fill
             className="object-cover object-center"
             sizes="(max-width: 768px) 100vw, min(896px, 100vw)"
@@ -225,7 +225,7 @@ export function BestNeighborhoodsGhaziabadValueGrowth2026Content() {
 
       <section id="top-neighborhoods" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Best neighborhoods in Ghaziabad for value and growth
+          Best Neighbourhoods in Ghaziabad for Property
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Five belts show up most often when buyers ask us where to look. Match the row to your brief before you fixate
@@ -289,7 +289,7 @@ export function BestNeighborhoodsGhaziabadValueGrowth2026Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Ghaziabad neighborhoods at a glance
+          Ghaziabad Neighbourhoods at a Glance
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this table to sanity-check a salesperson&apos;s pitch against the belt you actually need.
@@ -337,7 +337,7 @@ export function BestNeighborhoodsGhaziabadValueGrowth2026Content() {
 
       <section id="pick-belt" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How to pick your Ghaziabad belt in 2026
+          How to Choose a Ghaziabad Property Belt in 2026
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -365,7 +365,7 @@ export function BestNeighborhoodsGhaziabadValueGrowth2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you buy in Ghaziabad
+          Buying Property in Ghaziabad
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -410,7 +410,7 @@ export function BestNeighborhoodsGhaziabadValueGrowth2026Content() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Ghaziabad Property FAQs</h2>
         <SobhaRivanaFaqAccordion items={bestNeighborhoodsGhaziabadFaqSchemaItems} />
       </section>
     </div>

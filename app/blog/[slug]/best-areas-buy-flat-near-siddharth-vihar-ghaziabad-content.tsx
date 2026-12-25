@@ -168,32 +168,32 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
           </li>
           <li>
             <a href="#property-near" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Nearby Areas Around Siddharth Vihar
+              Areas Near Siddharth Vihar Ghaziabad
             </a>
           </li>
           <li>
             <a href="#flats-near" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Choosing A Flat Nearby
+              Buying a Flat Near Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How The Areas Compare
+              Siddharth Vihar and Nearby Areas Compared
             </a>
           </li>
           <li>
             <a href="#best-areas" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Best Areas Near Siddharth Vihar
+              Best Areas to Buy a Flat Near Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              Flat Search Near Siddharth Vihar
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Frequently Asked Questions
+              Flats Near Siddharth Vihar FAQs
             </a>
           </li>
         </ol>
@@ -220,7 +220,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
 
       <section id="property-near" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Nearby Areas Around Siddharth Vihar
+          Areas Near Siddharth Vihar Ghaziabad
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -275,7 +275,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
 
       <section id="flats-near" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Choosing A Flat Nearby
+          Buying a Flat Near Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -339,7 +339,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How The Areas Compare
+          Siddharth Vihar and Nearby Areas Compared
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Rates below are asking prices from property websites in 2026, not the full amount you will pay. Add parking,
@@ -369,7 +369,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
 
       <section id="best-areas" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Best Areas Near Siddharth Vihar
+          Best Areas to Buy a Flat Near Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -417,7 +417,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          Flat Search Near Siddharth Vihar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -450,7 +450,7 @@ export function BestAreasBuyFlatNearSiddharthViharContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Frequently Asked Questions
+          Flats Near Siddharth Vihar FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={bestAreasBuyFlatNearSiddharthViharFaqSchemaItems} />
       </section>

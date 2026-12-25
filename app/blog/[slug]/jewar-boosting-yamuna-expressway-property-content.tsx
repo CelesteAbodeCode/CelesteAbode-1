@@ -148,37 +148,37 @@ export function JewarBoostingYamunaExpresswayPropertyContent() {
           </li>
           <li>
             <a href="#what-changed" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What changed once Jewar went live
+              What Changed for Yamuna Expressway Property After Jewar
             </a>
           </li>
           <li>
             <a href="#how-boost-works" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How the airport boosts Yamuna property
+              How Jewar Airport Supports Yamuna Expressway Property
             </a>
           </li>
           <li>
             <a href="#impact-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Impact map for buyers
+              Jewar Airport Impact Map for Yamuna Expressway Buyers
             </a>
           </li>
           <li>
             <a href="#where-to-look" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Where the boost shows up first
+              Where Yamuna Expressway Property Demand Shows First
             </a>
           </li>
           <li>
             <a href="#before-buy" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What to verify before you book
+              What to Check Before Buying on Yamuna Expressway
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying Yamuna Expressway Property After Jewar
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Jewar Airport and Yamuna Expressway Property FAQs
             </a>
           </li>
         </ol>
@@ -202,7 +202,7 @@ export function JewarBoostingYamunaExpresswayPropertyContent() {
 
       <section id="what-changed" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What changed once Jewar went live
+          What Changed for Yamuna Expressway Property After Jewar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -242,7 +242,7 @@ export function JewarBoostingYamunaExpresswayPropertyContent() {
 
       <section id="how-boost-works" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How the airport boosts Yamuna property
+          How Jewar Airport Supports Yamuna Expressway Property
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Three channels show up in almost every enquiry we handle after Jewar opened. Skip any one and the boost story
@@ -302,7 +302,7 @@ export function JewarBoostingYamunaExpresswayPropertyContent() {
 
       <section id="impact-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Impact map for buyers
+          Jewar Airport Impact Map for Yamuna Expressway Buyers
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this when a sales deck says Jewar will double every ticket. The corridor already moved. Your stack still
@@ -355,7 +355,7 @@ export function JewarBoostingYamunaExpresswayPropertyContent() {
 
       <section id="where-to-look" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Where the boost shows up first
+          Where Yamuna Expressway Property Demand Shows First
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -406,7 +406,7 @@ export function JewarBoostingYamunaExpresswayPropertyContent() {
 
       <section id="before-buy" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What to verify before you buy on the Jewar boost
+          What to Check Before Buying on Yamuna Expressway
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -450,7 +450,7 @@ export function JewarBoostingYamunaExpresswayPropertyContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you buy after Jewar
+          Buying Yamuna Expressway Property After Jewar
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -499,7 +499,7 @@ export function JewarBoostingYamunaExpresswayPropertyContent() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Jewar Airport and Yamuna Expressway Property FAQs</h2>
         <SobhaRivanaFaqAccordion items={jewarBoostingYamunaExpresswayFaqSchemaItems} />
       </section>
     </div>

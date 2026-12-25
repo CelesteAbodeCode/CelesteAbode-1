@@ -148,32 +148,32 @@ export function NoidaExpresswayBuyProperty2026Content() {
           </li>
           <li>
             <a href="#why-expressway" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why the expressway belt pulls buyers
+              Why Buyers Choose Noida Expressway Property
             </a>
           </li>
           <li>
             <a href="#three-reasons" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Three reasons the corridor works in 2026
+              Noida Expressway Property in 2026
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Expressway belt vs other Noida pockets
+              Noida Expressway vs Other Noida Property Areas
             </a>
           </li>
           <li>
             <a href="#before-buy" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What to verify before you book
+              What to Check Before Buying on Noida Expressway
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying Property on Noida Expressway
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Noida Expressway Property FAQs
             </a>
           </li>
         </ol>
@@ -199,7 +199,7 @@ export function NoidaExpresswayBuyProperty2026Content() {
 
       <section id="why-expressway" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why the expressway belt pulls buyers
+          Why Buyers Choose Noida Expressway Property
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -240,7 +240,7 @@ export function NoidaExpresswayBuyProperty2026Content() {
 
       <section id="three-reasons" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Three reasons the corridor works in 2026
+          Noida Expressway Property in 2026
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           These show up in almost every expressway enquiry we handle. They are simple, but they decide whether a ticket
@@ -316,7 +316,7 @@ export function NoidaExpresswayBuyProperty2026Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Expressway belt vs other Noida pockets
+          Noida Expressway vs Other Noida Property Areas
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this table when someone tells you the expressway is &quot;always best&quot; or &quot;overpriced.&quot; Both
@@ -365,7 +365,7 @@ export function NoidaExpresswayBuyProperty2026Content() {
 
       <section id="before-buy" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What to verify before you buy on the Noida Expressway
+          What to Check Before Buying on Noida Expressway
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -409,7 +409,7 @@ export function NoidaExpresswayBuyProperty2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you buy on the Noida Expressway
+          Buying Property on Noida Expressway
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -458,7 +458,7 @@ export function NoidaExpresswayBuyProperty2026Content() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Noida Expressway Property FAQs</h2>
         <SobhaRivanaFaqAccordion items={noidaExpresswayBuyPropertyFaqSchemaItems} />
       </section>
     </div>

@@ -136,32 +136,32 @@ export function Sector150NoidaInvestment2026Content() {
           </li>
           <li>
             <a href="#why-150" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Why Sector 150 stands apart in Noida
+              Why Sector 150 Noida Stands Apart
             </a>
           </li>
           <li>
             <a href="#three-reasons" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Three reasons buyers pick Sector 150 in 2026
+              Why Buyers Pick Sector 150 Noida in 2026
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Sector 150 vs other Noida belts
+              Sector 150 Noida vs Other Noida Areas
             </a>
           </li>
           <li>
             <a href="#before-buy" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              What to verify before you book
+              What to Check Before Buying in Sector 150 Noida
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How Celeste Abode helps
+              Buying Property in Sector 150 Noida
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions buyers ask us
+              Sector 150 Noida Property FAQs
             </a>
           </li>
         </ol>
@@ -187,7 +187,7 @@ export function Sector150NoidaInvestment2026Content() {
 
       <section id="why-150" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Why Sector 150 stands apart in Noida
+          Why Sector 150 Noida Stands Apart
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -227,7 +227,7 @@ export function Sector150NoidaInvestment2026Content() {
 
       <section id="three-reasons" className="scroll-mt-24 mb-14">
         <h2 className="mb-3 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Three reasons buyers pick Sector 150 in 2026
+          Why Buyers Pick Sector 150 Noida in 2026
         </h2>
         <p className="mb-8 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           These show up in almost every serious Sector 150 enquiry we take. They are simple, but they change how a
@@ -273,7 +273,7 @@ export function Sector150NoidaInvestment2026Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Sector 150 vs other Noida belts
+          Sector 150 Noida vs Other Noida Areas
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Use this table when someone tells you Sector 150 is &quot;always best&quot; or &quot;overpriced.&quot; Both
@@ -322,7 +322,7 @@ export function Sector150NoidaInvestment2026Content() {
 
       <section id="before-buy" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What to verify before you buy in Sector 150
+          What to Check Before Buying in Sector 150 Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -354,7 +354,7 @@ export function Sector150NoidaInvestment2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How Celeste Abode helps you buy in Sector 150
+          Buying Property in Sector 150 Noida
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -403,7 +403,7 @@ export function Sector150NoidaInvestment2026Content() {
       </section>
 
       <section id="faq" className="scroll-mt-24 mb-14">
-        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Questions buyers ask us</h2>
+        <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">Sector 150 Noida Property FAQs</h2>
         <SobhaRivanaFaqAccordion items={sector150NoidaInvestmentFaqSchemaItems} />
       </section>
     </div>

@@ -177,7 +177,7 @@ export function GodrejGlobalBusinessCityInvestment2026Content() {
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Side by Side Table
+              Godrej Global Business City: What Helps and What to Wait For
             </a>
           </li>
           <li>
@@ -187,12 +187,12 @@ export function GodrejGlobalBusinessCityInvestment2026Content() {
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              Buying at Godrej Global Business City
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Questions People Actually Ask
+              Godrej Global Business City FAQs
             </a>
           </li>
         </ol>
@@ -318,7 +318,7 @@ export function GodrejGlobalBusinessCityInvestment2026Content() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          What Helps, What You Still Wait For
+          Godrej Global Business City: What Helps and What to Wait For
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Read this as a 2026 buyer sheet, not a brochure. Numbers are indicative until RERA.
@@ -398,7 +398,7 @@ export function GodrejGlobalBusinessCityInvestment2026Content() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          Buying at Godrej Global Business City
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -432,7 +432,7 @@ export function GodrejGlobalBusinessCityInvestment2026Content() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Questions People Actually Ask
+          Godrej Global Business City FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={godrejGlobalBusinessCityInvestment2026FaqSchemaItems} />
       </section>

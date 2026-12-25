@@ -170,42 +170,42 @@ export function SiddharthViharConnectivityGuideContent() {
           </li>
           <li>
             <a href="#roads" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Road Connectivity
+              Siddharth Vihar Road Connectivity
             </a>
           </li>
           <li>
             <a href="#delhi" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Drive To Delhi
+              Siddharth Vihar to Delhi Drive
             </a>
           </li>
           <li>
             <a href="#noida" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Drive To Noida
+              Siddharth Vihar to Noida Drive
             </a>
           </li>
           <li>
             <a href="#metro" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Metro Connectivity
+              Siddharth Vihar Metro Connectivity
             </a>
           </li>
           <li>
             <a href="#indirapuram" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Indirapuram And Nearby Belts
+              Siddharth Vihar, Indirapuram and Nearby Areas
             </a>
           </li>
           <li>
             <a href="#compare-table" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Route Table
+              Siddharth Vihar Connectivity Route Table
             </a>
           </li>
           <li>
             <a href="#who-helps" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              How We Help
+              Property Search Around Siddharth Vihar Connectivity
             </a>
           </li>
           <li>
             <a href="#faq" className="block py-0.5 transition-colors hover:text-[#CBB27A]">
-              Frequently Asked Questions
+              Siddharth Vihar Connectivity FAQs
             </a>
           </li>
         </ol>
@@ -226,7 +226,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="roads" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Road Connectivity
+          Siddharth Vihar Road Connectivity
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -271,7 +271,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="delhi" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Drive To Delhi
+          Siddharth Vihar to Delhi Drive
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -289,7 +289,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="noida" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Drive To Noida
+          Siddharth Vihar to Noida Drive
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -324,7 +324,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="metro" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Metro Connectivity
+          Siddharth Vihar Metro Connectivity
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -350,7 +350,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="indirapuram" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Indirapuram And Nearby Belts
+          Siddharth Vihar, Indirapuram and Nearby Areas
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -399,7 +399,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="compare-table" className="scroll-mt-24 mb-14">
         <h2 className="mb-4 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Route Table
+          Siddharth Vihar Connectivity Route Table
         </h2>
         <p className="mb-6 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           Distances are locality ranges. Your tower can sit closer or farther. Off-peak times assume a clear
@@ -448,7 +448,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="who-helps" className="scroll-mt-24 mb-14">
         <h2 className="mb-5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          How We Help
+          Property Search Around Siddharth Vihar Connectivity
         </h2>
         <div className="space-y-5 text-[15px] leading-[1.75] text-gray-700 md:text-base">
           <p>
@@ -484,7 +484,7 @@ export function SiddharthViharConnectivityGuideContent() {
 
       <section id="faq" className="scroll-mt-24 mb-14">
         <h2 className="mb-6 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-          Frequently Asked Questions
+          Siddharth Vihar Connectivity FAQs
         </h2>
         <SobhaRivanaFaqAccordion items={siddharthViharConnectivityFaqSchemaItems} />
       </section>
